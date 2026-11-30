@@ -1,0 +1,50 @@
+---
+title: Amelia Earhart's Last Radio Calls: What We Know and What We Don't
+slug: amelia-earhart-last-flight
+date: 2026-11-30
+summary: On July 2, 1937, Amelia Earhart and navigator Fred Noonan took off from New Guinea to find a speck of land in the Pacific. They never arrived. Here is what the records show, and what nobody has proved.
+tags: History, Aviation, 30s
+xpost: https://x.com/TBifford
+---
+
+Amelia Earhart was one of the most famous people in the world in 1937. She set out that spring to become the first woman to fly around the world. She never finished the trip, and nearly ninety years later, people still ask what happened.
+
+*This is the written companion to our new two-minute video, [Amelia Earhart's Last Radio Call](https://www.youtube.com/watch?v=C42d3qXXV0E).*
+
+## The second try
+
+Her first attempt, in March 1937, ended early when her plane was damaged. After repairs, she started again from Oakland, California, on May 21, 1937, flying east with navigator Fred Noonan in a twin-engine Lockheed Electra. The route roughly followed the Equator and was about 29,000 miles long.
+
+By July 2, they had flown about 22,000 miles in roughly 40 days, with more than 20 stops. They had reached Lae, on the coast of Papua New Guinea. What lay ahead was the hardest part: a long run across the open Pacific.
+
+## The hardest leg
+
+The next stop was Howland Island, a tiny speck of land about two miles long and a mile wide. It was more than 2,500 miles from Lae. Missing it meant running out of fuel over a vast stretch of ocean.
+
+They left Lae at about 10 in the morning on July 2. Earhart expected the flight to take at least 18 hours. A U.S. Coast Guard cutter, the *Itasca*, waited at Howland with fuel and a radio to guide her in.
+
+## The radio calls
+
+Howland's radio operators heard Earhart's voice, on and off, in the early morning hours of July 2. Her signal got stronger, which suggests she was getting close.
+
+But the two sides never really connected. The *Itasca* could hear her, and by most accounts she could not hear the ship's replies. Reports also say that neither Earhart nor Noonan could use Morse code, which the ship's crew did not know.
+
+In one message she said her gas was running low. In another, she said she was flying at about 1,000 feet. Her last confirmed transmission came at 8:43 a.m. She gave a line of position that crossed the island, but not which direction she was flying. Then the radio went quiet.
+
+## The search
+
+The U.S. Navy and Coast Guard searched for about two weeks. It was reported at the time as the largest search ever made for a missing aircraft. It found no wreckage and no sign of either flier. The official conclusion was that the plane ran out of fuel and went down in the ocean.
+
+## The theories
+
+Over the years, people have proposed many other explanations. The best known is that they landed on Nikumaroro, a remote island in the same part of the Pacific. A group called TIGHAR has led about a dozen expeditions there since 1989. In 2017, a team brought dogs trained to find human remains to one site on the island, and found no bone samples.
+
+Other teams have looked on the sea floor, narrowing the search to hundreds of square miles. None has found the plane.
+
+## What we can say
+
+We can say when Earhart left, where she was going, and when her last radio message was heard. We cannot say what happened after 8:43 that morning. Every account of the rest is a theory, and none has been proved.
+
+The records are thin, and that is why the mystery lasts. A few radio calls, a missing plane, and an ocean too big to search.
+
+*What do you think happened to Amelia? Tell us on X.*

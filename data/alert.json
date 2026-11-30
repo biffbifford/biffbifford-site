@@ -1,9 +1,1 @@
-{
-  "_readme": "Controls the Breaking bar across the top of every page. Set active to false, or let the 'until' time pass, to hide it.",
-  "active": true,
-  "text": "The King Goes to War: Clark Gable's combat missions over Europe.",
-  "link_text": "Watch it",
-  "link": "/#video",
-  "until": "2026-12-01T08:00:00-08:00",
-  "label": "New documentary"
-}
+{"active":true,"label":"New video","text":"Amelia Earhart's last radio call: two minutes on the mystery.","link_text":"Watch it","link":"/#amelia","until":"2026-12-07T08:00:00-08:00"}
