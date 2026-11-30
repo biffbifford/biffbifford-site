@@ -39,7 +39,17 @@ The U.S. Navy and Coast Guard searched for about two weeks. It was reported at t
 
 Over the years, people have proposed many other explanations. The best known is that they landed on Nikumaroro, a remote island in the same part of the Pacific. A group called TIGHAR has led about a dozen expeditions there since 1989. In 2017, a team brought dogs trained to find human remains to one site on the island, and found no bone samples.
 
-Other teams have looked on the sea floor, narrowing the search to hundreds of square miles. None has found the plane.
+Other teams have looked on the sea floor near Howland, narrowing the search to hundreds of square miles. None has found the plane.
+
+## New searches in 2026
+
+Two very different expeditions are in the news this fall.
+
+In October 2026, a team of marine archaeologists led by Richard Pettigrew went to Nikumaroro to check a shape in the island's lagoon that satellite images had shown in 2020. They thought it might be wreckage. Early news reports said the trip turned up no fresh clues.
+
+A second plan points the other way. David Jourdan, a former Navy submarine officer and president of the company Nauticos, believes her radio calls show that she went down in the ocean close to Howland, "heartbreakingly close" and just out of sight of the island. His team recreated the plane's radio and the Coast Guard ship's receivers and measured signal strength at sea. They say her signal grew stronger over about six transmissions, which suggests she was getting closer.
+
+Jourdan's earlier expeditions between 2002 and 2017 mapped an area of the sea floor about the size of Connecticut and found nothing that looked like the plane. He is raising money for what he calls his fourth and final expedition, which has no date yet.
 
 ## What we can say
 
