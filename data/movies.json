@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-01T05:00:26.580Z",
+  "updated_at": "2026-12-02T12:38:42.599Z",
   "boxoffice": [
+    {
+      "title": "Peru’s Tondero Preps ‘Tigresa’ Biopic in Wake of ‘La Gran Sangre’ Box Office Success",
+      "url": "https://variety.com/2026/film/global/peru-tondero-tigresa-biopic-la-gran-sangre-box-office-hit-1236960111/",
+      "source": "Variety",
+      "published": "2026-12-02T12:09:40.000Z"
+    },
     {
       "title": "‘All Of A Sudden’ Arrives, ‘Elsinore’ Expands In Dense Indie Weekend Ahead Of Gotham Awards — Specialty Box Office",
       "url": "https://deadline.com/2026/11/indie-film-box-office-all-of-a-sudden-elsinore-1237234934/",
@@ -30,12 +36,6 @@
       "url": "https://www.hollywoodreporter.com/movies/movie-news/hunger-games-sunrise-reaping-thanksgiving-box-office-hexed-1236764376/",
       "source": "The Hollywood Reporter",
       "published": "2026-11-28T18:38:08.000Z"
-    },
-    {
-      "title": "‘Hunger Games’ Crosses $200 Million in U.S. as ‘Hexed’ Struggles at Thanksgiving Box Office",
-      "url": "https://www.thewrap.com/culture-lifestyle/culture/hunger-games-crosses-200-million-in-u-s-as-hexed-struggles-at-thanksgiving-box-office/",
-      "source": "TheWrap",
-      "published": "2026-11-28T17:40:33.000Z"
     }
   ],
   "now_playing": [],
