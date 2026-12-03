@@ -105,7 +105,8 @@ const FOOT = `<div class="foot"><a href="/about.html">About</a> · <a href="/con
 const files = (await readdir("blog/posts")).filter((f) => f.endsWith(".md")).sort().reverse();
 const posts = [];
 for (const f of files) posts.push(parse(f, await readFile(`blog/posts/${f}`, "utf8")));
-posts.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+// Newest first. For stories on the same day, a higher "order:" in the front matter goes first.
+posts.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : (Number(b.order) || 0) - (Number(a.order) || 0)));
 
 for (const p of posts) {
   const url = `${SITE}/blog/${p.slug}.html`;
@@ -185,7 +186,7 @@ const pages = await htmlPages();
 await writeFile("sitemap.xml", sitemapXml(pages, posts));
 
 // RSS feed of the stories (helps search engines, readers and a future email tool find new posts).
-const rssItems = [...posts].sort((a, b) => (a.date < b.date ? 1 : -1)).map((p) =>
+const rssItems = [...posts].map((p) =>
   `    <item>\n      <title>${esc(p.title)}</title>\n      <link>${SITE}/blog/${p.slug}.html</link>\n      <guid>${SITE}/blog/${p.slug}.html</guid>\n      <pubDate>${new Date(p.date + "T12:00:00Z").toUTCString()}</pubDate>\n      <description>${esc(p.summary)}</description>\n    </item>`).join("\n");
 await writeFile("feed.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0">\n  <channel>\n    <title>BiffBifford: stories behind classic TV, movies and music</title>\n    <link>${SITE}/blog/</link>\n    <description>Longer stories behind the classic TV, movies and music on @TBifford.</description>\n    <language>en-us</language>\n${rssItems}\n  </channel>\n</rss>\n`);
 console.log(`Built ${posts.length} post(s); ${pages.length} pages in sitemap.xml.`);
