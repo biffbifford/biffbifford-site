@@ -1,21 +1,32 @@
 {
-  "updated_at": "2026-12-05T06:43:21.450Z",
+  "updated_at": "2026-12-05T20:03:10.403Z",
   "account": {
-    "followers": 79338,
-    "following": 28300,
-    "posts": 72882,
+    "followers": 79337,
+    "following": 28299,
+    "posts": 72885,
     "listed": 96
   },
   "tweets": [
     {
+      "id": "2129267809544790373",
+      "text": "🦇 Adam West turned down James Bond.\n\nAround 1970, when the 007 producers needed a new Bond, they talked with TV's Batman. West said no. He believed Bond should be played by a Brit.\n\nDecades later he became Mayor Adam West on Family Guy. And when he died in 2017, Los Angeles lit https://t.co/SaNqlQuK8G",
+      "created_at": "2026-12-05T17:33:00.000Z",
+      "likes": 14,
+      "retweets": 1,
+      "replies": 0,
+      "quotes": 0,
+      "impression_count": 547,
+      "url": "https://x.com/TBifford/status/2129267809544790373"
+    },
+    {
       "id": "2129033020904743128",
       "text": "📺 What's the very first TV show you remember watching?\n\nI'll go first in the replies 👇",
       "created_at": "2026-12-05T02:00:02.000Z",
-      "likes": 5,
+      "likes": 7,
       "retweets": 0,
-      "replies": 11,
+      "replies": 12,
       "quotes": 0,
-      "impression_count": 787,
+      "impression_count": 1270,
       "url": "https://x.com/TBifford/status/2129033020904743128"
     },
     {
@@ -26,29 +37,29 @@
       "retweets": 0,
       "replies": 0,
       "quotes": 0,
-      "impression_count": 181,
+      "impression_count": 200,
       "url": "https://x.com/TBifford/status/2128971828517339193"
     },
     {
       "id": "2128942425502609466",
       "text": "🤖 The Lost in Space Robot was really two men: one inside it, one at a microphone.\n\nActor Bob May wore the suit and tapped a key to flash its chest lights as he spoke. Then the show's narrator, Dick Tufeld, dubbed the voice in later.\n\nDanger, Will Robinson! 🚨 https://t.co/y90YMAgohu",
       "created_at": "2026-12-04T20:00:02.000Z",
-      "likes": 32,
-      "retweets": 1,
-      "replies": 4,
+      "likes": 35,
+      "retweets": 2,
+      "replies": 5,
       "quotes": 0,
-      "impression_count": 1304,
+      "impression_count": 1652,
       "url": "https://x.com/TBifford/status/2128942425502609466"
     },
     {
       "id": "2128904666591510636",
       "text": "💥 Robert Conrad did his own stunts on The Wild Wild West, until one nearly killed him.\n\nFilming a fight scene, he fell 15 feet from a chandelier. The result: a skull fracture and a concussion. Doctors said he was lucky to be alive.\n\nProduction shut down while he healed.\n\nJim https://t.co/oqOqKaflYE",
       "created_at": "2026-12-04T17:30:00.000Z",
-      "likes": 29,
+      "likes": 32,
       "retweets": 4,
       "replies": 6,
       "quotes": 0,
-      "impression_count": 1331,
+      "impression_count": 1476,
       "url": "https://x.com/TBifford/status/2128904666591510636"
     },
     {
@@ -59,7 +70,7 @@
       "retweets": 0,
       "replies": 3,
       "quotes": 0,
-      "impression_count": 679,
+      "impression_count": 694,
       "url": "https://x.com/TBifford/status/2128670632833364023"
     },
     {
@@ -70,7 +81,7 @@
       "retweets": 4,
       "replies": 5,
       "quotes": 0,
-      "impression_count": 1143,
+      "impression_count": 1158,
       "url": "https://x.com/TBifford/status/2128580032066957459"
     },
     {
@@ -81,7 +92,7 @@
       "retweets": 10,
       "replies": 9,
       "quotes": 0,
-      "impression_count": 5001,
+      "impression_count": 5038,
       "url": "https://x.com/TBifford/status/2128557382774989291"
     },
     {
@@ -92,7 +103,7 @@
       "retweets": 0,
       "replies": 1,
       "quotes": 0,
-      "impression_count": 182,
+      "impression_count": 183,
       "url": "https://x.com/TBifford/status/2128531131385450656"
     },
     {
@@ -103,19 +114,8 @@
       "retweets": 0,
       "replies": 5,
       "quotes": 0,
-      "impression_count": 1631,
+      "impression_count": 1635,
       "url": "https://x.com/TBifford/status/2128308236168102122"
-    },
-    {
-      "id": "2128219441984905425",
-      "text": "🎬 Fun fact: Guess Who's Coming to Dinner was Spencer Tracy's last film. He was very sick, so Kramer filmed his scenes in the mornings. Tracy died just 17 days after he finished. Have you seen it? 👇",
-      "created_at": "2026-12-02T20:07:10.000Z",
-      "likes": 4,
-      "retweets": 0,
-      "replies": 3,
-      "quotes": 0,
-      "impression_count": 246,
-      "url": "https://x.com/TBifford/status/2128219441984905425"
     }
   ]
 }
