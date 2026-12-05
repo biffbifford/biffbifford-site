@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-04T22:09:42.272Z",
+  "updated_at": "2026-12-05T21:59:35.983Z",
   "boxoffice": [
+    {
+      "title": "‘Hunger Games’ Leads Slow Box Office Weekend as ‘Hexed,’ ‘Focker-in-Law’ Take Steep Drops",
+      "url": "https://www.thewrap.com/creative-content/movies/hunger-games-leads-slow-box-office-weekend-as-hexed-focker-in-law-take-steep-drops/",
+      "source": "TheWrap",
+      "published": "2026-12-05T16:10:56.000Z"
+    },
     {
       "title": "Peru’s Tondero Preps ‘Tigresa’ Biopic in Wake of ‘La Gran Sangre’ Box Office Success",
       "url": "https://variety.com/2026/film/global/peru-tondero-tigresa-biopic-la-gran-sangre-box-office-hit-1236960111/",
@@ -30,12 +36,6 @@
       "url": "https://www.thewrap.com/creative-content/movies/hunger-games-hexed-thanksgiving-box-office/",
       "source": "TheWrap",
       "published": "2026-11-29T16:17:52.000Z"
-    },
-    {
-      "title": "‘Hunger Games: Sunrise on the Reaping’ Carts Away $22.5M at Black Friday Box Office as ‘Hexed’ Fizzles",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/hunger-games-sunrise-reaping-thanksgiving-box-office-hexed-1236764376/",
-      "source": "The Hollywood Reporter",
-      "published": "2026-11-28T18:38:08.000Z"
     }
   ],
   "now_playing": [],
