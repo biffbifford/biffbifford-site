@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-05T21:59:35.983Z",
+  "updated_at": "2026-12-06T22:03:15.211Z",
   "boxoffice": [
+    {
+      "title": "Indies Flex With ‘Josephine’, ‘Minotaur’, ‘Cameron Winter’ Concert Film — Specialty Box Office",
+      "url": "https://deadline.com/2026/12/indie-film-box-office-josephine-minotaur-cameron-winter-1237241962/",
+      "source": "Deadline",
+      "published": "2026-12-06T20:15:00.000Z"
+    },
+    {
+      "title": "2026 U.S. Box Office Is $659M Away From $10B Despite Slow Post-Thanksgiving Frame; ‘Hunger Games’ No. 1 With $21M+",
+      "url": "https://deadline.com/2026/12/box-office-violent-night-2-hunger-games-1237240635/",
+      "source": "Deadline",
+      "published": "2026-12-06T18:47:00.000Z"
+    },
+    {
+      "title": "‘Hunger Games’ Crosses $500 Million Worldwide on Slow Weekend for Box Office",
+      "url": "https://www.thewrap.com/culture-lifestyle/culture/hunger-games-crosses-500-million-worldwide-on-slow-weekend-for-box-office/",
+      "source": "TheWrap",
+      "published": "2026-12-06T16:35:03.000Z"
+    },
     {
       "title": "‘Hunger Games’ Leads Slow Box Office Weekend as ‘Hexed,’ ‘Focker-in-Law’ Take Steep Drops",
       "url": "https://www.thewrap.com/creative-content/movies/hunger-games-leads-slow-box-office-weekend-as-hexed-focker-in-law-take-steep-drops/",
@@ -14,28 +32,10 @@
       "published": "2026-12-02T12:09:40.000Z"
     },
     {
-      "title": "‘All Of A Sudden’ Arrives, ‘Elsinore’ Expands In Dense Indie Weekend Ahead Of Gotham Awards — Specialty Box Office",
-      "url": "https://deadline.com/2026/11/indie-film-box-office-all-of-a-sudden-elsinore-1237234934/",
-      "source": "Deadline",
-      "published": "2026-11-29T20:30:00.000Z"
-    },
-    {
       "title": "‘Hunger Games’ Box Office: ‘Sunrise on the Reaping’ Hits $419 Million Globally, Eclipsing ‘Ballad of Songbirds and Snakes’ Entire Run After Just 10 Days",
       "url": "https://variety.com/2026/film/box-office/hunger-games-box-office-sunrise-on-the-reaping-beats-ballad-of-songbirds-and-snakes-1236960397/",
       "source": "Variety",
       "published": "2026-11-29T18:56:18.000Z"
-    },
-    {
-      "title": "‘Sunrise On The Reaping’ Glows $420M WW Cume; ‘Focker In-Law’ $61M WW Start, ‘Hexed’ Loses Powers With $57M WW – Global Box Office",
-      "url": "https://deadline.com/2026/11/box-office-global-hunger-games-focker-in-law-hexed-1237234899/",
-      "source": "Deadline",
-      "published": "2026-11-29T18:32:09.000Z"
-    },
-    {
-      "title": "‘Hunger Games’ Reaches $419 Million Worldwide as ‘Hexed’ Limps to $57 Million Opening at Thanksgiving Box Office",
-      "url": "https://www.thewrap.com/creative-content/movies/hunger-games-hexed-thanksgiving-box-office/",
-      "source": "TheWrap",
-      "published": "2026-11-29T16:17:52.000Z"
     }
   ],
   "now_playing": [],
