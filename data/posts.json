@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-05T20:03:10.403Z",
+  "updated_at": "2026-12-06T06:30:35.350Z",
   "account": {
-    "followers": 79337,
-    "following": 28299,
-    "posts": 72885,
+    "followers": 79330,
+    "following": 28298,
+    "posts": 72893,
     "listed": 96
   },
   "tweets": [
@@ -11,11 +11,11 @@
       "id": "2129267809544790373",
       "text": "🦇 Adam West turned down James Bond.\n\nAround 1970, when the 007 producers needed a new Bond, they talked with TV's Batman. West said no. He believed Bond should be played by a Brit.\n\nDecades later he became Mayor Adam West on Family Guy. And when he died in 2017, Los Angeles lit https://t.co/SaNqlQuK8G",
       "created_at": "2026-12-05T17:33:00.000Z",
-      "likes": 14,
-      "retweets": 1,
-      "replies": 0,
+      "likes": 25,
+      "retweets": 2,
+      "replies": 1,
       "quotes": 0,
-      "impression_count": 547,
+      "impression_count": 1767,
       "url": "https://x.com/TBifford/status/2129267809544790373"
     },
     {
@@ -24,9 +24,9 @@
       "created_at": "2026-12-05T02:00:02.000Z",
       "likes": 7,
       "retweets": 0,
-      "replies": 12,
+      "replies": 14,
       "quotes": 0,
-      "impression_count": 1270,
+      "impression_count": 1455,
       "url": "https://x.com/TBifford/status/2129033020904743128"
     },
     {
@@ -37,7 +37,7 @@
       "retweets": 0,
       "replies": 0,
       "quotes": 0,
-      "impression_count": 200,
+      "impression_count": 211,
       "url": "https://x.com/TBifford/status/2128971828517339193"
     },
     {
@@ -48,7 +48,7 @@
       "retweets": 2,
       "replies": 5,
       "quotes": 0,
-      "impression_count": 1652,
+      "impression_count": 1697,
       "url": "https://x.com/TBifford/status/2128942425502609466"
     },
     {
@@ -59,7 +59,7 @@
       "retweets": 4,
       "replies": 6,
       "quotes": 0,
-      "impression_count": 1476,
+      "impression_count": 1504,
       "url": "https://x.com/TBifford/status/2128904666591510636"
     },
     {
@@ -70,7 +70,7 @@
       "retweets": 0,
       "replies": 3,
       "quotes": 0,
-      "impression_count": 694,
+      "impression_count": 705,
       "url": "https://x.com/TBifford/status/2128670632833364023"
     },
     {
@@ -81,7 +81,7 @@
       "retweets": 4,
       "replies": 5,
       "quotes": 0,
-      "impression_count": 1158,
+      "impression_count": 1171,
       "url": "https://x.com/TBifford/status/2128580032066957459"
     },
     {
@@ -92,7 +92,7 @@
       "retweets": 10,
       "replies": 9,
       "quotes": 0,
-      "impression_count": 5038,
+      "impression_count": 5052,
       "url": "https://x.com/TBifford/status/2128557382774989291"
     },
     {
@@ -103,7 +103,7 @@
       "retweets": 0,
       "replies": 1,
       "quotes": 0,
-      "impression_count": 183,
+      "impression_count": 187,
       "url": "https://x.com/TBifford/status/2128531131385450656"
     },
     {
@@ -114,7 +114,7 @@
       "retweets": 0,
       "replies": 5,
       "quotes": 0,
-      "impression_count": 1635,
+      "impression_count": 1643,
       "url": "https://x.com/TBifford/status/2128308236168102122"
     }
   ]
