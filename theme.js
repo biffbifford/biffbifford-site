@@ -1,12 +1,13 @@
-/* Seasonal theme loader. Turns the Thanksgiving look on for November.
-   Preview any time with ?theme=thanksgiving, and force it off with ?theme=off. */
+/* Seasonal theme loader. Thanksgiving look in November, Christmas look in December.
+   Preview with ?theme=thanksgiving or ?theme=christmas, and force off with ?theme=off. */
 (function () {
   var q = (location.search.match(/[?&]theme=([a-z]+)/) || [])[1];
   var now = new Date();
-  var on = q === "thanksgiving" || (q !== "off" && now.getMonth() === 10); // November
+  var xmas = q === "christmas" || (q !== "off" && q !== "thanksgiving" && now.getMonth() === 11 && now.getDate() <= 26);
+  var on = xmas || q === "thanksgiving" || (q !== "off" && now.getMonth() === 10); // November
   if (!on) return;
   var l = document.createElement("link");
-  l.rel = "stylesheet"; l.href = "/theme-thanksgiving.css"; document.head.appendChild(l);
+  l.rel = "stylesheet"; l.href = xmas ? "/theme-christmas.css" : "/theme-thanksgiving.css"; document.head.appendChild(l);
   function build() {
     // garland under the first top bar
     var host = document.querySelector("nav") || document.querySelector(".top") || document.querySelector(".topbar");
@@ -16,7 +17,13 @@
     }
     // ribbon until the day after Thanksgiving (Nov 26, 2026)
     var home = document.getElementById("feature") || document.getElementById("top");
-    if (home && now.getFullYear() === 2026 && (now.getMonth() === 10 && now.getDate() <= 26 || q === "thanksgiving")) {
+    if (home && xmas) {
+      var x = document.createElement("div"); x.className = "bb-ribbon";
+      var d = now.getDate();
+      x.innerHTML = (now.getMonth() === 11 && d >= 25) ? "<span>🎄 Merry Christmas from all of us at BiffBifford.</span>" : "<span>🎄 Christmas is Friday, December 25. Pull up a chair by the fire.</span>";
+      var g2 = document.querySelector(".bb-garland");
+      (g2 || host).parentNode.insertBefore(x, g2 ? g2.nextSibling : host.nextSibling);
+    } else if (home && now.getFullYear() === 2026 && (now.getMonth() === 10 && now.getDate() <= 26 || q === "thanksgiving")) {
       var r = document.createElement("div"); r.className = "bb-ribbon";
       r.innerHTML = (now.getMonth() === 10 && now.getDate() === 26) ? "<span>🦃 Happy Thanksgiving from all of us at BiffBifford.</span>" : "<span>🦃 Thanksgiving is Thursday, November 26. Pull up a chair.</span>";
       var gg = document.querySelector(".bb-garland");
@@ -26,11 +33,11 @@
     if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
       var box = document.createElement("div"); box.className = "bb-leaves"; box.setAttribute("aria-hidden", "true");
       var cols = ["B5471F", "E4A23C", "C8602A", "8A4B1C"];
-      for (var i = 0; i < 7; i++) {
+      for (var i = 0; i < (xmas ? 12 : 7); i++) {
         var s = document.createElement("span"); s.className = "bb-leaf";
         var c = cols[i % cols.length];
-        s.style.backgroundImage = "url(\"data:image/svg+xml," + encodeURIComponent("<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'><path d='M13 2c8 5 11 13 0 22C2 15 5 7 13 2z' fill='#" + c + "'/><path d='M13 6v18' stroke='#17100A' stroke-opacity='.35' stroke-width='1.2'/></svg>") + "\")";
-        s.style.left = (6 + i * 14) + "%"; s.style.animationDuration = (16 + i * 3) + "s"; s.style.animationDelay = (-i * 4) + "s";
+        if (!xmas) s.style.backgroundImage = "url(\"data:image/svg+xml," + encodeURIComponent("<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'><path d='M13 2c8 5 11 13 0 22C2 15 5 7 13 2z' fill='#" + c + "'/><path d='M13 6v18' stroke='#17100A' stroke-opacity='.35' stroke-width='1.2'/></svg>") + "\")";
+        s.style.left = (xmas ? 4 + i * 8 : 6 + i * 14) + "%"; s.style.animationDuration = (16 + i * 3) + "s"; s.style.animationDelay = (-i * 4) + "s";
         box.appendChild(s);
       }
       document.body.appendChild(box);
