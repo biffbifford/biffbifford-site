@@ -4,7 +4,7 @@
     { h: "Stories", l: [["Blog: all stories", "/blog/"], ["In Memoriam", "/memoriam.html"], ["Christmas at the movies", "/blog/christmas-vacation.html"], ["Subscribe by RSS", "/feed.xml"]] },
     { h: "Play", l: [["Daily Challenge", "/challenge.html"], ["Movie Puzzle", "/puzzle.html"], ["The Wheel", "/wheel.html"], ["The Quiz", "/quiz.html"], ["The Arcade", "/arcade.html"]] },
     { h: "Watch", l: [["Clark Gable documentary", "/#video"], ["Amelia Earhart video", "/#amelia"], ["Trailers", "/#screening"], ["The Wire", "/#wire"]] },
-    { h: "Follow", l: [["X: @TBifford", "https://x.com/TBifford"], ["TikTok: @biffbifford", "https://www.tiktok.com/@biffbifford"], ["Telegram channel", "https://t.me/biffbifford"]] },
+    { h: "Follow", l: [["X: @TBifford", "https://x.com/TBifford"], ["TikTok: @biffbifford", "https://www.tiktok.com/@biffbifford"], ["YouTube: @biffbifford", "https://www.youtube.com/@biffbifford"], ["Telegram channel", "https://t.me/biffbifford"]] },
     { h: "About", l: [["About BiffBifford", "/about.html"], ["Contact", "/contact.html"], ["Privacy", "/privacy.html"]] }
   ];
   function go() {
