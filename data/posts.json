@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-06T20:01:43.420Z",
+  "updated_at": "2026-12-07T06:59:42.948Z",
   "account": {
-    "followers": 79324,
-    "following": 28300,
-    "posts": 72895,
+    "followers": 79313,
+    "following": 28296,
+    "posts": 72897,
     "listed": 96
   },
   "tweets": [
@@ -11,11 +11,11 @@
       "id": "2129629694148608056",
       "text": "🌹 \"I'm sorry, but... he stays. Live with it.\"\n\nIn 1954, a young Betty White had her own TV show. She gave a tap dancer named Arthur Duncan his start on national TV.\n\nSome viewers in the South demanded she take him off the air because he was Black.\n\nBetty refused, and gave him https://t.co/oB9kqsfSVL",
       "created_at": "2026-12-06T17:31:00.000Z",
-      "likes": 15,
-      "retweets": 2,
-      "replies": 3,
+      "likes": 30,
+      "retweets": 4,
+      "replies": 5,
       "quotes": 0,
-      "impression_count": 764,
+      "impression_count": 1825,
       "url": "https://x.com/TBifford/status/2129629694148608056"
     },
     {
@@ -26,18 +26,18 @@
       "retweets": 2,
       "replies": 1,
       "quotes": 1,
-      "impression_count": 2215,
+      "impression_count": 2244,
       "url": "https://x.com/TBifford/status/2129267809544790373"
     },
     {
       "id": "2129033020904743128",
       "text": "📺 What's the very first TV show you remember watching?\n\nI'll go first in the replies 👇",
       "created_at": "2026-12-05T02:00:02.000Z",
-      "likes": 7,
+      "likes": 8,
       "retweets": 0,
-      "replies": 13,
+      "replies": 14,
       "quotes": 0,
-      "impression_count": 1499,
+      "impression_count": 1527,
       "url": "https://x.com/TBifford/status/2129033020904743128"
     },
     {
@@ -48,7 +48,7 @@
       "retweets": 0,
       "replies": 0,
       "quotes": 0,
-      "impression_count": 217,
+      "impression_count": 226,
       "url": "https://x.com/TBifford/status/2128971828517339193"
     },
     {
@@ -59,7 +59,7 @@
       "retweets": 2,
       "replies": 5,
       "quotes": 0,
-      "impression_count": 1769,
+      "impression_count": 1810,
       "url": "https://x.com/TBifford/status/2128942425502609466"
     },
     {
@@ -68,9 +68,9 @@
       "created_at": "2026-12-04T17:30:00.000Z",
       "likes": 32,
       "retweets": 4,
-      "replies": 6,
+      "replies": 5,
       "quotes": 0,
-      "impression_count": 1519,
+      "impression_count": 1534,
       "url": "https://x.com/TBifford/status/2128904666591510636"
     },
     {
@@ -79,9 +79,9 @@
       "created_at": "2026-12-04T02:00:02.000Z",
       "likes": 4,
       "retweets": 0,
-      "replies": 3,
+      "replies": 2,
       "quotes": 0,
-      "impression_count": 710,
+      "impression_count": 714,
       "url": "https://x.com/TBifford/status/2128670632833364023"
     },
     {
@@ -90,9 +90,9 @@
       "created_at": "2026-12-03T20:00:01.000Z",
       "likes": 19,
       "retweets": 4,
-      "replies": 5,
+      "replies": 4,
       "quotes": 0,
-      "impression_count": 1174,
+      "impression_count": 1178,
       "url": "https://x.com/TBifford/status/2128580032066957459"
     },
     {
@@ -103,7 +103,7 @@
       "retweets": 10,
       "replies": 9,
       "quotes": 0,
-      "impression_count": 5060,
+      "impression_count": 5066,
       "url": "https://x.com/TBifford/status/2128557382774989291"
     },
     {
@@ -114,7 +114,7 @@
       "retweets": 0,
       "replies": 1,
       "quotes": 0,
-      "impression_count": 188,
+      "impression_count": 189,
       "url": "https://x.com/TBifford/status/2128531131385450656"
     }
   ]
