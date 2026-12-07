@@ -35,6 +35,15 @@ article li{margin-bottom:.8em}
 .memorial{margin:22px 0 0;padding:12px 16px;border:1px solid var(--gold-dim);border-left:6px solid #000;background:#0b0907;color:var(--cream);font-family:"Space Mono",monospace;font-size:1rem;letter-spacing:.04em}
 .foot{border-top:1px solid var(--line);margin-top:48px;padding-top:20px;color:var(--steel);font-size:1rem}
 .foot a{display:inline-block;padding:8px 4px}
+.cform{margin:34px 0 0;padding:24px;background:var(--soft);border:1px solid var(--line);border-left:4px solid var(--gold)}
+.cform[hidden]{display:none}.cform h2{margin-top:0}
+.cform label{display:block;font-weight:600;margin:16px 0 6px}
+.cform input,.cform textarea{width:100%;font:inherit;font-size:1.1rem;color:var(--cream);background:#120f0a;border:1px solid var(--gold-dim);border-radius:4px;padding:13px 14px;min-height:54px}
+.cform textarea{min-height:160px;resize:vertical}
+.cform input:focus,.cform textarea:focus{outline:3px solid #fff;outline-offset:2px}
+.cform .hp{position:absolute;left:-9999px;height:0;overflow:hidden}
+.cform button{margin-top:20px;cursor:pointer}.cform button[disabled]{opacity:.6;cursor:wait}
+#cf-msg{margin:16px 0 0;font-weight:600}#cf-msg.err{color:#ff9d8f}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}</style><script src="/alert.js" defer></script><script src="/theme.js" defer></script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7809888324609473" crossorigin="anonymous"></script><script async src="https://www.googletagmanager.com/gtag/js?id=G-C83YWVSKPR"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-C83YWVSKPR");</script>
 <script src="/menu.js" defer></script></head><body><div class="wrap">
@@ -45,6 +54,33 @@ article li{margin-bottom:.8em}
 <div class="row"><a class="btn" href="https://x.com/TBifford" target="_blank" rel="noopener">Message @TBifford on X</a>
 <a class="btn alt" href="https://www.tiktok.com/@biffbifford" target="_blank" rel="noopener">TikTok</a>
 <a class="btn alt" href="https://t.me/biffbifford" target="_blank" rel="noopener">Telegram</a></div>
+<form class="cform" id="cform" hidden>
+<h2>Send a message</h2>
+<p>Use this form for corrections, story ideas or questions. I read every message.</p>
+<label for="cf-name">Your name</label><input id="cf-name" name="name" autocomplete="name" required>
+<label for="cf-email">Your email, so I can reply</label><input id="cf-email" name="email" type="email" autocomplete="email" required>
+<label for="cf-text">Your message</label><textarea id="cf-text" name="message" required></textarea>
+<div class="hp" aria-hidden="true"><label>Leave this empty<input name="botcheck" tabindex="-1" autocomplete="off"></label></div>
+<button class="btn" type="submit">Send message</button>
+<p id="cf-msg" role="status"></p>
+</form>
+<script>
+(function(){
+  var KEY="";  /* Web3Forms access key goes here. The form stays hidden until it is set. */
+  var f=document.getElementById("cform"); if(!KEY||!f) return; f.hidden=false;
+  f.addEventListener("submit",function(e){
+    e.preventDefault();
+    var b=f.querySelector("button"),m=document.getElementById("cf-msg");
+    b.disabled=true; m.className=""; m.textContent="Sending...";
+    var d=new FormData(f); d.append("access_key",KEY); d.append("subject","New message from biffbifford.com"); d.append("from_name","BiffBifford website");
+    fetch("https://api.web3forms.com/submit",{method:"POST",body:d}).then(function(r){return r.json()}).then(function(j){
+      if(j.success){f.reset();m.textContent="Thank you. Your message was sent."}
+      else{m.className="err";m.textContent="Sorry, that did not send. Please message me on X instead."}
+      b.disabled=false;
+    }).catch(function(){m.className="err";m.textContent="Sorry, that did not send. Please message me on X instead.";b.disabled=false});
+  });
+})();
+</script>
 <h2>Corrections</h2>
 <p>If a date, name or trivia answer looks wrong, send me the story or question and what you believe is correct, with a source if you have one. I'll check it and fix it.</p>
 <h2>Copyright and takedown requests</h2>
