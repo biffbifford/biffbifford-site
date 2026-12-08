@@ -4,10 +4,21 @@ slug: lee-majors
 date: 2026-10-24
 summary: Lee Majors planned to be a football coach. One hit in his first college game changed everything, and it led to The Big Valley, The Six Million Dollar Man and The Fall Guy.
 tags: Television, Westerns, Action
+image: /blog/img/lee-majors-card.jpg
 xpost: https://x.com/TBifford
 ---
 
 For millions of us, Lee Majors was the man who could run 60 miles an hour and lift a car. But the real story begins much earlier, with a little boy who lost both parents before he was two.
+
+Did Lee Majors play pro football? No. He played college football, at Indiana University and then Eastern Kentucky, until a back injury ended his playing days. A 1983 UPI profile reported that he later won a tryout with the St. Louis Cardinals but did not make the team. He turned to acting instead.
+
+> Quick facts
+> Born: Harvey Lee Yeary, April 23, 1939, in Wyandotte, Michigan
+> College football: Indiana University on a scholarship, then Eastern Kentucky (1959)
+> Stage name: taken from Johnny Majors, the Tennessee football star he admired
+> Famous roles: Heath Barkley (*The Big Valley*), Steve Austin (*The Six Million Dollar Man*), Colt Seavers (*The Fall Guy*)
+
+![Lee Majors title card](/blog/img/lee-majors-card.jpg "Title card made for BiffBifford.com.")
 
 ## A boy named Harvey Lee Yeary
 
@@ -21,7 +32,7 @@ In 1960, he played his first college football game. Afterward, a severe back inj
 
 ## A new name and a new idea
 
-He chose the name Lee Majors in tribute to his childhood hero, Johnny Majors, a Tennessee football player who later became a coach there.
+He chose the name Lee Majors in tribute to his childhood hero, Johnny Majors, a Tennessee halfback who later became a head coach at Iowa State, Pittsburgh and Tennessee. The two are not related, though Lee was reportedly a regular sight on Johnny Majors' sidelines in his early coaching years at Pittsburgh and Tennessee.
 
 After college he moved to Los Angeles and took a job with the city's Recreation and Parks Department. Then someone suggested he try acting. That someone was Dick Clayton, who had been James Dean's agent, and he recommended acting school. Majors' first role, in the 1964 film Strait-Jacket, was too small to be credited.
 
