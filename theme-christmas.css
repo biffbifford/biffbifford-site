@@ -24,8 +24,9 @@ body{background:radial-gradient(ellipse at 50% -10%,#1d3a2a 0,#0F1411 62%) fixed
 
 /* Gentle snow (hidden for reduced motion) */
 .bb-leaves{position:fixed;inset:0;pointer-events:none;z-index:-1;overflow:hidden}
-.bb-leaf{position:absolute;top:-30px;width:14px;height:14px;opacity:.45;border-radius:50%;background:#fff;animation:bb-fall linear infinite}
+.bb-leaf{position:absolute;top:-30px;width:10px;height:10px;opacity:.35;border-radius:50%;background:#fff;animation:bb-fall linear infinite}
 @keyframes bb-fall{0%{transform:translate3d(0,-30px,0)}50%{transform:translate3d(25px,55vh,0)}100%{transform:translate3d(-15px,110vh,0)}}
+html:not(:has(#xreads)) .bb-leaves{display:none}
 @media (prefers-reduced-motion:reduce){.bb-leaves{display:none}}
 
 .feature-card,.blog-card,.tile,.card,.tg-card{border-color:rgba(232,190,85,.45)}

@@ -20,19 +20,21 @@ function inline(t) {
 
 function md(src) {
   const lines = src.split("\n"), out = [];
-  let para = [], list = [];
+  let para = [], list = [], qf = [];
   const flushP = () => { if (para.length) { out.push(`<p>${inline(para.join(" "))}</p>`); para = []; } };
   const flushL = () => { if (list.length) { out.push("<ul>" + list.map((i) => `<li>${inline(i)}</li>`).join("") + "</ul>"); list = []; } };
+  const flushQ = () => { if (qf.length) { const [t, ...r] = qf; out.push(`<aside class="facts"><h2>${inline(t)}</h2><ul>${r.map((i) => `<li>${inline(i)}</li>`).join("")}</ul></aside>`); qf = []; } };
   for (const raw of lines) {
     const l = raw.trimEnd();
-    if (!l.trim()) { flushP(); flushL(); continue; }
+    if (!l.trim()) { flushP(); flushL(); flushQ(); continue; }
     let m;
+    if ((m = l.match(/^>\s?(.*)/))) { flushP(); flushL(); qf.push(m[1].replace(/^-\s+/, "")); continue; }
     if ((m = l.match(/^!\[([^\]]*)\]\(([^\s)]+)(?:\s+"([^"]*)")?\)$/))) { flushP(); flushL(); out.push(`<figure class="pic"><img src="${esc(m[2])}" alt="${esc(m[1])}" loading="lazy">${m[3] ? `<figcaption>${inline(m[3])}</figcaption>` : ""}</figure>`); }
     else if ((m = l.match(/^##\s+(.*)/))) { flushP(); flushL(); out.push(`<h2>${inline(m[1])}</h2>`); }
     else if ((m = l.match(/^-\s+(.*)/))) { flushP(); list.push(m[1]); }
     else { flushL(); para.push(l.trim()); }
   }
-  flushP(); flushL();
+  flushP(); flushL(); flushQ();
   return out.join("\n");
 }
 
@@ -65,7 +67,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:3px}
 h1{font-family:"Fraunces",Georgia,serif;font-size:clamp(2.1rem,6.5vw,3.2rem);line-height:1.1;margin:8px 0 12px}
 article h2{font-family:"Fraunces",Georgia,serif;font-size:1.7rem;line-height:1.2;margin:2.2em 0 .4em;color:var(--gold)}
 article p{margin:0 0 1.1em}
-figure.pic{margin:1.6em 0}figure.pic img{display:block;width:100%;height:auto;border:1px solid var(--gold-dim)}figure.pic figcaption{font-size:.95rem;color:var(--gold-dim);margin-top:8px;line-height:1.4}
+aside.facts{margin:1.6em 0;padding:16px 20px;background:var(--soft);border:1px solid var(--gold-dim);border-left:4px solid var(--gold)}aside.facts h2{margin:0 0 6px;font-size:1.25rem}aside.facts ul{margin:0;padding-left:1.2em}aside.facts li{margin:.35em 0}figure.pic{margin:1.6em 0}figure.pic img{display:block;width:100%;height:auto;border:1px solid var(--gold-dim)}figure.pic figcaption{font-size:.95rem;color:var(--gold-dim);margin-top:8px;line-height:1.4}
 article ul{padding-left:1.2em;margin:0 0 1.2em}
 article li{margin-bottom:.8em}
 .meta{color:var(--steel);font-size:1rem;margin-bottom:28px}

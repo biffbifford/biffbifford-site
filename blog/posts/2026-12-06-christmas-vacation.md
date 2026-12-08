@@ -9,6 +9,13 @@ xpost: https://x.com/TBifford
 
 Ask a fan of *National Lampoon's Christmas Vacation* for a favorite line, and you will get one in about two seconds. The movie came out on December 1, 1989, and critics gave it mixed reviews. Today it is one of the most quoted holiday comedies there is.
 
+> Quick facts
+> Released: December 1, 1989
+> Written by: John Hughes, from his 1980 *National Lampoon* story "Christmas '59"
+> Director: Jeremiah Chechik, in his first feature
+> Filmed: March to June 1989, in Colorado and on the Warner Bros. lot in Burbank
+> Cost and earnings: about $25 million to make, and over $70 million at the box office (sources differ on exact figures)
+
 ## It started as a magazine story
 
 The film came from a short story by John Hughes called "Christmas '59," which ran in *National Lampoon* magazine in December 1980. The first *Vacation* movie (1983) had also grown out of a Hughes story in the same magazine.

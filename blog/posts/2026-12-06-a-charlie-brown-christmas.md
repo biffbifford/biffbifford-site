@@ -11,6 +11,14 @@ xpost: https://x.com/TBifford
 
 On December 9, 1965, CBS aired a half-hour cartoon about a boy who could not find the Christmas spirit. The network's executives had seen it before it aired, and by most accounts they did not like it. The people who made it were worried too. Today it is one of the most-watched holiday traditions on television.
 
+> Quick facts
+> First aired: December 9, 1965, on CBS
+> Made by: Lee Mendelson (producer), Bill Melendez (director), Charles M. Schulz (writer)
+> Music: Vince Guaraldi, a jazz score
+> Sponsor: Coca-Cola, through the McCann-Erickson agency
+> Reported budget: $76,000
+> Awards: an Emmy and a Peabody
+
 ![A Charlie Brown Christmas title card](/blog/img/charlie-brown-christmas-card.jpg "Title card made for BiffBifford.com.")
 
 ## It began with Coca-Cola
