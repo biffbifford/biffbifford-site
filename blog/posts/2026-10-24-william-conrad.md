@@ -4,12 +4,24 @@ slug: william-conrad
 date: 2026-10-24
 summary: William Conrad was Matt Dillon on radio for nine years. Then Gunsmoke went to television, and CBS cast someone else. What happened next is better than the story you may know.
 tags: Television, Westerns, Radio
+image: /blog/img/william-conrad-card.jpg
 xpost: https://x.com/TBifford
 ---
 
 If you grew up with Gunsmoke, you know James Arness: tall, quiet, and unmistakably Marshal Dillon. But before Arness ever put on the badge, another man owned the role. He had never been seen in it, because he had only ever been heard.
 
 His name was William Conrad, and his voice came first.
+
+Who played Matt Dillon on *Gunsmoke* radio? William Conrad did, for the whole run, from 1952 to 1961. When the show moved to television, James Arness got the part. How much did William Conrad weigh? When *Cannon* began in 1971, about 230 pounds, and the show joked about it.
+
+> Quick facts
+> Born: John William Cann Jr., September 27, 1920, in Louisville, Kentucky
+> Died: February 11, 1994, at age 73
+> Radio: Matt Dillon on *Gunsmoke* radio, 480 episodes, 1952 to 1961
+> Narrator: *The Rocky and Bullwinkle Show* (1959 to 1964) and *The Fugitive* (1963 to 1967)
+> Star: Frank Cannon in *Cannon*, on CBS from 1971 to 1976
+
+![William Conrad title card](/blog/img/william-conrad-card.jpg "Title card made for BiffBifford.com.")
 
 ## A voice that was everywhere
 
