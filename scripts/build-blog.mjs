@@ -67,7 +67,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:3px}
 h1{font-family:"Fraunces",Georgia,serif;font-size:clamp(2.1rem,6.5vw,3.2rem);line-height:1.1;margin:8px 0 12px}
 article h2{font-family:"Fraunces",Georgia,serif;font-size:1.7rem;line-height:1.2;margin:2.2em 0 .4em;color:var(--gold)}
 article p{margin:0 0 1.1em}
-aside.facts{margin:1.6em 0;padding:16px 20px;background:var(--soft);border:1px solid var(--gold-dim);border-left:4px solid var(--gold)}aside.facts h2{margin:0 0 6px;font-size:1.25rem}aside.facts ul{margin:0;padding-left:1.2em}aside.facts li{margin:.35em 0}figure.pic{margin:1.6em 0}figure.pic img{display:block;width:100%;height:auto;border:1px solid var(--gold-dim)}figure.pic figcaption{font-size:.95rem;color:var(--gold-dim);margin-top:8px;line-height:1.4}
+section.sharebox{margin:2.2em 0 0;padding:20px 22px;background:var(--soft);border:1px solid var(--gold-dim);border-top:4px solid var(--gold)}section.sharebox h2{font-family:Fraunces,Georgia,serif;font-size:1.4rem;margin:0 0 12px}section.sharebox h2:not(:first-child){margin-top:1.4em}section.sharebox .row{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 10px}section.sharebox .btn{font-size:1rem;padding:10px 18px;cursor:pointer}section.sharebox .copied{min-height:1.4em;margin:4px 0 0;font-size:.95rem;color:var(--gold)}aside.facts{margin:1.6em 0;padding:16px 20px;background:var(--soft);border:1px solid var(--gold-dim);border-left:4px solid var(--gold)}aside.facts h2{margin:0 0 6px;font-size:1.25rem}aside.facts ul{margin:0;padding-left:1.2em}aside.facts li{margin:.35em 0}figure.pic{margin:1.6em 0}figure.pic img{display:block;width:100%;height:auto;border:1px solid var(--gold-dim)}figure.pic figcaption{font-size:.95rem;color:var(--gold-dim);margin-top:8px;line-height:1.4}
 article ul{padding-left:1.2em;margin:0 0 1.2em}
 article li{margin-bottom:.8em}
 .meta{color:var(--steel);font-size:1rem;margin-bottom:28px}
@@ -110,6 +110,19 @@ for (const f of files) posts.push(parse(f, await readFile(`blog/posts/${f}`, "ut
 // Newest first. For stories on the same day, a higher "order:" in the front matter goes first.
 posts.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : (Number(b.order) || 0) - (Number(a.order) || 0)));
 
+
+function share(p, url, tweet) {
+  const fb = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`;
+  const tg = `https://t.me/share/url?url=${encodeURIComponent(url)}&text=${encodeURIComponent(p.title)}`;
+  return `<section class="sharebox" aria-label="Share this story"><h2>Enjoyed this story? Share it.</h2>
+<div class="row"><a class="btn" href="${tweet}" target="_blank" rel="noopener">Share on X</a><a class="btn alt" href="${fb}" target="_blank" rel="noopener">Facebook</a><a class="btn alt" href="${tg}" target="_blank" rel="noopener">Telegram</a><button class="btn alt" type="button" data-copy="${url}">Copy link</button></div>
+<p class="copied" role="status"></p>
+<h2>Follow BiffBifford</h2>
+<div class="row"><a class="btn alt" href="https://x.com/TBifford" target="_blank" rel="noopener">X</a><a class="btn alt" href="https://www.tiktok.com/@biffbifford" target="_blank" rel="noopener">TikTok</a><a class="btn alt" href="https://www.youtube.com/@biffbifford" target="_blank" rel="noopener">YouTube</a><a class="btn alt" href="https://t.me/biffbifford" target="_blank" rel="noopener">Telegram channel</a></div>
+<div class="row"><a class="btn alt" href="/challenge.html">Play the Daily Challenge</a><a class="btn alt" href="/contact.html">Send a message</a></div></section>
+<script>document.querySelectorAll("[data-copy]").forEach(function(b){b.addEventListener("click",function(){var m=b.closest(".sharebox").querySelector(".copied");function ok(){m.textContent="Link copied."}function no(){m.textContent="Could not copy. Press and hold the page address to copy it."}if(navigator.clipboard){navigator.clipboard.writeText(b.dataset.copy).then(ok,no)}else{no()}})})</script>`;
+}
+
 for (const p of posts) {
   const url = `${SITE}/blog/${p.slug}.html`;
   const ogimg = p.image ? `${SITE}${p.image}` : `${SITE}/og-image.png`;
@@ -119,7 +132,7 @@ for (const p of posts) {
   const more = others.length ? `<h2 style="font-family:Fraunces,Georgia,serif;font-size:1.5rem;margin-top:2em">More from the blog</h2>` + others.map((o) => `<a class="card" href="/blog/${o.slug}.html"><p class="meta">${prettyDate(o.date)}</p><h2>${esc(o.title)}</h2><p>${esc(o.summary)}</p></a>`).join("") : "";
   const html = HEAD(`${p.title} | BiffBifford`, p.summary, url, ld, ogimg) +
     `${p.memorial ? `<p class="memorial">In memoriam · ${esc(p.memorial)}</p>` : ""}<p class="kicker">${esc(p.tags || "The Blog")}</p><article><h1>${esc(p.title)}</h1><p class="meta">By Biff Bifford · ${prettyDate(p.date)}</p>\n${md(p.body)}</article>
-<div class="row"><a class="btn" href="${tweet}" target="_blank" rel="noopener">Share on X</a><a class="btn alt" href="/challenge.html">Play the Daily Challenge</a></div>${more}` + FOOT;
+${share(p, url, tweet)}${more}` + FOOT;
   await writeFile(`blog/${p.slug}.html`, html);
 }
 
