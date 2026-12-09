@@ -16,7 +16,7 @@ On December 9, 1965, CBS aired a half-hour cartoon about a boy who could not fin
 > Made by: Lee Mendelson (producer), Bill Melendez (director), Charles M. Schulz (writer)
 > Music: Vince Guaraldi, a jazz score
 > Sponsor: Coca-Cola, through the McCann-Erickson agency
-> Reported budget: $76,000
+> Reported budget: between $76,000 and $96,000 (sources differ)
 > Awards: an Emmy and a Peabody
 
 ![A Charlie Brown Christmas title card](/blog/img/charlie-brown-christmas-card.jpg "Title card made for BiffBifford.com.")
@@ -27,7 +27,7 @@ In 1965, McCann-Erickson, the ad agency for Coca-Cola, asked producer Lee Mendel
 
 Schulz had a reason to trust Mendelson. He had liked Mendelson's earlier documentary about baseball star Willie Mays, *A Man Named Mays*. He agreed to work with him on one condition: animator Bill Melendez would do the animation.
 
-The three men had about six months to make it. Coca-Cola wanted an hour. Melendez said that was impossible in the time they had, so they settled on a half-hour. The budget was reported as $76,000.
+The three men had about six months to make it. Coca-Cola wanted an hour. Melendez said that was impossible in the time they had, so they settled on a half-hour. The budget was reported at somewhere between $76,000 and $96,000, depending on the source.
 
 ## The rules they broke
 
