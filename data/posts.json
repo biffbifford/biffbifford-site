@@ -1,32 +1,43 @@
 {
-  "updated_at": "2026-12-08T23:16:56.419Z",
+  "updated_at": "2026-12-09T10:20:37.273Z",
   "account": {
-    "followers": 79303,
-    "following": 28293,
-    "posts": 72910,
+    "followers": 79302,
+    "following": 28294,
+    "posts": 72920,
     "listed": 96
   },
   "tweets": [
     {
+      "id": "2130444814575653124",
+      "text": "🎖️ Harry Morgan's first M*A*S*H role lasted ONE episode, and he played a general so unhinged he wanted to move the 4077th closer to the front lines.\n\nIt even earned him an Emmy nomination. One year later, he came back to the camp for good, as the steady, beloved Colonel Potter. https://t.co/RZDdoCCkAx",
+      "created_at": "2026-12-08T23:30:00.000Z",
+      "likes": 76,
+      "retweets": 3,
+      "replies": 6,
+      "quotes": 1,
+      "impression_count": 1640,
+      "url": "https://x.com/TBifford/status/2130444814575653124"
+    },
+    {
       "id": "2130391970174717965",
       "text": "🐎 Richard Farnsworth spent more than 30 years as a Hollywood stuntman, riding and falling off horses for other stars.\n\nThen, at 58, he got an Oscar nomination for Comes a Horseman.\n\nAt 79, The Straight Story made him one of the oldest Best Actor nominees in Oscar history.\n\nTalk https://t.co/ThXFs4uXxt",
       "created_at": "2026-12-08T20:00:01.000Z",
-      "likes": 28,
-      "retweets": 2,
-      "replies": 4,
+      "likes": 84,
+      "retweets": 6,
+      "replies": 9,
       "quotes": 0,
-      "impression_count": 873,
+      "impression_count": 1989,
       "url": "https://x.com/TBifford/status/2130391970174717965"
     },
     {
       "id": "2130354218112594320",
       "text": "🎸 Kurt Russell's first movie job? Kicking Elvis.\n\nHe was 11. Then came his own TV western, Gilligan's Island, a 10-year Disney contract, and a pro baseball career that ended with a torn shoulder.\n\nSix years later, the kid who kicked Elvis played Elvis.\n\nWhat's your favorite Kurt https://t.co/XwZa3X2F0P",
       "created_at": "2026-12-08T17:30:00.000Z",
-      "likes": 8,
+      "likes": 9,
       "retweets": 0,
       "replies": 2,
       "quotes": 0,
-      "impression_count": 682,
+      "impression_count": 1040,
       "url": "https://x.com/TBifford/status/2130354218112594320"
     },
     {
@@ -37,7 +48,7 @@
       "retweets": 2,
       "replies": 3,
       "quotes": 0,
-      "impression_count": 990,
+      "impression_count": 1001,
       "url": "https://x.com/TBifford/status/2130029587333628130"
     },
     {
@@ -59,7 +70,7 @@
       "retweets": 8,
       "replies": 7,
       "quotes": 0,
-      "impression_count": 2531,
+      "impression_count": 2544,
       "url": "https://x.com/TBifford/status/2129991830905172340"
     },
     {
@@ -70,7 +81,7 @@
       "retweets": 5,
       "replies": 5,
       "quotes": 0,
-      "impression_count": 2426,
+      "impression_count": 2430,
       "url": "https://x.com/TBifford/status/2129629694148608056"
     },
     {
@@ -81,7 +92,7 @@
       "retweets": 2,
       "replies": 2,
       "quotes": 1,
-      "impression_count": 2289,
+      "impression_count": 2290,
       "url": "https://x.com/TBifford/status/2129267809544790373"
     },
     {
@@ -92,7 +103,7 @@
       "retweets": 0,
       "replies": 14,
       "quotes": 0,
-      "impression_count": 1593,
+      "impression_count": 1603,
       "url": "https://x.com/TBifford/status/2129033020904743128"
     },
     {
@@ -103,19 +114,8 @@
       "retweets": 0,
       "replies": 0,
       "quotes": 0,
-      "impression_count": 242,
+      "impression_count": 246,
       "url": "https://x.com/TBifford/status/2128971828517339193"
-    },
-    {
-      "id": "2128942425502609466",
-      "text": "🤖 The Lost in Space Robot was really two men: one inside it, one at a microphone.\n\nActor Bob May wore the suit and tapped a key to flash its chest lights as he spoke. Then the show's narrator, Dick Tufeld, dubbed the voice in later.\n\nDanger, Will Robinson! 🚨 https://t.co/y90YMAgohu",
-      "created_at": "2026-12-04T20:00:02.000Z",
-      "likes": 35,
-      "retweets": 2,
-      "replies": 5,
-      "quotes": 0,
-      "impression_count": 1852,
-      "url": "https://x.com/TBifford/status/2128942425502609466"
     }
   ]
 }
