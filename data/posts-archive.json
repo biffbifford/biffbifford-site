@@ -1,40 +1,100 @@
 {
   "posts": [
     {
+      "id": "2130789803343876520",
+      "text": "📖 Here it is, for less than a cup of coffee: https://t.co/RvyftFWWAf\n\nWhat did your grandmother make that stretched a dollar? I'd love to hear it for Vol. 2.",
+      "created_at": "2026-12-09T22:20:51.000Z",
+      "likes": 1,
+      "retweets": 0,
+      "replies": 0,
+      "quotes": 0,
+      "impression_count": 150,
+      "url": "https://x.com/TBifford/status/2130789803343876520",
+      "metrics_updated_at": "2026-12-10T02:37:13.967Z"
+    },
+    {
+      "id": "2130789149795844405",
+      "text": "🍞 My grandmother made bread with the water she boiled potatoes in. Nothing got wasted in her kitchen.\n\nSo I gathered 23 Depression-era recipes and food tricks, from the bacon grease jar to the hay box, and paired every one with a classic movie from the era.\n\nGrandmother's Thrift https://t.co/uWdBG7SXFb",
+      "created_at": "2026-12-09T22:18:16.000Z",
+      "likes": 4,
+      "retweets": 1,
+      "replies": 2,
+      "quotes": 0,
+      "impression_count": 399,
+      "url": "https://x.com/TBifford/status/2130789149795844405",
+      "metrics_updated_at": "2026-12-10T02:37:13.967Z"
+    },
+    {
+      "id": "2130754362242744733",
+      "text": "🩺 Before he was Hawkeye, Alan Alda was a 7-year-old with polio.\n\nHis parents treated him at home for months, wrapping his legs in hot wool blankets every few hours.\n\nHe recovered, and grew up to play TV's most famous doctor for 11 years. https://t.co/XQ8749QBQX",
+      "created_at": "2026-12-09T20:00:02.000Z",
+      "likes": 11,
+      "retweets": 2,
+      "replies": 0,
+      "quotes": 0,
+      "impression_count": 695,
+      "url": "https://x.com/TBifford/status/2130754362242744733",
+      "metrics_updated_at": "2026-12-10T02:37:13.967Z"
+    },
+    {
+      "id": "2130722974630068379",
+      "text": "🏁 Think about everything that came after that ear infection: an Oscar for The Color of Money, a 2nd-place finish at the 24 Hours of Le Mans, and Newman's Own, which gives all of its profits to charity. One lucky break, a whole lot of good.",
+      "created_at": "2026-12-09T17:55:18.000Z",
+      "likes": 4,
+      "retweets": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impression_count": 131,
+      "url": "https://x.com/TBifford/status/2130722974630068379",
+      "metrics_updated_at": "2026-12-10T02:37:13.967Z"
+    },
+    {
+      "id": "2130716607412658454",
+      "text": "🎖️ Paul Newman wanted to fly Navy planes in WWII. One thing stopped him: he was color-blind.\n\nSo he flew as a radioman and gunner instead. In 1945, his pilot's ear infection kept their crew behind. The rest of his unit went to the USS Bunker Hill, which kamikazes hit days later. https://t.co/wuERYnqc17",
+      "created_at": "2026-12-09T17:30:00.000Z",
+      "likes": 13,
+      "retweets": 1,
+      "replies": 1,
+      "quotes": 0,
+      "impression_count": 698,
+      "url": "https://x.com/TBifford/status/2130716607412658454",
+      "metrics_updated_at": "2026-12-10T02:37:13.967Z"
+    },
+    {
       "id": "2130444814575653124",
       "text": "🎖️ Harry Morgan's first M*A*S*H role lasted ONE episode, and he played a general so unhinged he wanted to move the 4077th closer to the front lines.\n\nIt even earned him an Emmy nomination. One year later, he came back to the camp for good, as the steady, beloved Colonel Potter. https://t.co/RZDdoCCkAx",
       "created_at": "2026-12-08T23:30:00.000Z",
-      "likes": 76,
-      "retweets": 3,
-      "replies": 6,
+      "likes": 175,
+      "retweets": 9,
+      "replies": 9,
       "quotes": 1,
-      "impression_count": 1640,
+      "impression_count": 3044,
       "url": "https://x.com/TBifford/status/2130444814575653124",
-      "metrics_updated_at": "2026-12-09T10:20:37.273Z"
+      "metrics_updated_at": "2026-12-10T02:37:13.967Z"
     },
     {
       "id": "2130391970174717965",
       "text": "🐎 Richard Farnsworth spent more than 30 years as a Hollywood stuntman, riding and falling off horses for other stars.\n\nThen, at 58, he got an Oscar nomination for Comes a Horseman.\n\nAt 79, The Straight Story made him one of the oldest Best Actor nominees in Oscar history.\n\nTalk https://t.co/ThXFs4uXxt",
       "created_at": "2026-12-08T20:00:01.000Z",
-      "likes": 84,
-      "retweets": 6,
-      "replies": 9,
+      "likes": 111,
+      "retweets": 8,
+      "replies": 10,
       "quotes": 0,
-      "impression_count": 1989,
+      "impression_count": 2670,
       "url": "https://x.com/TBifford/status/2130391970174717965",
-      "metrics_updated_at": "2026-12-09T10:20:37.273Z"
+      "metrics_updated_at": "2026-12-10T02:37:13.967Z"
     },
     {
       "id": "2130354218112594320",
       "text": "🎸 Kurt Russell's first movie job? Kicking Elvis.\n\nHe was 11. Then came his own TV western, Gilligan's Island, a 10-year Disney contract, and a pro baseball career that ended with a torn shoulder.\n\nSix years later, the kid who kicked Elvis played Elvis.\n\nWhat's your favorite Kurt https://t.co/XwZa3X2F0P",
       "created_at": "2026-12-08T17:30:00.000Z",
-      "likes": 9,
+      "likes": 10,
       "retweets": 0,
       "replies": 2,
       "quotes": 0,
-      "impression_count": 1040,
+      "impression_count": 1409,
       "url": "https://x.com/TBifford/status/2130354218112594320",
-      "metrics_updated_at": "2026-12-09T10:20:37.273Z"
+      "metrics_updated_at": "2026-12-10T02:37:13.967Z"
     },
     {
       "id": "2130029587333628130",
@@ -44,9 +104,9 @@
       "retweets": 2,
       "replies": 3,
       "quotes": 0,
-      "impression_count": 1001,
+      "impression_count": 1011,
       "url": "https://x.com/TBifford/status/2130029587333628130",
-      "metrics_updated_at": "2026-12-09T10:20:37.273Z"
+      "metrics_updated_at": "2026-12-10T02:37:13.967Z"
     },
     {
       "id": "2130000293559672902",
@@ -56,9 +116,9 @@
       "retweets": 0,
       "replies": 0,
       "quotes": 0,
-      "impression_count": 193,
+      "impression_count": 198,
       "url": "https://x.com/TBifford/status/2130000293559672902",
-      "metrics_updated_at": "2026-12-09T10:20:37.273Z"
+      "metrics_updated_at": "2026-12-10T02:37:13.967Z"
     },
     {
       "id": "2129991830905172340",
@@ -68,9 +128,9 @@
       "retweets": 8,
       "replies": 7,
       "quotes": 0,
-      "impression_count": 2544,
+      "impression_count": 2561,
       "url": "https://x.com/TBifford/status/2129991830905172340",
-      "metrics_updated_at": "2026-12-09T10:20:37.273Z"
+      "metrics_updated_at": "2026-12-10T02:37:13.967Z"
     },
     {
       "id": "2129629694148608056",
@@ -80,9 +140,9 @@
       "retweets": 5,
       "replies": 5,
       "quotes": 0,
-      "impression_count": 2430,
+      "impression_count": 2439,
       "url": "https://x.com/TBifford/status/2129629694148608056",
-      "metrics_updated_at": "2026-12-09T10:20:37.273Z"
+      "metrics_updated_at": "2026-12-10T02:37:13.967Z"
     },
     {
       "id": "2129267809544790373",
@@ -92,9 +152,9 @@
       "retweets": 2,
       "replies": 2,
       "quotes": 1,
-      "impression_count": 2290,
+      "impression_count": 2292,
       "url": "https://x.com/TBifford/status/2129267809544790373",
-      "metrics_updated_at": "2026-12-09T10:20:37.273Z"
+      "metrics_updated_at": "2026-12-10T02:37:13.967Z"
     },
     {
       "id": "2129033020904743128",
@@ -104,9 +164,9 @@
       "retweets": 0,
       "replies": 14,
       "quotes": 0,
-      "impression_count": 1603,
+      "impression_count": 1626,
       "url": "https://x.com/TBifford/status/2129033020904743128",
-      "metrics_updated_at": "2026-12-09T10:20:37.273Z"
+      "metrics_updated_at": "2026-12-10T02:37:13.967Z"
     },
     {
       "id": "2128971828517339193",
@@ -116,9 +176,9 @@
       "retweets": 0,
       "replies": 0,
       "quotes": 0,
-      "impression_count": 246,
+      "impression_count": 249,
       "url": "https://x.com/TBifford/status/2128971828517339193",
-      "metrics_updated_at": "2026-12-09T10:20:37.273Z"
+      "metrics_updated_at": "2026-12-10T02:37:13.967Z"
     },
     {
       "id": "2128942425502609466",
@@ -128,9 +188,9 @@
       "retweets": 2,
       "replies": 5,
       "quotes": 0,
-      "impression_count": 1860,
+      "impression_count": 1881,
       "url": "https://x.com/TBifford/status/2128942425502609466",
-      "metrics_updated_at": "2026-12-09T10:20:37.273Z"
+      "metrics_updated_at": "2026-12-10T02:37:13.967Z"
     },
     {
       "id": "2128904666591510636",
@@ -140,9 +200,9 @@
       "retweets": 4,
       "replies": 5,
       "quotes": 0,
-      "impression_count": 1562,
+      "impression_count": 1578,
       "url": "https://x.com/TBifford/status/2128904666591510636",
-      "metrics_updated_at": "2026-12-09T10:20:37.273Z"
+      "metrics_updated_at": "2026-12-10T02:37:13.967Z"
     },
     {
       "id": "2128670632833364023",
@@ -154,7 +214,7 @@
       "quotes": 0,
       "impression_count": 720,
       "url": "https://x.com/TBifford/status/2128670632833364023",
-      "metrics_updated_at": "2026-12-09T10:20:37.273Z"
+      "metrics_updated_at": "2026-12-10T02:37:13.967Z"
     },
     {
       "id": "2128580032066957459",
@@ -164,9 +224,9 @@
       "retweets": 4,
       "replies": 4,
       "quotes": 0,
-      "impression_count": 1192,
+      "impression_count": 1193,
       "url": "https://x.com/TBifford/status/2128580032066957459",
-      "metrics_updated_at": "2026-12-09T10:20:37.273Z"
+      "metrics_updated_at": "2026-12-10T02:37:13.967Z"
     },
     {
       "id": "2128557382774989291",
@@ -176,9 +236,9 @@
       "retweets": 10,
       "replies": 9,
       "quotes": 0,
-      "impression_count": 5098,
+      "impression_count": 5103,
       "url": "https://x.com/TBifford/status/2128557382774989291",
-      "metrics_updated_at": "2026-12-09T10:20:37.273Z"
+      "metrics_updated_at": "2026-12-10T02:37:13.967Z"
     },
     {
       "id": "2128531131385450656",
@@ -188,9 +248,9 @@
       "retweets": 0,
       "replies": 1,
       "quotes": 0,
-      "impression_count": 195,
+      "impression_count": 197,
       "url": "https://x.com/TBifford/status/2128531131385450656",
-      "metrics_updated_at": "2026-12-09T10:20:37.273Z"
+      "metrics_updated_at": "2026-12-10T02:37:13.967Z"
     },
     {
       "id": "2128308236168102122",

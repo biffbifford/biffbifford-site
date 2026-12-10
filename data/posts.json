@@ -1,43 +1,98 @@
 {
-  "updated_at": "2026-12-09T10:20:37.273Z",
+  "updated_at": "2026-12-10T02:37:13.967Z",
   "account": {
-    "followers": 79302,
-    "following": 28294,
-    "posts": 72920,
+    "followers": 79285,
+    "following": 28291,
+    "posts": 72934,
     "listed": 96
   },
   "tweets": [
     {
+      "id": "2130789803343876520",
+      "text": "📖 Here it is, for less than a cup of coffee: https://t.co/RvyftFWWAf\n\nWhat did your grandmother make that stretched a dollar? I'd love to hear it for Vol. 2.",
+      "created_at": "2026-12-09T22:20:51.000Z",
+      "likes": 1,
+      "retweets": 0,
+      "replies": 0,
+      "quotes": 0,
+      "impression_count": 150,
+      "url": "https://x.com/TBifford/status/2130789803343876520"
+    },
+    {
+      "id": "2130789149795844405",
+      "text": "🍞 My grandmother made bread with the water she boiled potatoes in. Nothing got wasted in her kitchen.\n\nSo I gathered 23 Depression-era recipes and food tricks, from the bacon grease jar to the hay box, and paired every one with a classic movie from the era.\n\nGrandmother's Thrift https://t.co/uWdBG7SXFb",
+      "created_at": "2026-12-09T22:18:16.000Z",
+      "likes": 4,
+      "retweets": 1,
+      "replies": 2,
+      "quotes": 0,
+      "impression_count": 399,
+      "url": "https://x.com/TBifford/status/2130789149795844405"
+    },
+    {
+      "id": "2130754362242744733",
+      "text": "🩺 Before he was Hawkeye, Alan Alda was a 7-year-old with polio.\n\nHis parents treated him at home for months, wrapping his legs in hot wool blankets every few hours.\n\nHe recovered, and grew up to play TV's most famous doctor for 11 years. https://t.co/XQ8749QBQX",
+      "created_at": "2026-12-09T20:00:02.000Z",
+      "likes": 11,
+      "retweets": 2,
+      "replies": 0,
+      "quotes": 0,
+      "impression_count": 695,
+      "url": "https://x.com/TBifford/status/2130754362242744733"
+    },
+    {
+      "id": "2130722974630068379",
+      "text": "🏁 Think about everything that came after that ear infection: an Oscar for The Color of Money, a 2nd-place finish at the 24 Hours of Le Mans, and Newman's Own, which gives all of its profits to charity. One lucky break, a whole lot of good.",
+      "created_at": "2026-12-09T17:55:18.000Z",
+      "likes": 4,
+      "retweets": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impression_count": 131,
+      "url": "https://x.com/TBifford/status/2130722974630068379"
+    },
+    {
+      "id": "2130716607412658454",
+      "text": "🎖️ Paul Newman wanted to fly Navy planes in WWII. One thing stopped him: he was color-blind.\n\nSo he flew as a radioman and gunner instead. In 1945, his pilot's ear infection kept their crew behind. The rest of his unit went to the USS Bunker Hill, which kamikazes hit days later. https://t.co/wuERYnqc17",
+      "created_at": "2026-12-09T17:30:00.000Z",
+      "likes": 13,
+      "retweets": 1,
+      "replies": 1,
+      "quotes": 0,
+      "impression_count": 698,
+      "url": "https://x.com/TBifford/status/2130716607412658454"
+    },
+    {
       "id": "2130444814575653124",
       "text": "🎖️ Harry Morgan's first M*A*S*H role lasted ONE episode, and he played a general so unhinged he wanted to move the 4077th closer to the front lines.\n\nIt even earned him an Emmy nomination. One year later, he came back to the camp for good, as the steady, beloved Colonel Potter. https://t.co/RZDdoCCkAx",
       "created_at": "2026-12-08T23:30:00.000Z",
-      "likes": 76,
-      "retweets": 3,
-      "replies": 6,
+      "likes": 175,
+      "retweets": 9,
+      "replies": 9,
       "quotes": 1,
-      "impression_count": 1640,
+      "impression_count": 3044,
       "url": "https://x.com/TBifford/status/2130444814575653124"
     },
     {
       "id": "2130391970174717965",
       "text": "🐎 Richard Farnsworth spent more than 30 years as a Hollywood stuntman, riding and falling off horses for other stars.\n\nThen, at 58, he got an Oscar nomination for Comes a Horseman.\n\nAt 79, The Straight Story made him one of the oldest Best Actor nominees in Oscar history.\n\nTalk https://t.co/ThXFs4uXxt",
       "created_at": "2026-12-08T20:00:01.000Z",
-      "likes": 84,
-      "retweets": 6,
-      "replies": 9,
+      "likes": 111,
+      "retweets": 8,
+      "replies": 10,
       "quotes": 0,
-      "impression_count": 1989,
+      "impression_count": 2670,
       "url": "https://x.com/TBifford/status/2130391970174717965"
     },
     {
       "id": "2130354218112594320",
       "text": "🎸 Kurt Russell's first movie job? Kicking Elvis.\n\nHe was 11. Then came his own TV western, Gilligan's Island, a 10-year Disney contract, and a pro baseball career that ended with a torn shoulder.\n\nSix years later, the kid who kicked Elvis played Elvis.\n\nWhat's your favorite Kurt https://t.co/XwZa3X2F0P",
       "created_at": "2026-12-08T17:30:00.000Z",
-      "likes": 9,
+      "likes": 10,
       "retweets": 0,
       "replies": 2,
       "quotes": 0,
-      "impression_count": 1040,
+      "impression_count": 1409,
       "url": "https://x.com/TBifford/status/2130354218112594320"
     },
     {
@@ -48,7 +103,7 @@
       "retweets": 2,
       "replies": 3,
       "quotes": 0,
-      "impression_count": 1001,
+      "impression_count": 1011,
       "url": "https://x.com/TBifford/status/2130029587333628130"
     },
     {
@@ -59,63 +114,8 @@
       "retweets": 0,
       "replies": 0,
       "quotes": 0,
-      "impression_count": 193,
+      "impression_count": 198,
       "url": "https://x.com/TBifford/status/2130000293559672902"
-    },
-    {
-      "id": "2129991830905172340",
-      "text": "⚓ On December 7, 1941, a 19-year-old Navy radioman named Jason Robards was at sea aboard the cruiser USS Northampton, returning to Pearl Harbor.\n\nA year later, the Northampton was torpedoed and sank. Robards survived.\n\nSomewhere along the way, he picked up a Eugene O'Neill play https://t.co/5jwiMIQtvV",
-      "created_at": "2026-12-07T17:30:00.000Z",
-      "likes": 52,
-      "retweets": 8,
-      "replies": 7,
-      "quotes": 0,
-      "impression_count": 2544,
-      "url": "https://x.com/TBifford/status/2129991830905172340"
-    },
-    {
-      "id": "2129629694148608056",
-      "text": "🌹 \"I'm sorry, but... he stays. Live with it.\"\n\nIn 1954, a young Betty White had her own TV show. She gave a tap dancer named Arthur Duncan his start on national TV.\n\nSome viewers in the South demanded she take him off the air because he was Black.\n\nBetty refused, and gave him https://t.co/oB9kqsfSVL",
-      "created_at": "2026-12-06T17:31:00.000Z",
-      "likes": 34,
-      "retweets": 5,
-      "replies": 5,
-      "quotes": 0,
-      "impression_count": 2430,
-      "url": "https://x.com/TBifford/status/2129629694148608056"
-    },
-    {
-      "id": "2129267809544790373",
-      "text": "🦇 Adam West turned down James Bond.\n\nAround 1970, when the 007 producers needed a new Bond, they talked with TV's Batman. West said no. He believed Bond should be played by a Brit.\n\nDecades later he became Mayor Adam West on Family Guy. And when he died in 2017, Los Angeles lit https://t.co/SaNqlQuK8G",
-      "created_at": "2026-12-05T17:33:00.000Z",
-      "likes": 30,
-      "retweets": 2,
-      "replies": 2,
-      "quotes": 1,
-      "impression_count": 2290,
-      "url": "https://x.com/TBifford/status/2129267809544790373"
-    },
-    {
-      "id": "2129033020904743128",
-      "text": "📺 What's the very first TV show you remember watching?\n\nI'll go first in the replies 👇",
-      "created_at": "2026-12-05T02:00:02.000Z",
-      "likes": 8,
-      "retweets": 0,
-      "replies": 14,
-      "quotes": 0,
-      "impression_count": 1603,
-      "url": "https://x.com/TBifford/status/2129033020904743128"
-    },
-    {
-      "id": "2128971828517339193",
-      "text": "🤖 Bonus fact: the Robot's designer, Robert Kinoshita, also created Robby the Robot for Forbidden Planet (1956). Kinoshita nicknamed his Lost in Space robot \"Blinky,\" and the two robots even faced off in the 1966 episode \"War of the Robots.\" Kinoshita lived to 100!\n\nWho was your",
-      "created_at": "2026-12-04T21:56:52.000Z",
-      "likes": 3,
-      "retweets": 0,
-      "replies": 0,
-      "quotes": 0,
-      "impression_count": 246,
-      "url": "https://x.com/TBifford/status/2128971828517339193"
     }
   ]
 }
