@@ -1,12 +1,15 @@
 ---
-title: The Football Player Who Wasn't Supposed to Be a Star
+title: Lee Majors, the Football Player Who Wasn't Supposed to Be a Star
 slug: lee-majors
-date: 2026-10-24
-summary: Lee Majors planned to be a football coach. One hit in his first college game changed everything, and it led to The Big Valley, The Six Million Dollar Man and The Fall Guy.
-tags: Television, Westerns, Action
+date: 2026-12-13
+summary: Lee Majors has died at 87. He planned to be a football coach. One hit in his first college game changed everything, and it led to The Big Valley, The Six Million Dollar Man and The Fall Guy.
+tags: Television, Westerns, Action, Tributes
+memorial: Lee Majors, 1939 to 2026
 image: /blog/img/lee-majors-card.jpg
 xpost: https://x.com/TBifford
 ---
+
+Lee Majors, the star of *The Six Million Dollar Man* and *The Fall Guy*, has died at 87. His wife, Faith, said he passed away peacefully on Saturday, December 12, 2026, "surrounded by love." A cause of death has not been announced. He is survived by his children Lee II, Dane, Nikki and Trey, and six grandchildren, and his family says plans for a celebration of his life will be announced in the new year.
 
 For millions of us, Lee Majors was the man who could run 60 miles an hour and lift a car. But the real story begins much earlier, with a little boy who lost both parents before he was two.
 
@@ -14,6 +17,7 @@ Did Lee Majors play pro football? No. He played college football, at Indiana Uni
 
 > Quick facts
 > Born: Harvey Lee Yeary, April 23, 1939, in Wyandotte, Michigan
+> Died: December 12, 2026, at age 87
 > College football: Indiana University on a scholarship, then Eastern Kentucky (1959)
 > Stage name: taken from Johnny Majors, the Tennessee football star he admired
 > Famous roles: Heath Barkley (*The Big Valley*), Steve Austin (*The Six Million Dollar Man*), Colt Seavers (*The Fall Guy*)
