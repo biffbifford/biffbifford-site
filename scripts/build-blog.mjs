@@ -128,8 +128,11 @@ for (const p of posts) {
   const ogimg = p.image ? `${SITE}${p.image}` : `${SITE}/og-image.png`;
   const ld = `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@type": "Article", headline: p.title, datePublished: p.date, description: p.summary, author: { "@type": "Person", name: "Biff Bifford" }, mainEntityOfPage: url, image: `${ogimg}` })}</script>`;
   const tweet = `https://twitter.com/intent/tweet?text=${encodeURIComponent(p.title)}&url=${encodeURIComponent(url)}`;
-  const others = posts.filter((o) => o.slug !== p.slug).slice(0, 3);
-  const more = others.length ? `<h2 style="font-family:Fraunces,Georgia,serif;font-size:1.5rem;margin-top:2em">More from the blog</h2>` + others.map((o) => `<a class="card" href="/blog/${o.slug}.html"><p class="meta">${prettyDate(o.date)}</p><h2>${esc(o.title)}</h2><p>${esc(o.summary)}</p></a>`).join("") : "";
+  const tagSet = (x) => new Set((x.tags || "").split(",").map((t) => t.trim().toLowerCase()).filter((t) => t && t !== "tributes"));
+  const mine = tagSet(p);
+  const score = (o) => [...tagSet(o)].filter((t) => mine.has(t)).length;
+  const others = posts.filter((o) => o.slug !== p.slug).map((o, i) => ({ o, i, sc: score(o) })).sort((a, b) => b.sc - a.sc || a.i - b.i).slice(0, 3).map((x) => x.o);
+  const more = others.length ? `<h2 style="font-family:Fraunces,Georgia,serif;font-size:1.5rem;margin-top:2em">Keep reading</h2>` + others.map((o) => `<a class="card" href="/blog/${o.slug}.html"><p class="meta">${prettyDate(o.date)}</p><h2>${esc(o.title)}</h2><p>${esc(o.summary)}</p></a>`).join("") : "";
   const html = HEAD(`${p.title} | BiffBifford`, p.summary, url, ld, ogimg) +
     `${p.memorial ? `<p class="memorial">In memoriam · ${esc(p.memorial)}</p>` : ""}<p class="kicker">${esc(p.tags || "The Blog")}</p><article><h1>${esc(p.title)}</h1><p class="meta">By Biff Bifford · ${prettyDate(p.date)}</p>\n${md(p.body)}</article>
 ${share(p, url, tweet)}${more}` + FOOT;
