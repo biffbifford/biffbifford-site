@@ -184,7 +184,7 @@ function pageUrl(rel) {
   return `${SITE}/${rel}`;
 }
 function sitemapXml(files, posts) {
-  const preferred = ["index.html", "quiz.html", "arcade.html", "wheel.html", "challenge.html", "puzzle.html", "about.html", "classic-movies.html", "this-day.html", "contact.html", "privacy.html", "blog/index.html", "memoriam.html"];
+  const preferred = ["index.html", "quiz.html", "arcade.html", "wheel.html", "challenge.html", "puzzle.html", "about.html", "classic-movies.html", "this-day.html", "cookbook.html", "contact.html", "privacy.html", "blog/index.html", "memoriam.html"];
   const have = new Set(files);
   const ordered = preferred.filter((f) => have.has(f));
   const rest = files.filter((f) => !ordered.includes(f));
