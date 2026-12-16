@@ -1,43 +1,65 @@
 {
-  "updated_at": "2026-12-16T05:41:54.681Z",
+  "updated_at": "2026-12-16T20:53:05.540Z",
   "account": {
-    "followers": 79216,
-    "following": 28273,
-    "posts": 73006,
+    "followers": 79214,
+    "following": 28272,
+    "posts": 73011,
     "listed": 97
   },
   "tweets": [
     {
+      "id": "2133291072893948290",
+      "text": "🚢 Archie Bunker went to sea in World War II.\n\nThe Navy turned Carroll O'Connor down. So he went to the U.S. Merchant Marine Academy and then served as a merchant seaman, the men who carried fuel, food and ammunition through submarine-filled waters.\n\nThirty years later, he was https://t.co/7dmvG6hRRC",
+      "created_at": "2026-12-16T20:00:01.000Z",
+      "likes": 3,
+      "retweets": 2,
+      "replies": 1,
+      "quotes": 0,
+      "impression_count": 261,
+      "url": "https://x.com/TBifford/status/2133291072893948290"
+    },
+    {
+      "id": "2133253324774248947",
+      "text": "⚓ Tony Curtis watched World War II end.\n\nBefore Hollywood, Bernard Schwartz was a Navy signalman on the submarine tender USS Proteus. On September 2, 1945, his ship was in Tokyo Bay.\n\nFrom the signal bridge, he watched Japan sign the surrender aboard the USS Missouri. A few https://t.co/x6C156tV6o",
+      "created_at": "2026-12-16T17:30:01.000Z",
+      "likes": 9,
+      "retweets": 1,
+      "replies": 0,
+      "quotes": 0,
+      "impression_count": 672,
+      "url": "https://x.com/TBifford/status/2133253324774248947"
+    },
+    {
       "id": "2132981534634242421",
       "text": "🎖️ The friendly character actor from Tootsie and O Brother was one of WWII's toughest soldiers.\n\nCharles Durning landed at Normandy on D-Day, was wounded multiple times, and fought in the Battle of the Bulge.\n\nHe came home with a Silver Star and three Purple Hearts, then spent 60 https://t.co/dMsMDZq1Md",
       "created_at": "2026-12-15T23:30:01.000Z",
-      "likes": 140,
-      "retweets": 13,
-      "replies": 8,
-      "quotes": 0,
-      "impression_count": 2086,
+      "likes": 331,
+      "retweets": 41,
+      "replies": 18,
+      "quotes": 2,
+      "impression_count": 4538,
       "url": "https://x.com/TBifford/status/2132981534634242421"
     },
     {
       "id": "2132928683027657211",
       "text": "✈️ The Price Is Right host trained to be a Navy fighter pilot.\n\nBob Barker joined the Navy in 1943 and earned his wings, but World War II ended before he was sent into combat.\n\nHe went on to host The Price Is Right for 35 years, from 1972 to 2007, and told millions to spay and https://t.co/cFpQVsdsug",
       "created_at": "2026-12-15T20:00:00.000Z",
-      "likes": 12,
+      "likes": 13,
       "retweets": 1,
-      "replies": 0,
+      "replies": 1,
       "quotes": 0,
-      "impression_count": 851,
+      "impression_count": 1036,
       "url": "https://x.com/TBifford/status/2132928683027657211"
     },
     {
       "id": "2132890934589206908",
       "text": "🤠 In 1971, doctors pronounced Clint Walker dead.\n\nTV's Cheyenne fell skiing at Mammoth Mountain, and a ski pole went straight through his heart. Two doctors said he was gone.\n\nA third doctor found a faint sign of life. After emergency heart surgery, the 6'6\" cowboy was back at https://t.co/ayQwyzOgvP",
       "created_at": "2026-12-15T17:30:00.000Z",
-      "likes": 87,
-      "retweets": 18,
-      "replies": 3,
+      "likes": 96,
+      "retweets": 20,
+      "replies": 4,
       "quotes": 0,
-      "impression_count": 3302,
+      "impression_count": 3675,
       "url": "https://x.com/TBifford/status/2132890934589206908"
     },
     {
@@ -48,7 +70,7 @@
       "retweets": 2,
       "replies": 3,
       "quotes": 0,
-      "impression_count": 1932,
+      "impression_count": 1947,
       "url": "https://x.com/TBifford/status/2132619146013868312"
     },
     {
@@ -59,7 +81,7 @@
       "retweets": 2,
       "replies": 0,
       "quotes": 0,
-      "impression_count": 523,
+      "impression_count": 531,
       "url": "https://x.com/TBifford/status/2132566304859300177"
     },
     {
@@ -70,7 +92,7 @@
       "retweets": 3,
       "replies": 4,
       "quotes": 0,
-      "impression_count": 1704,
+      "impression_count": 1717,
       "url": "https://x.com/TBifford/status/2132543648449343578"
     },
     {
@@ -81,7 +103,7 @@
       "retweets": 0,
       "replies": 0,
       "quotes": 0,
-      "impression_count": 248,
+      "impression_count": 249,
       "url": "https://x.com/TBifford/status/2132334007958618382"
     },
     {
@@ -92,30 +114,8 @@
       "retweets": 6,
       "replies": 4,
       "quotes": 0,
-      "impression_count": 1724,
+      "impression_count": 1731,
       "url": "https://x.com/TBifford/status/2132328222511509528"
-    },
-    {
-      "id": "2132203912442581381",
-      "text": "🎖️ Ed Norton's bouncy walk on The Honeymooners was hiding a real limp.\n\nArt Carney was hit by German shrapnel in Normandy in 1944. It earned him a Purple Heart and left one leg about three-quarters of an inch shorter for the rest of his life. A decade later he was TV's funniest https://t.co/ao9tIG6ZdO",
-      "created_at": "2026-12-13T20:00:01.000Z",
-      "likes": 20,
-      "retweets": 4,
-      "replies": 2,
-      "quotes": 0,
-      "impression_count": 1049,
-      "url": "https://x.com/TBifford/status/2132203912442581381"
-    },
-    {
-      "id": "2132166157738049720",
-      "text": "🥋 Before he was Mr. Miyagi, Pat Morita was told he'd never walk.\n\nSpinal tuberculosis kept him in hospitals for most of his childhood. He finally walked at 11, and was sent straight to a WWII internment camp. He grew up to play a Korean Army officer on M*A*S*H, Arnold on Happy https://t.co/PhrufdPEWt",
-      "created_at": "2026-12-13T17:30:00.000Z",
-      "likes": 22,
-      "retweets": 4,
-      "replies": 3,
-      "quotes": 0,
-      "impression_count": 1225,
-      "url": "https://x.com/TBifford/status/2132166157738049720"
     }
   ]
 }
