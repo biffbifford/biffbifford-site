@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T01:43:29.306Z",
+  "updated_at": "2026-12-16T16:28:17.976Z",
   "query": "90s movie trailer official",
   "clips": [
     {
@@ -19,14 +19,6 @@
       "url": "https://www.youtube.com/watch?v=LZl69yk5lEY"
     },
     {
-      "id": "ROLvjRB4E_Q",
-      "title": "Batman Forever (1995) Official Trailer - Val Kilmer, Jim Carrey, Tommy Lee Jones Superhero Movie HD",
-      "channel": "Rotten Tomatoes Classic Trailers",
-      "thumbnail": "https://i.ytimg.com/vi/ROLvjRB4E_Q/hqdefault.jpg",
-      "publishedAt": "2014-04-11T06:35:09Z",
-      "url": "https://www.youtube.com/watch?v=ROLvjRB4E_Q"
-    },
-    {
       "id": "SxEqB--5ToI",
       "title": "The Craft (1996) - Official Trailer (HD)",
       "channel": "ScreamFactoryTV",
@@ -35,12 +27,12 @@
       "url": "https://www.youtube.com/watch?v=SxEqB--5ToI"
     },
     {
-      "id": "n4tkmICSrss",
-      "title": "Stephen King's It (1990) Trailer #1 | Tim Curry",
+      "id": "ROLvjRB4E_Q",
+      "title": "Batman Forever (1995) Official Trailer - Val Kilmer, Jim Carrey, Tommy Lee Jones Superhero Movie HD",
       "channel": "Rotten Tomatoes Classic Trailers",
-      "thumbnail": "https://i.ytimg.com/vi/n4tkmICSrss/hqdefault.jpg",
-      "publishedAt": "2026-08-27T13:00:11Z",
-      "url": "https://www.youtube.com/watch?v=n4tkmICSrss"
+      "thumbnail": "https://i.ytimg.com/vi/ROLvjRB4E_Q/hqdefault.jpg",
+      "publishedAt": "2014-04-11T06:35:09Z",
+      "url": "https://www.youtube.com/watch?v=ROLvjRB4E_Q"
     },
     {
       "id": "N5uPZ7ocsqA",
@@ -49,14 +41,6 @@
       "thumbnail": "https://i.ytimg.com/vi/N5uPZ7ocsqA/hqdefault.jpg",
       "publishedAt": "2015-05-15T17:06:00Z",
       "url": "https://www.youtube.com/watch?v=N5uPZ7ocsqA"
-    },
-    {
-      "id": "DU5gJGSuelM",
-      "title": "Mid90s | Official Trailer 2 HD | A24",
-      "channel": "A24",
-      "thumbnail": "https://i.ytimg.com/vi/DU5gJGSuelM/hqdefault.jpg",
-      "publishedAt": "2018-09-25T13:00:14Z",
-      "url": "https://www.youtube.com/watch?v=DU5gJGSuelM"
     },
     {
       "id": "CwwXrgvzIc4",
@@ -73,6 +57,22 @@
       "thumbnail": "https://i.ytimg.com/vi/KSyKO0Lklmo/hqdefault.jpg",
       "publishedAt": "2021-11-27T17:00:10Z",
       "url": "https://www.youtube.com/watch?v=KSyKO0Lklmo"
+    },
+    {
+      "id": "zW61v7ydYj8",
+      "title": "Top 20 Movies Loved by 90s Kids",
+      "channel": "WatchMojo.com",
+      "thumbnail": "https://i.ytimg.com/vi/zW61v7ydYj8/hqdefault.jpg",
+      "publishedAt": "2024-04-27T10:00:52Z",
+      "url": "https://www.youtube.com/watch?v=zW61v7ydYj8"
+    },
+    {
+      "id": "n4tkmICSrss",
+      "title": "Stephen King's It (1990) Trailer #1 | Tim Curry",
+      "channel": "Rotten Tomatoes Classic Trailers",
+      "thumbnail": "https://i.ytimg.com/vi/n4tkmICSrss/hqdefault.jpg",
+      "publishedAt": "2026-08-27T13:00:11Z",
+      "url": "https://www.youtube.com/watch?v=n4tkmICSrss"
     }
   ]
 }
