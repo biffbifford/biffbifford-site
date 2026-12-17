@@ -4,8 +4,22 @@ slug: its-a-wonderful-life
 date: 2026-11-27
 summary: It's a Wonderful Life was a disappointment in 1946. Then a paperwork mistake in 1974 put it on television every December, and it became the Christmas movie almost everyone knows. Here is how it happened.
 tags: Movies, Holidays, Classic Film, 40s
+image: /blog/img/wonderful-life-card.jpg
 xpost: https://x.com/TBifford
 ---
+
+Why is *It's a Wonderful Life* a Christmas tradition? Because of an accident. It lost money when it opened in December 1946, and then a copyright lapse in 1974 let television stations show it for free every December for about twenty years.
+
+> Quick facts
+> Released: December 1946
+> Director: Frank Capra, for his own company, Liberty Films
+> Stars: James Stewart as George Bailey, Donna Reed as Mary
+> Cost: reported at about $3.7 million
+> Box office: reportedly about $3.3 million, a loss
+> Why it became a tradition: copyright lapsed in 1974, so TV stations could air it royalty-free until about 1994
+> The FBI: a 1947 FBI review saw "Communist" propaganda in it
+
+![It's a Wonderful Life title card](/blog/img/wonderful-life-card.jpg "Title card made for BiffBifford.com.")
 
 Ask people to name a Christmas movie, and *It's a Wonderful Life* comes up fast. But when it opened in December 1946, it was a disappointment.
 
@@ -14,6 +28,10 @@ Ask people to name a Christmas movie, and *It's a Wonderful Life* comes up fast.
 Frank Capra directed it, with Jimmy Stewart as George Bailey and Donna Reed as Mary. Reports put the cost at about $3.7 million, a lot of money for the time. It reportedly earned about $3.3 million, so it lost money. Critics were lukewarm.
 
 It did earn five Academy Award nominations, including Best Picture. But *The Best Years of Our Lives* won that year. The only award *It's a Wonderful Life* took home was a technical one, for the fake snow.
+
+## Capra's own company
+
+The film was the first production of Liberty Films, a company started by Capra, William Wyler, George Stevens and Samuel Briskin after they came home from World War II. It was also James Stewart's first movie after four years of military service. Reports say Liberty borrowed about $1.5 million from Bank of America to make it. When the movie fell short, Capra was reportedly left in debt. Accounts of how much differ, so we won't give a number.
 
 ## A reluctant star
 
@@ -44,6 +62,12 @@ That meant television stations could show it without paying anything. Many did, 
 Capra, who by then was an old man, said the film's revival astonished him. He said he had not really thought of it as a Christmas story when he started.
 
 By the early 1990s the owners had found a way to take back control of the film, and today it is shown on a fixed schedule. But the habit stuck.
+
+## The FBI watched it too
+
+In 1947 the FBI looked at the film as part of its effort to find Communist influence in Hollywood. According to Smithsonian magazine, an agent found it "very entertaining" but saw a "malignant undercurrent." The Los Angeles office concluded the makers had used two propaganda "devices": making the banker, Mr. Potter, look like a Scrooge, and making a small-town man's unhappiness seem a failure.
+
+The Bureau passed its findings to the House Un-American Activities Committee. The committee did not call in the film's writers or director, and the movie kept playing. Historian John Noakes argues the film is subtler than the memo claimed, a struggle between two bankers with different ideas of capitalism.
 
 ## Why it lasts
 
