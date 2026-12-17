@@ -1,54 +1,65 @@
 {
-  "updated_at": "2026-12-17T05:05:29.086Z",
+  "updated_at": "2026-12-17T17:46:06.501Z",
   "account": {
-    "followers": 79209,
-    "following": 28270,
-    "posts": 73016,
+    "followers": 79215,
+    "following": 28269,
+    "posts": 73019,
     "listed": 97
   },
   "tweets": [
     {
+      "id": "2133616212282130740",
+      "text": "📻 Johnny Cash said he was the first American to hear that Stalin had died.\n\nIn 1953, the future Man in Black was an Air Force radio operator in West Germany, copying Soviet Morse code.\n\nHe said he took down the news of Stalin's death before anyone else in America knew. A few https://t.co/QKfLBxPf9V",
+      "created_at": "2026-12-17T17:32:00.000Z",
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "quotes": 0,
+      "impression_count": 82,
+      "url": "https://x.com/TBifford/status/2133616212282130740"
+    },
+    {
       "id": "2133343919647724002",
       "text": "🎖️ Jonathan Winters quit high school at 17 to join the Marines.\n\nHe served two and a half years in the Pacific during World War II and came home a corporal.\n\nThen he became one of the wildest, most inventive comedians ever. Robin Williams called him his hero. https://t.co/PPeB24AXhP",
       "created_at": "2026-12-16T23:30:00.000Z",
-      "likes": 58,
-      "retweets": 5,
-      "replies": 3,
-      "quotes": 0,
-      "impression_count": 1063,
+      "likes": 137,
+      "retweets": 19,
+      "replies": 10,
+      "quotes": 1,
+      "impression_count": 2172,
       "url": "https://x.com/TBifford/status/2133343919647724002"
     },
     {
       "id": "2133291072893948290",
       "text": "🚢 Archie Bunker went to sea in World War II.\n\nThe Navy turned Carroll O'Connor down. So he went to the U.S. Merchant Marine Academy and then served as a merchant seaman, the men who carried fuel, food and ammunition through submarine-filled waters.\n\nThirty years later, he was https://t.co/7dmvG6hRRC",
       "created_at": "2026-12-16T20:00:01.000Z",
-      "likes": 24,
-      "retweets": 4,
-      "replies": 2,
-      "quotes": 0,
-      "impression_count": 1438,
+      "likes": 77,
+      "retweets": 8,
+      "replies": 3,
+      "quotes": 1,
+      "impression_count": 2607,
       "url": "https://x.com/TBifford/status/2133291072893948290"
     },
     {
       "id": "2133253324774248947",
       "text": "⚓ Tony Curtis watched World War II end.\n\nBefore Hollywood, Bernard Schwartz was a Navy signalman on the submarine tender USS Proteus. On September 2, 1945, his ship was in Tokyo Bay.\n\nFrom the signal bridge, he watched Japan sign the surrender aboard the USS Missouri. A few https://t.co/x6C156tV6o",
       "created_at": "2026-12-16T17:30:01.000Z",
-      "likes": 21,
-      "retweets": 4,
-      "replies": 0,
+      "likes": 33,
+      "retweets": 7,
+      "replies": 2,
       "quotes": 0,
-      "impression_count": 1443,
+      "impression_count": 2127,
       "url": "https://x.com/TBifford/status/2133253324774248947"
     },
     {
       "id": "2132981534634242421",
       "text": "🎖️ The friendly character actor from Tootsie and O Brother was one of WWII's toughest soldiers.\n\nCharles Durning landed at Normandy on D-Day, was wounded multiple times, and fought in the Battle of the Bulge.\n\nHe came home with a Silver Star and three Purple Hearts, then spent 60 https://t.co/dMsMDZq1Md",
       "created_at": "2026-12-15T23:30:01.000Z",
-      "likes": 390,
-      "retweets": 52,
+      "likes": 391,
+      "retweets": 53,
       "replies": 19,
       "quotes": 2,
-      "impression_count": 5196,
+      "impression_count": 5229,
       "url": "https://x.com/TBifford/status/2132981534634242421"
     },
     {
@@ -59,7 +70,7 @@
       "retweets": 1,
       "replies": 1,
       "quotes": 0,
-      "impression_count": 1044,
+      "impression_count": 1048,
       "url": "https://x.com/TBifford/status/2132928683027657211"
     },
     {
@@ -70,7 +81,7 @@
       "retweets": 20,
       "replies": 4,
       "quotes": 0,
-      "impression_count": 3697,
+      "impression_count": 3706,
       "url": "https://x.com/TBifford/status/2132890934589206908"
     },
     {
@@ -81,7 +92,7 @@
       "retweets": 2,
       "replies": 3,
       "quotes": 0,
-      "impression_count": 1955,
+      "impression_count": 1958,
       "url": "https://x.com/TBifford/status/2132619146013868312"
     },
     {
@@ -92,7 +103,7 @@
       "retweets": 2,
       "replies": 0,
       "quotes": 0,
-      "impression_count": 534,
+      "impression_count": 537,
       "url": "https://x.com/TBifford/status/2132566304859300177"
     },
     {
@@ -103,19 +114,8 @@
       "retweets": 4,
       "replies": 4,
       "quotes": 0,
-      "impression_count": 1722,
+      "impression_count": 1729,
       "url": "https://x.com/TBifford/status/2132543648449343578"
-    },
-    {
-      "id": "2132334007958618382",
-      "text": "🎬 Who loves ya, baby? What was YOUR favorite Kojak moment? 👇\n\n📸 Photo: Comet Photo AG (Zürich), 1968 (CC BY-SA 4.0)",
-      "created_at": "2026-12-14T04:36:59.000Z",
-      "likes": 2,
-      "retweets": 0,
-      "replies": 0,
-      "quotes": 0,
-      "impression_count": 250,
-      "url": "https://x.com/TBifford/status/2132334007958618382"
     }
   ]
 }
