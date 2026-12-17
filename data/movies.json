@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-16T22:19:53.330Z",
+  "updated_at": "2026-12-17T19:17:16.251Z",
   "boxoffice": [
+    {
+      "title": "‘Avengers: Doomsday’ Officially Passes First Major Box Office Milestone Before Wide Release",
+      "url": "https://collider.com/avengers-doomsday-global-box-office-100-million/",
+      "source": "Collider",
+      "published": "2026-12-17T17:47:16.000Z"
+    },
     {
       "title": "Jim Caviezel’s ‘The Passion of the Christ’ Replacement Officially Makes Box Office History",
       "url": "https://collider.com/zero-ad-birth-of-christ-box-office-overtakes-jim-caviezel-ghost-soldier/",
@@ -30,12 +36,6 @@
       "url": "https://deadline.com/2026/12/box-office-global-doomsday-dune-3-hunger-games-1237249142/",
       "source": "Deadline",
       "published": "2026-12-13T18:39:45.000Z"
-    },
-    {
-      "title": "‘Zero A. D.: The Birth of Christ’ Delivers $14M for Angel’s First Box Office No. 1",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/zero-ad-box-office-opening-hunger-games-dunesday-1236775588/",
-      "source": "The Hollywood Reporter",
-      "published": "2026-12-13T16:50:06.000Z"
     }
   ],
   "now_playing": [],
