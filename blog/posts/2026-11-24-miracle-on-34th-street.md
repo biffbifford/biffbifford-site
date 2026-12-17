@@ -4,8 +4,21 @@ slug: miracle-on-34th-street
 date: 2026-11-24
 summary: When Thanksgiving 1946 came to New York, the crew of Miracle on 34th Street was in the crowd with a camera, and Edmund Gwenn was riding the real Santa float. Here is how the movie was made, and why it came out in June.
 tags: Movies, Holidays, Classic Film, 40s
+image: /blog/img/miracle-card.jpg
 xpost: https://x.com/TBifford
 ---
+
+Was the Santa in *Miracle on 34th Street* in the real Macy's parade? Yes. On Thanksgiving 1946, actor Edmund Gwenn rode the actual Santa float while the movie cameras rolled, and the crowds cheering him were real.
+
+> Quick facts
+> Released: June 4, 1947, opening at the Roxy Theatre in New York
+> Director: George Seaton
+> Stars: Edmund Gwenn as Kris Kringle, Maureen O'Hara, John Payne and Natalie Wood
+> Running time: 96 minutes
+> Cost and earnings: reportedly about $630,000 and $2.7 million
+> Oscars: three, including Best Supporting Actor for Edmund Gwenn
+
+![Miracle on 34th Street title card](/blog/img/miracle-card.jpg "Title card made for BiffBifford.com.")
 
 Every Thanksgiving, Santa Claus arrives at the end of the Macy's parade. In 1946, the Santa on that float was an actor named Edmund Gwenn, and the movie cameras were rolling.
 
@@ -21,6 +34,10 @@ The movie was *Miracle on 34th Street*. Production began in November 1946, and d
 
 Gwenn rode the Santa Claus float. The crowds reportedly had no idea he was an actor until the *New York Times* reported it the next day.
 
+## Nine cameras and a beard tug
+
+For the parade, assistant director Arthur Jacobson filmed the real event with nine cameras at once, and Maureen O'Hara later wrote in her memoir that the parade scenes were real moments from the 1946 parade. In the story, Susan tugs Kris's beard to see if it is real. That was scripted, but one account says Gwenn improvised his surprised reaction.
+
 ## Night shifts inside the store
 
 The scenes inside Macy's Herald Square were shot at night, after the customers and staff had gone home. Natalie Wood was only eight years old, and the night shoots meant she got to stay up late. She later said she believed Gwenn really was Santa, because she had never seen him without his beard.
@@ -31,9 +48,13 @@ After New York, the company went back to California in January 1947 to finish on
 
 Reports say the film cost about $630,000 to make and earned about $2.7 million. That was a strong profit for a movie shot partly on location in New York City. It was the second Fox film shot on location in New York.
 
+## The mail that won the case
+
+The courtroom ending turns on the U.S. Post Office. Post office workers, deciding what to do with a pile of dead letters addressed to Santa Claus, send them to Kris at the courthouse. Lawyer Fred Gailey then argues that because the Post Office, a branch of the federal government, delivered the letters, the government has recognized Kris Kringle as the one and only Santa. The judge, worried about the career cost of ruling against Santa, agrees. One of the mail sorters in that scene is played by Jack Albertson, who later became a television star.
+
 ## Macy's and Gimbels got a vote
 
-The story has rival department stores in it, so both real stores were asked to approve the picture. Executives from Macy's and Gimbels screened the film separately and are said to have had veto power. Both approved.
+The story has rival department stores in it, so both real stores were asked to approve the picture. Executives from Macy's and Gimbels screened the film separately and are said to have had veto power. Both approved. One report says their consent came only after filming had ended.
 
 ## A Christmas movie that opened in June
 
@@ -49,6 +70,14 @@ The movie was nominated for Best Picture and won three Academy Awards:
 - Edmund Gwenn, Best Supporting Actor
 - Best Original Story
 - Best Screenplay
+
+## Questions people ask
+
+**Was the real Macy's parade used?** Yes. The parade scenes were filmed at the 1946 event.
+
+**How old was Natalie Wood?** She was eight. Her schedule overlapped with another 1947 film, *The Ghost and Mrs. Muir*, so some days she played Gene Tierney's daughter in the morning and Maureen O'Hara's daughter in the afternoon.
+
+**Did Macy's like the movie?** Macy's website today says the film is set at Macy's Herald Square, "proving that Macy's has the one and only true Santa Claus."
 
 ## The remakes
 
