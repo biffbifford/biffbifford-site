@@ -1,17 +1,29 @@
 {
-  "updated_at": "2026-12-17T19:17:16.251Z",
+  "updated_at": "2026-12-18T19:14:44.193Z",
   "boxoffice": [
+    {
+      "title": "‘Avengers: Doomsday’ Currently Lording Over $318M+ At Global Box Office",
+      "url": "https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/",
+      "source": "Deadline",
+      "published": "2026-12-18T17:25:00.000Z"
+    },
+    {
+      "title": "‘Avengers: Doomsday’ Nearly Quadruples ‘Dune: Part Three’ in Box Office Previews Despite a 4-Day Head Start",
+      "url": "https://collider.com/dune-3-thursday-preview-domestic-box-office-20-million/",
+      "source": "Collider",
+      "published": "2026-12-18T16:48:37.000Z"
+    },
+    {
+      "title": "‘Avengers: Doomsday’ Tops ‘Brand New Day’ Box Office Preview Record With $75 Million",
+      "url": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-tops-brand-new-day-box-office-preview-record-with-75-million/",
+      "source": "TheWrap",
+      "published": "2026-12-18T16:27:05.000Z"
+    },
     {
       "title": "‘Avengers: Doomsday’ Officially Passes First Major Box Office Milestone Before Wide Release",
       "url": "https://collider.com/avengers-doomsday-global-box-office-100-million/",
       "source": "Collider",
       "published": "2026-12-17T17:47:16.000Z"
-    },
-    {
-      "title": "Jim Caviezel’s ‘The Passion of the Christ’ Replacement Officially Makes Box Office History",
-      "url": "https://collider.com/zero-ad-birth-of-christ-box-office-overtakes-jim-caviezel-ghost-soldier/",
-      "source": "Collider",
-      "published": "2026-12-16T03:00:22.000Z"
     },
     {
       "title": "‘Doomsday’ & ‘Dune 3’ $612M+ WW Presales Point To $1.1B Combined Opening Weekend – Box Office Preview",
@@ -24,18 +36,6 @@
       "url": "https://variety.com/2026/film/box-office/uk-ireland-box-office-hunger-games-avengers-doomsday-dune-part-three-1236974956/",
       "source": "Variety",
       "published": "2026-12-15T08:11:04.000Z"
-    },
-    {
-      "title": "‘The Debut’ Makes Grand Indie Box Office Entrance With Best Theater Average of 2026",
-      "url": "https://www.thewrap.com/creative-content/movies/the-debut-makes-grand-indie-box-office-entrance-with-best-theater-average-of-2026/",
-      "source": "TheWrap",
-      "published": "2026-12-13T19:35:24.000Z"
-    },
-    {
-      "title": "‘Doomsday’ & ‘Dune 3’ Bound For Combined $1B+ WW Opening Weekend; ‘Hunger Games’ At $554M+ Cume – Global Box Office Update",
-      "url": "https://deadline.com/2026/12/box-office-global-doomsday-dune-3-hunger-games-1237249142/",
-      "source": "Deadline",
-      "published": "2026-12-13T18:39:45.000Z"
     }
   ],
   "now_playing": [],
