@@ -49,3 +49,18 @@ Rudolph moved to CBS in 1972, and it returned to NBC on December 6, 2024, its 60
 A story about a reindeer who is made fun of for being different, and a toy island full of the unwanted, still lands with children. They noticed the plot hole too, and they were right.
 
 *Which Rudolph character is your favorite: Yukon Cornelius, Hermey or the Bumble? Tell us on X.*
+
+::quiz Test yourself: Rudolph
+? Who narrated Rudolph as Sam the Snowman?
++ Burl Ives
+- Jimmy Durante
+- Boris Karloff
+- Jackie Vernon
+= Burl Ives was a folk singer, hired for the narration.
+? How big were the puppets in Rudolph?
+- Twelve inches
+- About two feet
++ Four inches
+- Life-size
+= The puppets were built in Tokyo by Tadahito Mochinaga's team, along with 22 handmade sets.
+::end

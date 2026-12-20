@@ -55,3 +55,18 @@ The film cost about $25 million, which was a lot for a comedy then. By most acco
 Few Christmas movies are so funny about real family trouble: too many relatives, a house that is too small, a boss who is too cheap and a dinner that goes wrong. Clark Griswold wants one perfect Christmas, and almost everyone watching has wanted the same thing.
 
 *What is your favorite Christmas Vacation line? Tell us on X.*
+
+::quiz Test yourself: Christmas Vacation
+? Who played Cousin Eddie in Christmas Vacation?
+- Chevy Chase
+- Brian Doyle-Murray
++ Randy Quaid
+- Johnny Galecki
+= Randy Quaid's Cousin Eddie is the role he is best known for.
+? Where is the Griswold house?
+- A real street in Chicago
+- A house in Summit County, Colorado
++ A studio back lot called Blondie Street
+- A set built in a Cleveland warehouse
+= It sits on the Warner Bros. lot, and it also appeared in Bewitched.
+::end

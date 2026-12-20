@@ -74,3 +74,18 @@ The Bureau passed its findings to the House Un-American Activities Committee. Th
 The story is a simple one. A man gives up his own dreams to help the people of his town. On the worst night of his life, he is shown what the town would have been like without him. It reminds people that an ordinary life can matter a great deal.
 
 *Does your family watch it every year? What is your favorite scene? Tell us on X.*
+
+::quiz Test yourself: It's a Wonderful Life
+? Who directed It's a Wonderful Life?
+- William Wyler
+- George Stevens
++ Frank Capra
+- Frank Borzage
+= Capra directed it for his own company, Liberty Films.
+? Which government agency reviewed the film in 1947 and saw Communist propaganda in it?
+- The CIA
++ The FBI
+- The IRS
+- The Post Office
+= The FBI passed its findings to the House Un-American Activities Committee, which did not call in the film's makers.
+::end

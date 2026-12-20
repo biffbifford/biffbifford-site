@@ -63,3 +63,18 @@ The special lasted on CBS for 35 years, until ABC took over the rights in 2001. 
 Maybe that is why it worked. It did not tell the audience when to laugh. It slowed down, let a sad kid be sad, and trusted that people would understand what Linus meant when he put down his blanket.
 
 *What is your favorite part of A Charlie Brown Christmas? Tell us on X.*
+
+::quiz Test yourself: A Charlie Brown Christmas
+? Who wrote the jazz score?
+- Dave Brubeck
++ Vince Guaraldi
+- Duke Ellington
+- Henry Mancini
+= Producer Lee Mendelson heard Guaraldi's hit "Cast Your Fate to the Wind" on the radio and hired him.
+? Did A Charlie Brown Christmas have a laugh track?
+- Yes, like every other comedy of the time
++ No, Charles Schulz would not have one
+- Only in the first scene
+- Only for Snoopy
+= Almost everything about it went against the cartoon rules of the 1960s.
+::end

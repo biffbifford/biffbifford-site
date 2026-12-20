@@ -45,3 +45,18 @@ When Crosby performed for American troops overseas, "White Christmas" was the so
 Crosby's recording is credited with about 50 million copies sold, which Guinness World Records lists as the best-selling single of all time. It held that title in the very first Guinness Book of Records in 1955. In 1954, Paramount made a film called *White Christmas*, with Crosby and Danny Kaye, around the song.
 
 *Do you remember the first time you heard it? Tell us on X.*
+
+::quiz Test yourself: White Christmas
+? For which 1942 movie did Irving Berlin write White Christmas?
+- White Christmas
++ Holiday Inn
+- Going My Way
+- Easter Parade
+= Holiday Inn starred Bing Crosby and Fred Astaire, and it had a song for every holiday.
+? About how many copies did Crosby's White Christmas sell?
+- 5 million
+- 15 million
++ 50 million
+- 500 million
+= It is described as the best-selling single of all time.
+::end

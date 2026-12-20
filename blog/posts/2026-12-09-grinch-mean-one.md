@@ -52,3 +52,18 @@ The special became a yearly tradition. Two sequels followed, *Halloween Is Grinc
 What lasts is the music. Next time you hear "You're a mean one, Mr. Grinch," you will know whose voice it is.
 
 *Who is your favorite Grinch: the cartoon, Jim Carrey or the newer movie? Tell us on X.*
+
+::quiz Test yourself: The Grinch
+? Who directed How the Grinch Stole Christmas! (1966)?
+- Walt Disney
++ Chuck Jones
+- Arthur Rankin Jr.
+- Bill Melendez
+= Chuck Jones directed it, with Ben Washam. Dr. Seuss wrote the story and the song lyrics.
+? Thurl Ravenscroft, who sang the Grinch song, was also the voice of which cereal mascot?
+- Snap, Crackle and Pop
++ Tony the Tiger
+- Cap'n Crunch
+- Toucan Sam
+= He voiced Tony the Tiger for 53 years, in more than 500 commercials.
+::end

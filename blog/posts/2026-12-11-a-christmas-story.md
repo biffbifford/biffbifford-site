@@ -46,3 +46,18 @@ In 1997, TNT began airing a 24-hour marathon called "24 Hours of A Christmas Sto
 Bob Clark died in April 2007, at age 67. Darren McGavin died in February 2006.
 
 *Which scene is your favorite: the leg lamp, the flagpole, or the Chinese restaurant? Tell us on X.*
+
+::quiz Test yourself: A Christmas Story
+? Who narrates the movie as the grown-up Ralphie?
+- Bob Clark
+- Darren McGavin
++ Jean Shepherd
+- Peter Billingsley
+= The movie came from Shepherd's stories. He also appears on screen, as the man who points Ralphie and Randy to the back of the line to see Santa.
+? Where is the real house used for the outside of the Parker home?
++ Cleveland, Ohio
+- Hammond, Indiana
+- Toronto, Ontario
+- Burbank, California
+= It is in the Tremont neighborhood of Cleveland, and it is open to the public today as A Christmas Story House.
+::end

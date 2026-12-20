@@ -88,3 +88,18 @@ The story has been told again many times. There were television versions in 1955
 It holds up after almost eighty years. The cast is warm, the New York scenes are real, and the courtroom is a lot of fun to watch. If you only see it at Christmas, try it in Thanksgiving week, when the parade it was filmed in is on.
 
 *Do you watch it every Thanksgiving week, or only at Christmas? Tell us on X.*
+
+::quiz Test yourself: Miracle on 34th Street
+? Who won the Oscar for Best Supporting Actor for playing Kris Kringle?
+- John Payne
++ Edmund Gwenn
+- Gene Lockhart
+- Jack Albertson
+= It was Gwenn's only Academy Award.
+? What proves in court that Kris Kringle is the real Santa?
+- A letter from Macy's
++ The Post Office delivers the Santa letters to him
+- A toy store's records
+- Natalie Wood's testimony
+= The lawyer argues that the government delivered the letters, so it recognizes him as Santa.
+::end

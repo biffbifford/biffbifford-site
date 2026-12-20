@@ -5,7 +5,7 @@
 // Writes: blog/index.html, blog/<slug>.html, data/blog.json, and sitemap.xml.
 // No dependencies.
 
-import { readFile, writeFile, readdir } from "fs/promises";
+import { readFile, writeFile, readdir, mkdir } from "fs/promises";
 
 const SITE = "https://biffbifford.com";
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -18,14 +18,33 @@ function inline(t) {
   return t;
 }
 
+const QUIZJS = `<script>document.querySelectorAll("[data-quiz]").forEach(function(z){var qs=z.querySelectorAll(".qq"),done=0,right=0;qs.forEach(function(q){q.querySelectorAll(".opt").forEach(function(b){b.addEventListener("click",function(){if(q.dataset.done)return;q.dataset.done="1";var ok=b.dataset.ok==="1";b.classList.add(ok?"right":"wrong");if(!ok)q.querySelector('.opt[data-ok="1"]').classList.add("right");q.querySelectorAll(".opt").forEach(function(x){x.disabled=true});var w=q.querySelector(".why");w.hidden=false;w.querySelector("b").textContent=ok?"Right. ":"Not quite. ";done++;if(ok)right++;if(done===qs.length){var s=z.querySelector(".score");s.textContent="You got "+right+" of "+qs.length+".";var sh=z.querySelector(".qshare");if(sh){sh.hidden=false;sh.href="https://twitter.com/intent/tweet?text="+encodeURIComponent("I got "+right+" of "+qs.length+" on this BiffBifford quiz: "+z.dataset.title)+"&url="+encodeURIComponent(location.href.split("#")[0]);}}})})})});</script>`;
+
+function renderQuiz(z) {
+  const qs = z.q.map((q, i) => `<fieldset class="qq"><legend>${i + 1}. ${inline(q.t)}</legend><div class="opts">${q.o.map((o) => `<button type="button" class="opt" data-ok="${o.ok ? 1 : 0}">${inline(o.t)}</button>`).join("")}</div><p class="why" hidden><b></b>${inline(q.e)}</p></fieldset>`).join("");
+  return `<section class="quiz" data-quiz data-title="${esc(z.title)}" aria-label="${esc(z.title)}"><h2>${inline(z.title)}</h2>${qs}<p class="score" role="status" aria-live="polite"></p>${z.share ? `<p><a class="btn qshare" hidden target="_blank" rel="noopener">Share your score on X</a></p>` : ""}</section>`;
+}
+
 function md(src) {
   const lines = src.split("\n"), out = [];
-  let para = [], list = [], qf = [];
+  let para = [], list = [], qf = [], qz = null;
   const flushP = () => { if (para.length) { out.push(`<p>${inline(para.join(" "))}</p>`); para = []; } };
   const flushL = () => { if (list.length) { out.push("<ul>" + list.map((i) => `<li>${inline(i)}</li>`).join("") + "</ul>"); list = []; } };
   const flushQ = () => { if (qf.length) { const [t, ...r] = qf; out.push(`<aside class="facts"><h2>${inline(t)}</h2><ul>${r.map((i) => `<li>${inline(i)}</li>`).join("")}</ul></aside>`); qf = []; } };
   for (const raw of lines) {
     const l = raw.trimEnd();
+    if (qz) {
+      const t = l.trim();
+      if (t === "::end") { out.push(renderQuiz(qz)); qz = null; continue; }
+      if (!t) continue;
+      const c = t[0], rest = t.slice(1).trim(), cur = qz.q[qz.q.length - 1];
+      if (c === "?") qz.q.push({ t: rest, o: [], e: "" });
+      else if ((c === "+" || c === "-") && cur) cur.o.push({ t: rest, ok: c === "+" });
+      else if (c === "=" && cur) cur.e = rest;
+      continue;
+    }
+    let qm;
+    if ((qm = l.match(/^::quiz(\s+share)?\s*(.*)$/))) { flushP(); flushL(); flushQ(); qz = { share: !!qm[1], title: qm[2] || "Test yourself", q: [] }; continue; }
     if (!l.trim()) { flushP(); flushL(); flushQ(); continue; }
     let m;
     if ((m = l.match(/^>\s?(.*)/))) { flushP(); flushL(); qf.push(m[1].replace(/^-\s+/, "")); continue; }
@@ -86,6 +105,21 @@ article li{margin-bottom:.8em}
 .memorial{margin:22px 0 0;padding:12px 16px;border:1px solid var(--gold-dim);border-left:6px solid #000;background:#0b0907;color:var(--cream);font-family:"Space Mono",monospace;font-size:1rem;letter-spacing:.04em}
 .foot{border-top:1px solid var(--line);margin-top:48px;padding-top:20px;color:var(--steel);font-size:1rem}
 .foot a{display:inline-block;padding:8px 4px}
+.quiz{margin:2.2em 0 0;padding:20px 22px;background:var(--soft);border:1px solid var(--gold-dim);border-top:4px solid var(--gold)}
+.quiz h2{font-family:"Fraunces",Georgia,serif;font-size:1.4rem;margin:0 0 4px;color:var(--cream)}
+.quiz fieldset{border:0;padding:0;margin:20px 0 0;min-width:0}
+.quiz legend{font-weight:600;padding:0;margin-bottom:10px;line-height:1.4;font-size:1.1rem}
+.quiz .opts{display:grid;gap:10px}
+.quiz .opt{font:inherit;font-size:1.05rem;line-height:1.35;text-align:left;color:var(--cream);background:#241d13;border:1px solid var(--gold-dim);border-radius:6px;min-height:52px;padding:10px 16px;cursor:pointer}
+.quiz .opt:hover:not(:disabled){border-color:var(--gold)}
+.quiz .opt:disabled{cursor:default}
+.quiz .opt.right{background:#1f3a24;border-color:#6fbf73;color:#E8F5E9}
+.quiz .opt.wrong{background:#43211c;border-color:#e07a6b;color:#FDE9E5}
+.quiz .opt.right:before{content:"\\2713  "}.quiz .opt.wrong:before{content:"\\2717  "}
+.quiz .why{margin:10px 0 0;font-size:1rem;line-height:1.55;color:var(--steel)}
+.quiz .score{font-weight:600;font-size:1.25rem;margin:20px 0 0;color:var(--gold)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px}.chips a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--gold-dim);border-radius:22px;color:var(--cream);text-decoration:none;font-size:1.05rem}.chips a:hover{border-color:var(--gold);color:var(--gold)}
+.kicker a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}`;
 
 const HEAD = (title, desc, url, extra = "", ogimg = `${SITE}/og-image.png`) => `<!doctype html>
@@ -99,7 +133,7 @@ const HEAD = (title, desc, url, extra = "", ogimg = `${SITE}/og-image.png`) => `
 ${FONTS}
 <style>${CSS}</style><script src="/alert.js" defer></script><script src="/theme.js" defer></script><script src="/menu.js" defer></script><script src="/newsletter.js" defer></script><script src="/morenav.js" defer></script>${extra}
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7809888324609473" crossorigin="anonymous"></script><script async src="https://www.googletagmanager.com/gtag/js?id=G-C83YWVSKPR"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-C83YWVSKPR");</script></head><body><div class="wrap">
-<div class="top"><a href="/index.html">BiffBifford</a><nav><a href="/blog/">Blog</a><a href="/memoriam.html">In Memoriam</a><a href="/puzzle.html">Movie Puzzle</a><a href="/challenge.html">Daily Challenge</a><a href="/wheel.html">Wheel</a><a href="/quiz.html">Quiz</a></nav></div>`;
+<div class="top"><a href="/index.html">BiffBifford</a><nav><a href="/blog/">Blog</a><a href="/topics/">Topics</a><a href="/quizzes/">Quizzes</a><a href="/memoriam.html">In Memoriam</a><a href="/puzzle.html">Movie Puzzle</a><a href="/challenge.html">Daily Challenge</a><a href="/wheel.html">Wheel</a><a href="/quiz.html">Quiz</a></nav></div>`;
 
 const FOOT = `<div class="foot"><a href="/about.html">About</a> · <a href="/contact.html">Contact</a> · <a href="/privacy.html">Privacy</a> · <a href="/photo-credits/">Photo Credits</a><br>Follow along: <a href="https://x.com/TBifford" target="_blank" rel="noopener">@TBifford on X</a> · <a href="https://www.tiktok.com/@biffbifford" target="_blank" rel="noopener">TikTok</a> · <a href="https://t.me/biffbifford" target="_blank" rel="noopener">Telegram</a> · <a href="/index.html">Home</a></div>
 </div></body></html>`;
@@ -109,6 +143,26 @@ const posts = [];
 for (const f of files) posts.push(parse(f, await readFile(`blog/posts/${f}`, "utf8")));
 // Newest first. For stories on the same day, a higher "order:" in the front matter goes first.
 posts.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : (Number(b.order) || 0) - (Number(a.order) || 0)));
+
+
+// ---- Topics (browse by tag) ----
+const TOPIC_DEFS = {
+  holidays: { name: "Holiday movies, specials and songs", intro: "The stories behind the holiday movies, cartoons and songs that come back every December: who made them, what went wrong, and how some of them became traditions only years later." },
+  movies: { name: "Classic movies", intro: "True stories from the sets of classic films: the casting surprises, the box-office flops that became favorites, and the people on screen and behind the camera." },
+  television: { name: "Classic television", intro: "The stories behind the shows we grew up with, the stars who made them, and the behind-the-scenes decisions that nearly changed everything." },
+  animation: { name: "Animated specials and cartoons", intro: "How the classic cartoon specials were drawn, voiced and scored, from stop-motion puppets to hand-painted backgrounds." },
+  westerns: { name: "Westerns", intro: "Gunsmoke, The Big Valley and the actors who rode through the golden age of the television Western." },
+  recipes: { name: "Depression-era recipes", intro: "Recipes from Grandmother's Thrift Kitchen, a cookbook of 23 Depression-era dishes, each paired with a movie to watch with the meal." },
+  "30s": { name: "Stories from the 1930s", intro: "Hollywood and the world in the 1930s: the films, the flights and the stars of the Depression years." },
+  "40s": { name: "Stories from the 1940s", intro: "Wartime and postwar Hollywood: the movies, songs and stars of the 1940s." },
+  "60s": { name: "Stories from the 1960s", intro: "The shows, specials and stars of the 1960s, when television became the family's main entertainment." },
+  "80s": { name: "Stories from the 1980s", intro: "Movies and television from the 1980s, from holiday comedies to action stars." }
+};
+const TOPIC_ALIAS = { tv: "television", cookbook: "recipes" };
+const tagKey = (t) => { const k = t.trim().toLowerCase(); return TOPIC_ALIAS[k] || k; };
+const topicPosts = (k) => posts.filter((p) => (p.tags || "").split(",").some((t) => tagKey(t) === k));
+const topicKeys = Object.keys(TOPIC_DEFS).filter((k) => topicPosts(k).length >= 3);
+const tagLinks = (tags) => (tags || "The Blog").split(",").map((t) => { const k = tagKey(t); return topicKeys.includes(k) ? `<a href="/topics/${k}.html">${esc(t.trim())}</a>` : k === "tributes" ? `<a href="/memoriam.html">${esc(t.trim())}</a>` : esc(t.trim()); }).join(", ");
 
 
 function share(p, url, tweet) {
@@ -134,7 +188,7 @@ for (const p of posts) {
   const others = posts.filter((o) => o.slug !== p.slug).map((o, i) => ({ o, i, sc: score(o) })).sort((a, b) => b.sc - a.sc || a.i - b.i).slice(0, 3).map((x) => x.o);
   const more = others.length ? `<h2 style="font-family:Fraunces,Georgia,serif;font-size:1.5rem;margin-top:2em">Keep reading</h2>` + others.map((o) => `<a class="card" href="/blog/${o.slug}.html"><p class="meta">${prettyDate(o.date)}</p><h2>${esc(o.title)}</h2><p>${esc(o.summary)}</p></a>`).join("") : "";
   const html = HEAD(`${p.title} | BiffBifford`, p.summary, url, ld, ogimg) +
-    `${p.memorial ? `<p class="memorial">In memoriam · ${esc(p.memorial)}</p>` : ""}<p class="kicker">${esc(p.tags || "The Blog")}</p><article><h1>${esc(p.title)}</h1><p class="meta">By Biff Bifford · ${prettyDate(p.date)}</p>\n${md(p.body)}</article>
+    `${p.memorial ? `<p class="memorial">In memoriam · ${esc(p.memorial)}</p>` : ""}<p class="kicker">${tagLinks(p.tags)}</p><article><h1>${esc(p.title)}</h1><p class="meta">By Biff Bifford · ${prettyDate(p.date)}</p>\n${md(p.body)}</article>${/^::quiz/m.test(p.body) ? QUIZJS : ""}
 ${share(p, url, tweet)}${more}` + FOOT;
   await writeFile(`blog/${p.slug}.html`, html);
 }
@@ -152,6 +206,46 @@ const memHtml = HEAD("In Memoriam | BiffBifford", "Tributes to the performers wh
 await writeFile("memoriam.html", memHtml);
 
 await writeFile("data/blog.json", JSON.stringify({ posts: posts.map((p) => ({ title: p.title, slug: p.slug, date: p.date, summary: p.summary, tags: p.tags || "", memorial: p.memorial || "" })) }, null, 1) + "\n");
+
+
+// ---- Topic pages ----
+await mkdir("topics", { recursive: true });
+const topicCard = (p) => `<a class="card" href="/blog/${p.slug}.html"><p class="meta">${prettyDate(p.date)}</p><h2>${esc(p.title)}</h2><p>${esc(p.summary)}</p></a>`;
+const chips = (cur) => `<div class="chips" aria-label="Topics">${topicKeys.map((k) => `<a href="/topics/${k}.html"${k === cur ? ' aria-current="page"' : ""}>${esc(TOPIC_DEFS[k].name)}</a>`).join("")}</div>`;
+for (const k of topicKeys) {
+  const d = TOPIC_DEFS[k], list = topicPosts(k);
+  const html = HEAD(`${d.name}: stories | BiffBifford`, `${d.intro} ${list.length} stories.`, `${SITE}/topics/${k}.html`) +
+    `<p class="kicker"><a href="/topics/">Topics</a></p><h1>${esc(d.name)}</h1><p class="lede">${esc(d.intro)}</p><p class="meta">${list.length} stories</p>` +
+    list.map(topicCard).join("") + `<h2 style="font-family:Fraunces,Georgia,serif;font-size:1.5rem;margin-top:2em">More topics</h2>` + chips(k) +
+    `<div class="row"><a class="btn alt" href="/quizzes/">Take a quiz</a><a class="btn alt" href="/blog/">All stories</a></div>` + FOOT;
+  await writeFile(`topics/${k}.html`, html);
+}
+await writeFile("topics/index.html", HEAD("Browse by topic | BiffBifford", "Browse BiffBifford stories by topic: holiday movies, classic television, animation, Westerns, recipes and more.", `${SITE}/topics/`) +
+  `<p class="kicker">Topics</p><h1>Browse by topic</h1><p class="lede">Pick a subject and read everything we have on it.</p>` +
+  topicKeys.map((k) => `<a class="card" href="/topics/${k}.html"><p class="meta">${topicPosts(k).length} stories</p><h2>${esc(TOPIC_DEFS[k].name)}</h2><p>${esc(TOPIC_DEFS[k].intro)}</p></a>`).join("") +
+  `<a class="card" href="/memoriam.html"><p class="meta">${posts.filter((x) => x.memorial).length} stories</p><h2>In Memoriam</h2><p>Tributes to the performers who made classic film, television and music.</p></a>` + FOOT);
+
+// ---- Quizzes (source: quizzes/src/*.md) ----
+await mkdir("quizzes/src", { recursive: true });
+const qfiles = (await readdir("quizzes/src")).filter((f) => f.endsWith(".md")).sort();
+const quizzes = [];
+for (const f of qfiles) quizzes.push(parse(f, await readFile(`quizzes/src/${f}`, "utf8")));
+quizzes.sort((a, b) => (a.date < b.date ? 1 : -1));
+for (const q of quizzes) {
+  const url = `${SITE}/quizzes/${q.slug}.html`;
+  const ld = `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@type": "Quiz", name: q.title, description: q.summary, datePublished: q.date, author: { "@type": "Person", name: "Biff Bifford" }, mainEntityOfPage: url })}</script>`;
+  const related = posts.filter((p) => (p.tags || "").toLowerCase().includes((q.tags || "").split(",")[0].trim().toLowerCase())).slice(0, 3);
+  const html = HEAD(`${q.title} | BiffBifford`, q.summary, url, ld) +
+    `<p class="kicker"><a href="/quizzes/">Quizzes</a></p><article><h1>${esc(q.title)}</h1><p class="meta">By Biff Bifford · ${prettyDate(q.date)}</p>\n${md(q.body)}</article>${QUIZJS}` +
+    (related.length ? `<h2 style="font-family:Fraunces,Georgia,serif;font-size:1.5rem;margin-top:2em">Read the stories behind the questions</h2>${related.map(topicCard).join("")}` : "") +
+    `<div class="row"><a class="btn alt" href="/quizzes/">More quizzes and games</a><a class="btn alt" href="/challenge.html">Daily Challenge</a></div>` + FOOT;
+  await writeFile(`quizzes/${q.slug}.html`, html);
+}
+const GAME_CARDS = [["/challenge.html", "Daily Challenge", "Five new questions every day. Build a streak."], ["/quiz.html", "The Gen-X Hollywood and TV Quiz", "Ten questions that get harder as you go."], ["/arcade.html", "The Arcade", "Speed Round and Sudden Death."], ["/wheel.html", "The Wheel", "Spin for trivia, or for tonight's movie."], ["/puzzle.html", "Movie Puzzle", "Spin the wheel, pick letters, solve the puzzle."]];
+await writeFile("quizzes/index.html", HEAD("Classic movie and TV quizzes and games | BiffBifford", "Quizzes and games about classic movies, television and music, with the true stories behind every answer.", `${SITE}/quizzes/`) +
+  `<p class="kicker">Quizzes</p><h1>Quizzes and games</h1><p class="lede">Test yourself on classic movies, television and music. Every answer comes with the story behind it.</p>` +
+  (quizzes.length ? `<h2 style="font-family:Fraunces,Georgia,serif;font-size:1.5rem;margin-top:1.4em">New quizzes</h2>` + quizzes.map((q) => `<a class="card" href="/quizzes/${q.slug}.html"><p class="meta">${prettyDate(q.date)}</p><h2>${esc(q.title)}</h2><p>${esc(q.summary)}</p></a>`).join("") : "") +
+  `<h2 style="font-family:Fraunces,Georgia,serif;font-size:1.5rem;margin-top:1.6em">Games</h2>` + GAME_CARDS.map((g) => `<a class="card" href="${g[0]}"><h2>${g[1]}</h2><p>${g[2]}</p></a>`).join("") + FOOT);
 
 
 // Fill the home page "Latest stories" cards (static HTML so search engines see real links).
@@ -184,7 +278,7 @@ function pageUrl(rel) {
   return `${SITE}/${rel}`;
 }
 function sitemapXml(files, posts) {
-  const preferred = ["index.html", "quiz.html", "arcade.html", "wheel.html", "challenge.html", "puzzle.html", "about.html", "classic-movies.html", "this-day.html", "cookbook.html", "contact.html", "privacy.html", "blog/index.html", "memoriam.html"];
+  const preferred = ["index.html", "quiz.html", "arcade.html", "wheel.html", "challenge.html", "puzzle.html", "about.html", "classic-movies.html", "this-day.html", "cookbook.html", "contact.html", "privacy.html", "blog/index.html", "topics/index.html", "quizzes/index.html", "memoriam.html"];
   const have = new Set(files);
   const ordered = preferred.filter((f) => have.has(f));
   const rest = files.filter((f) => !ordered.includes(f));

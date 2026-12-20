@@ -50,3 +50,18 @@ Frosty aired on CBS every year from 1969 until December 16, 2023. It moved to NB
 Part of the charm is how little there is to it. A magic hat, a snowman who has to find the North Pole before he melts, and a girl who will not let him go alone. It runs only 25 minutes, and the story is gentler than most things made for children today.
 
 *What is your favorite Rankin/Bass special: Rudolph, Frosty or The Little Drummer Boy? Tell us on X.*
+
+::quiz Test yourself: Frosty
+? Who narrated Frosty the Snowman (1969)?
+- Burl Ives
++ Jimmy Durante
+- Jackie Vernon
+- Paul Frees
+= Durante narrated, in what is described as his final film role.
+? What is Frosty's hometown in the special?
+- Bedford Falls
+- Santa's Village
++ Armonk, New York
+- Brooklyn, New York
+= Mental Floss reports that the traffic cop was reportedly based on the town's former police chief.
+::end
