@@ -1,21 +1,54 @@
 {
-  "updated_at": "2026-12-21T20:54:29.887Z",
+  "updated_at": "2026-12-22T05:57:10.544Z",
   "account": {
-    "followers": 79183,
-    "following": 28282,
-    "posts": 73128,
+    "followers": 79181,
+    "following": 28280,
+    "posts": 73147,
     "listed": 97
   },
   "tweets": [
     {
+      "id": "2135216277656367595",
+      "text": "🦵 For years I believed Joyce DeWitt had her legs insured for millions.\n\nTurns out it's a myth.\n\nWhat's TRUE: Janet from Three's Company became a spokeswoman for L'eggs pantyhose and did several commercials around 1980.\n\nAnd she wore pantyhose almost all the time on the show, https://t.co/9h9EVfBS4j",
+      "created_at": "2026-12-22T03:30:05.000Z",
+      "likes": 14,
+      "retweets": 1,
+      "replies": 3,
+      "quotes": 0,
+      "impression_count": 1100,
+      "url": "https://x.com/TBifford/status/2135216277656367595"
+    },
+    {
+      "id": "2135201158188892304",
+      "text": "🎄 Is Die Hard a Christmas movie?\n\nBefore you answer, here's what most people don't know: Frank Sinatra had first dibs on John McClane. He was in his 70s.\n\nThe movie was based on a sequel to \"The Detective,\" a 1968 Sinatra film, so the studio had to offer him the part first. He https://t.co/82I2SFGH23",
+      "created_at": "2026-12-22T02:30:00.000Z",
+      "likes": 4,
+      "retweets": 1,
+      "replies": 0,
+      "quotes": 0,
+      "impression_count": 462,
+      "url": "https://x.com/TBifford/status/2135201158188892304"
+    },
+    {
+      "id": "2135155874062635084",
+      "text": "🐀 Did you know?\n\nThe voice of Templeton, the greedy rat in Charlotte's Web (1973), was Paul Lynde.\n\nYes, the same Paul Lynde from the center square on Hollywood Squares and Uncle Arthur on Bewitched.\n\nOnce you know, you can't un-hear it. 👇\n\n#DidYouKnow https://t.co/UqWXv35Wof",
+      "created_at": "2026-12-21T23:30:04.000Z",
+      "likes": 5,
+      "retweets": 0,
+      "replies": 0,
+      "quotes": 0,
+      "impression_count": 661,
+      "url": "https://x.com/TBifford/status/2135155874062635084"
+    },
+    {
       "id": "2135103157382402161",
       "text": "📺 Lucille Ball's first choice for Ethel Mertz wasn't Vivian Vance.\n\nIt was Bea Benaderet. Lucy had worked with her on radio and wanted her badly.\n\nBut Bea was already under contract to play Gracie's neighbor on The George Burns and Gracie Allen Show. She had to say no.\n\nShe did https://t.co/IvD6Nszuoq",
       "created_at": "2026-12-21T20:00:35.000Z",
-      "likes": 2,
-      "retweets": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impression_count": 222,
+      "likes": 45,
+      "retweets": 7,
+      "replies": 9,
+      "quotes": 1,
+      "impression_count": 5514,
       "url": "https://x.com/TBifford/status/2135103157382402161"
     },
     {
@@ -26,18 +59,18 @@
       "retweets": 0,
       "replies": 0,
       "quotes": 0,
-      "impression_count": 133,
+      "impression_count": 171,
       "url": "https://x.com/TBifford/status/2135093255155118105"
     },
     {
       "id": "2135065303784525897",
       "text": "🎬 \"Keep the change, ya filthy animal.\"\n\nFor years, people searched for that old gangster movie Kevin watches in Home Alone, Angels with Filthy Souls.\n\nIt doesn't exist.\n\nThe filmmakers shot it themselves, in black and white, in about one day, before filming the rest of Home https://t.co/UUbFFOiQLP",
       "created_at": "2026-12-21T17:30:10.000Z",
-      "likes": 5,
-      "retweets": 0,
-      "replies": 3,
+      "likes": 6,
+      "retweets": 1,
+      "replies": 5,
       "quotes": 0,
-      "impression_count": 506,
+      "impression_count": 873,
       "url": "https://x.com/TBifford/status/2135065303784525897"
     },
     {
@@ -48,18 +81,18 @@
       "retweets": 1,
       "replies": 2,
       "quotes": 0,
-      "impression_count": 577,
+      "impression_count": 638,
       "url": "https://x.com/TBifford/status/2134831378650784081"
     },
     {
       "id": "2134793489858617587",
       "text": "🎖️ Before he was Colonel Klink, Werner Klemperer ran from the Nazis.\n\nHe was born in Cologne, Germany, in 1920. His father was the famous conductor Otto Klemperer. Because of the family's Jewish roots, they fled Germany in 1935.\n\nWerner grew up in Los Angeles and served in the https://t.co/sH2nJU6dWL",
       "created_at": "2026-12-20T23:30:05.000Z",
-      "likes": 68,
-      "retweets": 15,
+      "likes": 95,
+      "retweets": 18,
       "replies": 2,
       "quotes": 0,
-      "impression_count": 2557,
+      "impression_count": 3154,
       "url": "https://x.com/TBifford/status/2134793489858617587"
     },
     {
@@ -70,7 +103,7 @@
       "retweets": 3,
       "replies": 2,
       "quotes": 0,
-      "impression_count": 2408,
+      "impression_count": 2461,
       "url": "https://x.com/TBifford/status/2134740623919886652"
     },
     {
@@ -81,41 +114,8 @@
       "retweets": 1,
       "replies": 3,
       "quotes": 0,
-      "impression_count": 1762,
+      "impression_count": 1774,
       "url": "https://x.com/TBifford/status/2134702933857992948"
-    },
-    {
-      "id": "2134685299007746491",
-      "text": "✅ ANSWER: Milburn Stone!\n\nHe played Doc Adams on Gunsmoke for 20 years, from 1955 to 1975, and won the Emmy in 1968.\n\nAnd Doc's voice on the radio version? Howard McNear, who later became Floyd the barber on The Andy Griffith Show.\n\nGreat job to everyone who got it! 🎉",
-      "created_at": "2026-12-20T16:20:10.000Z",
-      "likes": 4,
-      "retweets": 0,
-      "replies": 0,
-      "quotes": 0,
-      "impression_count": 328,
-      "url": "https://x.com/TBifford/status/2134685299007746491"
-    },
-    {
-      "id": "2134468833259700708",
-      "text": "🕵️ NAME THIS FACE\n\n• He turned down an appointment to the U.S. Naval Academy to become an actor\n• He was half of a vaudeville song-and-dance team\n• He made over 150 films, mostly B-pictures, before his big break at 51\n• Then he played the same TV character for 20 years and https://t.co/vh1yRiOJST",
-      "created_at": "2026-12-20T02:00:01.000Z",
-      "likes": 70,
-      "retweets": 6,
-      "replies": 35,
-      "quotes": 2,
-      "impression_count": 4292,
-      "url": "https://x.com/TBifford/status/2134468833259700708"
-    },
-    {
-      "id": "2134371293818663411",
-      "text": "🎄 The real reason Bowie said yes to the show in the first place? \"I just knew my mother liked him.\"\n\nThe special aired on CBS on November 30, 1977, about six weeks after Bing died. The record didn't come out until 1982.",
-      "created_at": "2026-12-19T19:32:25.000Z",
-      "likes": 5,
-      "retweets": 1,
-      "replies": 0,
-      "quotes": 0,
-      "impression_count": 260,
-      "url": "https://x.com/TBifford/status/2134371293818663411"
     }
   ]
 }
