@@ -1,21 +1,32 @@
 {
-  "updated_at": "2026-12-22T05:57:10.544Z",
+  "updated_at": "2026-12-22T18:55:19.542Z",
   "account": {
-    "followers": 79181,
-    "following": 28280,
-    "posts": 73147,
+    "followers": 79175,
+    "following": 28279,
+    "posts": 73149,
     "listed": 97
   },
   "tweets": [
     {
+      "id": "2135427757827842374",
+      "text": "🎅 Santa Claus was Andy Hardy.\n\nIn the Rankin/Bass Christmas specials, Santa was voiced by Mickey Rooney, first as young Kris Kringle in Santa Claus Is Comin' to Town (1970), then again in The Year Without a Santa Claus (1974).\n\nBut let's be honest: the real stars of 1974 were https://t.co/iWL3iqfIq2",
+      "created_at": "2026-12-22T17:30:26.000Z",
+      "likes": 1,
+      "retweets": 0,
+      "replies": 0,
+      "quotes": 0,
+      "impression_count": 265,
+      "url": "https://x.com/TBifford/status/2135427757827842374"
+    },
+    {
       "id": "2135216277656367595",
       "text": "🦵 For years I believed Joyce DeWitt had her legs insured for millions.\n\nTurns out it's a myth.\n\nWhat's TRUE: Janet from Three's Company became a spokeswoman for L'eggs pantyhose and did several commercials around 1980.\n\nAnd she wore pantyhose almost all the time on the show, https://t.co/9h9EVfBS4j",
       "created_at": "2026-12-22T03:30:05.000Z",
-      "likes": 14,
+      "likes": 30,
       "retweets": 1,
-      "replies": 3,
-      "quotes": 0,
-      "impression_count": 1100,
+      "replies": 5,
+      "quotes": 1,
+      "impression_count": 4165,
       "url": "https://x.com/TBifford/status/2135216277656367595"
     },
     {
@@ -26,7 +37,7 @@
       "retweets": 1,
       "replies": 0,
       "quotes": 0,
-      "impression_count": 462,
+      "impression_count": 838,
       "url": "https://x.com/TBifford/status/2135201158188892304"
     },
     {
@@ -37,18 +48,18 @@
       "retweets": 0,
       "replies": 0,
       "quotes": 0,
-      "impression_count": 661,
+      "impression_count": 801,
       "url": "https://x.com/TBifford/status/2135155874062635084"
     },
     {
       "id": "2135103157382402161",
       "text": "📺 Lucille Ball's first choice for Ethel Mertz wasn't Vivian Vance.\n\nIt was Bea Benaderet. Lucy had worked with her on radio and wanted her badly.\n\nBut Bea was already under contract to play Gracie's neighbor on The George Burns and Gracie Allen Show. She had to say no.\n\nShe did https://t.co/IvD6Nszuoq",
       "created_at": "2026-12-21T20:00:35.000Z",
-      "likes": 45,
+      "likes": 55,
       "retweets": 7,
       "replies": 9,
-      "quotes": 1,
-      "impression_count": 5514,
+      "quotes": 2,
+      "impression_count": 6978,
       "url": "https://x.com/TBifford/status/2135103157382402161"
     },
     {
@@ -59,7 +70,7 @@
       "retweets": 0,
       "replies": 0,
       "quotes": 0,
-      "impression_count": 171,
+      "impression_count": 183,
       "url": "https://x.com/TBifford/status/2135093255155118105"
     },
     {
@@ -70,7 +81,7 @@
       "retweets": 1,
       "replies": 5,
       "quotes": 0,
-      "impression_count": 873,
+      "impression_count": 962,
       "url": "https://x.com/TBifford/status/2135065303784525897"
     },
     {
@@ -81,18 +92,18 @@
       "retweets": 1,
       "replies": 2,
       "quotes": 0,
-      "impression_count": 638,
+      "impression_count": 647,
       "url": "https://x.com/TBifford/status/2134831378650784081"
     },
     {
       "id": "2134793489858617587",
       "text": "🎖️ Before he was Colonel Klink, Werner Klemperer ran from the Nazis.\n\nHe was born in Cologne, Germany, in 1920. His father was the famous conductor Otto Klemperer. Because of the family's Jewish roots, they fled Germany in 1935.\n\nWerner grew up in Los Angeles and served in the https://t.co/sH2nJU6dWL",
       "created_at": "2026-12-20T23:30:05.000Z",
-      "likes": 95,
+      "likes": 96,
       "retweets": 18,
       "replies": 2,
       "quotes": 0,
-      "impression_count": 3154,
+      "impression_count": 3204,
       "url": "https://x.com/TBifford/status/2134793489858617587"
     },
     {
@@ -103,19 +114,8 @@
       "retweets": 3,
       "replies": 2,
       "quotes": 0,
-      "impression_count": 2461,
+      "impression_count": 2483,
       "url": "https://x.com/TBifford/status/2134740623919886652"
-    },
-    {
-      "id": "2134702933857992948",
-      "text": "❄️ White Christmas was supposed to star Fred Astaire.\n\nThe plan in the early '50s: reunite Bing Crosby and Astaire, the team from Holiday Inn (1942), where the song \"White Christmas\" first appeared.\n\nAstaire read the script and said no.\n\nParamount signed Donald O'Connor instead. https://t.co/fUvq2TjsPe",
-      "created_at": "2026-12-20T17:30:14.000Z",
-      "likes": 20,
-      "retweets": 1,
-      "replies": 3,
-      "quotes": 0,
-      "impression_count": 1774,
-      "url": "https://x.com/TBifford/status/2134702933857992948"
     }
   ]
 }
