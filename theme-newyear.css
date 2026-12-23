@@ -1,0 +1,21 @@
+/* New Year's theme. Loaded by theme.js from Dec 27 to Jan 1. */
+:root{--black:#0B0F1A;--black-soft:#131A2B;--ink:#0B0F1A;--soft:#131A2B;--gold:#F0CB62;--gold-dim:#B08F3A;--paper:#F7F1E0;--cream:#F4EDDA}
+body{background:radial-gradient(ellipse at 50% -10%,#1d2a4d 0,#0B0F1A 62%) fixed !important}
+::selection{background:#F0CB62;color:#0B0F1A}
+.bb-garland{height:30px;border-bottom:1px solid rgba(240,203,98,.3);background:
+ radial-gradient(circle at 14px 12px,#F0CB62 0 3px,transparent 4px) 0 0/90px 30px repeat-x,
+ radial-gradient(circle at 44px 20px,#e8e8f0 0 2px,transparent 3px) 0 0/90px 30px repeat-x,
+ radial-gradient(circle at 70px 9px,#5aa9e6 0 3px,transparent 4px) 0 0/90px 30px repeat-x,
+ radial-gradient(circle at 30px 6px,#d86a8a 0 2px,transparent 3px) 0 0/90px 30px repeat-x}
+@media(prefers-reduced-motion:no-preference){.bb-garland{animation:bb-tw 3s ease-in-out infinite}}
+@keyframes bb-tw{0%,100%{filter:brightness(1)}50%{filter:brightness(.75)}}
+.bb-ribbon{background:linear-gradient(90deg,#14204a,#2a3c7a,#14204a);color:#F7F1E0;text-align:center;font-family:'Work Sans',system-ui,sans-serif;font-size:18px;line-height:1.4;padding:10px 16px;font-weight:600;border-bottom:2px solid #F0CB62}
+.bb-ribbon span{display:inline-block;padding:2px 0}
+@media(max-width:560px){.bb-ribbon{font-size:15px;padding:6px 12px}}
+.bb-leaves{position:fixed;inset:0;pointer-events:none;z-index:-1;overflow:hidden}
+.bb-leaf{position:absolute;top:-30px;width:7px;height:7px;opacity:.5;border-radius:50%;background:#F0CB62;animation:bb-fall linear infinite}
+@keyframes bb-fall{0%{transform:translate3d(0,-30px,0)}50%{transform:translate3d(20px,55vh,0)}100%{transform:translate3d(-12px,110vh,0)}}
+html:not(:has(#top)):not(:has(#feature)) .bb-leaves{display:none}
+@media (prefers-reduced-motion:reduce){.bb-leaves{display:none}}
+.feature-card,.blog-card,.tile,.card,.tg-card{border-color:rgba(240,203,98,.45)}
+.tg-card{background:rgba(240,203,98,.08)}

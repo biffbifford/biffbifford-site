@@ -615,6 +615,16 @@ a.tile:hover{border-color:var(--gold);border-left-color:var(--gold);transform:tr
   </div>
 </section>
 
+<section id="shorts" hidden aria-label="Watch our Shorts"><div class="wrap">
+  <div class="section-head"><h2>Watch our Shorts</h2><p>The newest short videos from the BiffBifford YouTube channel. Tap one to watch it on YouTube.</p></div>
+  <div class="shorts-row" id="shorts-row"></div>
+  <p style="margin:18px 0 0"><a class="btn" href="https://www.youtube.com/@biffbifford/shorts" target="_blank" rel="noopener">More Shorts on YouTube</a></p>
+</div></section>
+<style>.shorts-row{display:grid;gap:16px;grid-template-columns:repeat(2,1fr)}@media(min-width:760px){.shorts-row{grid-template-columns:repeat(3,1fr)}}
+.short-card{display:block;text-decoration:none;color:var(--cream);background:var(--black-soft,#1D1811);border:1px solid rgba(237,227,204,.16);border-radius:6px;overflow:hidden}
+.short-card:hover{border-color:var(--gold)}.short-card:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.short-card img{display:block;width:100%;aspect-ratio:9/12;object-fit:cover;background:#000}
+.short-card span{display:block;padding:10px 12px 14px;font-size:1.02rem;line-height:1.35}</style>
 <section id="screening">
   <div class="wrap">
     <div class="section-head">
@@ -823,6 +833,16 @@ async function loadPosts() {
   } catch (e) { console.log('Live posts unavailable, showing placeholder content.', e); }
 }
 
+async function loadShorts() {
+  try {
+    const data = await getJSON('data/shorts.json');
+    const list = (data.shorts || []).filter((v) => /^[\w-]{6,20}$/.test(v.id));
+    const sec = document.getElementById('shorts'); const row = document.getElementById('shorts-row');
+    if (!list.length || !sec || !row) return;
+    row.innerHTML = list.map((v) => `<a class="short-card" href="https://www.youtube.com/shorts/${v.id}" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/${v.id}/hq720.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${v.id}/hqdefault.jpg'" alt="" loading="lazy"><span>${esc(v.title)}</span></a>`).join('');
+    sec.hidden = false;
+  } catch (e) { /* no Shorts data yet: the row stays hidden */ }
+}
 async function loadTrailers() {
   try {
     const data = await getJSON('data/trailers.json');
@@ -917,6 +937,7 @@ loadOnThisDay();
 loadPlay();
 loadPosts();
 loadTrailers();
+loadShorts();
 loadNews();
 loadBlog();
 loadMovies();
