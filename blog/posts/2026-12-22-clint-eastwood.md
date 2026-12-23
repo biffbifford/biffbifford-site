@@ -6,9 +6,12 @@ summary: Clint Eastwood has died at 96. He went from Rowdy Yates on Rawhide to t
 tags: Movies, Television, Westerns, Tributes
 memorial: Clint Eastwood, 1930 to 2026
 xpost: https://x.com/TBifford
+image: /blog/img/clint-eastwood.jpg
 ---
 
 Clint Eastwood has died at 96. A family spokeswoman, Susie Arons, confirmed to The New York Times that he died on Tuesday, December 22, 2026, at his home in Carmel, California. NPR reports that he died of natural causes at his ranch there. His representatives said he "passed away peacefully" among the hills and oak trees.
+
+![Clint Eastwood in 2010](/blog/img/clint-eastwood.jpg "Clint Eastwood in 2010. Photo: gdcgraphics on Flickr, CC BY-SA 2.0")
 
 For millions of us, Clint Eastwood was the quiet man who squinted into the sun and let the other fellow make the first move. But before the films, he was a television cowboy, and that is where the story starts.
 
