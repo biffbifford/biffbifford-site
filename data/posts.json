@@ -1,121 +1,121 @@
 {
-  "updated_at": "2026-12-22T18:55:19.542Z",
+  "updated_at": "2026-12-23T05:17:49.022Z",
   "account": {
-    "followers": 79175,
-    "following": 28279,
-    "posts": 73149,
+    "followers": 79172,
+    "following": 28278,
+    "posts": 73176,
     "listed": 97
   },
   "tweets": [
     {
+      "id": "2135592628800635046",
+      "text": "🎅 Here's the part that got me. In 2008, Mickey Rooney came back and played Santa one more time, at 88 years old! It was a new Miser Brothers special, and the original Heat Miser came back too, at 86.\n\nSo which one did you do an impression of as a kid, Heat Miser or Snow Miser?",
+      "created_at": "2026-12-23T04:25:34.000Z",
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "quotes": 0,
+      "impression_count": 94,
+      "url": "https://x.com/TBifford/status/2135592628800635046"
+    },
+    {
+      "id": "2135563545253409158",
+      "text": "🎄 Before Alastair Sim, George C. Scott, or Michael Caine and the Muppets, there was Seymour Hicks.\n\nHis 1935 \"Scrooge\" was the first full-length talking movie of A Christmas Carol. Hicks had already played Scrooge on stage hundreds of times since 1901, and even once in a 1913 https://t.co/hopXV3UyrY",
+      "created_at": "2026-12-23T02:30:00.000Z",
+      "likes": 3,
+      "retweets": 3,
+      "replies": 1,
+      "quotes": 0,
+      "impression_count": 364,
+      "url": "https://x.com/TBifford/status/2135563545253409158"
+    },
+    {
+      "id": "2135558787813757092",
+      "text": "🕊️ Clint Eastwood has died at 96.\n\nHe was Rowdy Yates on Rawhide. The Man with No Name. Dirty Harry.\n\nThen he stepped behind the camera and gave us Unforgiven and Million Dollar Baby. He was still directing at 94.\n\nThey don't make them like that anymore. Rest easy, Clint.\n\nWhat's https://t.co/Szi1RqtUmp",
+      "created_at": "2026-12-23T02:11:06.000Z",
+      "likes": 20,
+      "retweets": 2,
+      "replies": 4,
+      "quotes": 2,
+      "impression_count": 749,
+      "url": "https://x.com/TBifford/status/2135558787813757092"
+    },
+    {
+      "id": "2135518259986210987",
+      "text": "🏨 Did you know?\n\nThe Holiday Inn hotel chain was named after a Bing Crosby movie.\n\nIn 1952, Memphis builder Kemmons Wilson had a draftsman draw up plans for his first motel. The draftsman wrote \"Holiday Inn\" across the drawings, after the 1942 Bing Crosby film he'd just watched. https://t.co/PyyQJ1dTzB",
+      "created_at": "2026-12-22T23:30:03.000Z",
+      "likes": 5,
+      "retweets": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impression_count": 438,
+      "url": "https://x.com/TBifford/status/2135518259986210987"
+    },
+    {
+      "id": "2135489729370161180",
+      "text": "🎁 The very first Sears Christmas catalog came out in 1933. You could order a Mickey Mouse watch, a Lionel train... and live singing canaries! What page did YOU wear out? 👇 🎄🍿",
+      "created_at": "2026-12-22T21:36:41.000Z",
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "quotes": 0,
+      "impression_count": 169,
+      "url": "https://x.com/TBifford/status/2135489729370161180"
+    },
+    {
+      "id": "2135489541360550010",
+      "text": "🎬 Here's the twist. The man who said \"Keep the change, ya filthy animal\" was supposed to be the one who got shot. But Ralph Foody had just had knee surgery and couldn't drop to his knees, so the two actors swapped parts. Can you picture anyone else saying that line? 👇 🎄🍿",
+      "created_at": "2026-12-22T21:35:56.000Z",
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "quotes": 0,
+      "impression_count": 168,
+      "url": "https://x.com/TBifford/status/2135489541360550010"
+    },
+    {
+      "id": "2135489355171152223",
+      "text": "🐀 The story goes that Tony Randall was up for Templeton first. They wanted a more nasal, sneaky voice, so he told them to get Paul Lynde. Felix Unger as the rat! Could you have seen it? 👇 🎄🍿",
+      "created_at": "2026-12-22T21:35:12.000Z",
+      "likes": 1,
+      "retweets": 0,
+      "replies": 0,
+      "quotes": 0,
+      "impression_count": 164,
+      "url": "https://x.com/TBifford/status/2135489355171152223"
+    },
+    {
+      "id": "2135489100589527167",
+      "text": "😮 Here's the part that gets me. Hans Gruber was Alan Rickman's very first movie role, and he was in his 40s. What a way to start! Who's YOUR favorite movie villain? 👇 🎄🍿",
+      "created_at": "2026-12-22T21:34:11.000Z",
+      "likes": 1,
+      "retweets": 1,
+      "replies": 0,
+      "quotes": 0,
+      "impression_count": 171,
+      "url": "https://x.com/TBifford/status/2135489100589527167"
+    },
+    {
+      "id": "2135465433067053424",
+      "text": "🥁 Before Hogan's Heroes, Bob Crane was the king of Los Angeles morning radio.\n\nA drummer since age 11, he got hired by CBS in 1956 to host the morning show on KNX. He drummed on the air and had guests like Marilyn Monroe, Frank Sinatra and Bob Hope.\n\nHis show quickly became No. https://t.co/oi5Dzx2R1t",
+      "created_at": "2026-12-22T20:00:08.000Z",
+      "likes": 16,
+      "retweets": 3,
+      "replies": 2,
+      "quotes": 1,
+      "impression_count": 1462,
+      "url": "https://x.com/TBifford/status/2135465433067053424"
+    },
+    {
       "id": "2135427757827842374",
       "text": "🎅 Santa Claus was Andy Hardy.\n\nIn the Rankin/Bass Christmas specials, Santa was voiced by Mickey Rooney, first as young Kris Kringle in Santa Claus Is Comin' to Town (1970), then again in The Year Without a Santa Claus (1974).\n\nBut let's be honest: the real stars of 1974 were https://t.co/iWL3iqfIq2",
       "created_at": "2026-12-22T17:30:26.000Z",
-      "likes": 1,
-      "retweets": 0,
-      "replies": 0,
-      "quotes": 0,
-      "impression_count": 265,
-      "url": "https://x.com/TBifford/status/2135427757827842374"
-    },
-    {
-      "id": "2135216277656367595",
-      "text": "🦵 For years I believed Joyce DeWitt had her legs insured for millions.\n\nTurns out it's a myth.\n\nWhat's TRUE: Janet from Three's Company became a spokeswoman for L'eggs pantyhose and did several commercials around 1980.\n\nAnd she wore pantyhose almost all the time on the show, https://t.co/9h9EVfBS4j",
-      "created_at": "2026-12-22T03:30:05.000Z",
-      "likes": 30,
-      "retweets": 1,
-      "replies": 5,
-      "quotes": 1,
-      "impression_count": 4165,
-      "url": "https://x.com/TBifford/status/2135216277656367595"
-    },
-    {
-      "id": "2135201158188892304",
-      "text": "🎄 Is Die Hard a Christmas movie?\n\nBefore you answer, here's what most people don't know: Frank Sinatra had first dibs on John McClane. He was in his 70s.\n\nThe movie was based on a sequel to \"The Detective,\" a 1968 Sinatra film, so the studio had to offer him the part first. He https://t.co/82I2SFGH23",
-      "created_at": "2026-12-22T02:30:00.000Z",
-      "likes": 4,
-      "retweets": 1,
-      "replies": 0,
-      "quotes": 0,
-      "impression_count": 838,
-      "url": "https://x.com/TBifford/status/2135201158188892304"
-    },
-    {
-      "id": "2135155874062635084",
-      "text": "🐀 Did you know?\n\nThe voice of Templeton, the greedy rat in Charlotte's Web (1973), was Paul Lynde.\n\nYes, the same Paul Lynde from the center square on Hollywood Squares and Uncle Arthur on Bewitched.\n\nOnce you know, you can't un-hear it. 👇\n\n#DidYouKnow https://t.co/UqWXv35Wof",
-      "created_at": "2026-12-21T23:30:04.000Z",
-      "likes": 5,
-      "retweets": 0,
-      "replies": 0,
-      "quotes": 0,
-      "impression_count": 801,
-      "url": "https://x.com/TBifford/status/2135155874062635084"
-    },
-    {
-      "id": "2135103157382402161",
-      "text": "📺 Lucille Ball's first choice for Ethel Mertz wasn't Vivian Vance.\n\nIt was Bea Benaderet. Lucy had worked with her on radio and wanted her badly.\n\nBut Bea was already under contract to play Gracie's neighbor on The George Burns and Gracie Allen Show. She had to say no.\n\nShe did https://t.co/IvD6Nszuoq",
-      "created_at": "2026-12-21T20:00:35.000Z",
-      "likes": 55,
-      "retweets": 7,
-      "replies": 9,
-      "quotes": 2,
-      "impression_count": 6978,
-      "url": "https://x.com/TBifford/status/2135103157382402161"
-    },
-    {
-      "id": "2135093255155118105",
-      "text": "🎭 Here's the twist. Twenty years after Klink, Werner played the complete opposite on Broadway: Herr Schultz, a gentle Jewish fruit seller in 1930s Berlin, in the 1987 revival of Cabaret. It earned him a Tony nomination. Did you know he could sing? 🎄🍿",
-      "created_at": "2026-12-21T19:21:14.000Z",
-      "likes": 1,
-      "retweets": 0,
-      "replies": 0,
-      "quotes": 0,
-      "impression_count": 183,
-      "url": "https://x.com/TBifford/status/2135093255155118105"
-    },
-    {
-      "id": "2135065303784525897",
-      "text": "🎬 \"Keep the change, ya filthy animal.\"\n\nFor years, people searched for that old gangster movie Kevin watches in Home Alone, Angels with Filthy Souls.\n\nIt doesn't exist.\n\nThe filmmakers shot it themselves, in black and white, in about one day, before filming the rest of Home https://t.co/UUbFFOiQLP",
-      "created_at": "2026-12-21T17:30:10.000Z",
-      "likes": 6,
-      "retweets": 1,
-      "replies": 5,
-      "quotes": 0,
-      "impression_count": 962,
-      "url": "https://x.com/TBifford/status/2135065303784525897"
-    },
-    {
-      "id": "2134831378650784081",
-      "text": "🎁 What's the one Christmas gift you begged for as a kid?\n\nThe one you circled in the Sears Wish Book… the one you couldn't sleep thinking about.\n\nDid you get it? 👇\n\n(Photo: kids in a toy shop, 1954. Bror Brandt, Finnish Heritage Agency, CC BY 4.0) https://t.co/LD33E77URR",
-      "created_at": "2026-12-21T02:00:38.000Z",
       "likes": 2,
-      "retweets": 1,
-      "replies": 2,
+      "retweets": 0,
+      "replies": 1,
       "quotes": 0,
-      "impression_count": 647,
-      "url": "https://x.com/TBifford/status/2134831378650784081"
-    },
-    {
-      "id": "2134793489858617587",
-      "text": "🎖️ Before he was Colonel Klink, Werner Klemperer ran from the Nazis.\n\nHe was born in Cologne, Germany, in 1920. His father was the famous conductor Otto Klemperer. Because of the family's Jewish roots, they fled Germany in 1935.\n\nWerner grew up in Los Angeles and served in the https://t.co/sH2nJU6dWL",
-      "created_at": "2026-12-20T23:30:05.000Z",
-      "likes": 96,
-      "retweets": 18,
-      "replies": 2,
-      "quotes": 0,
-      "impression_count": 3204,
-      "url": "https://x.com/TBifford/status/2134793489858617587"
-    },
-    {
-      "id": "2134740623919886652",
-      "text": "📈 In the 1983 finale of Trading Places, Eddie Murphy and Dan Aykroyd bankrupt the Duke brothers on the orange juice futures floor, using a stolen government crop report.\n\nHere's the part almost nobody knows: in real life, that trade wasn't illegal.\n\nYears later, the head of the https://t.co/aMru7AZSaI",
-      "created_at": "2026-12-20T20:00:00.000Z",
-      "likes": 8,
-      "retweets": 3,
-      "replies": 2,
-      "quotes": 0,
-      "impression_count": 2483,
-      "url": "https://x.com/TBifford/status/2134740623919886652"
+      "impression_count": 683,
+      "url": "https://x.com/TBifford/status/2135427757827842374"
     }
   ]
 }
