@@ -1,13 +1,15 @@
 ---
-title: Lee Majors, the Football Player Who Wasn't Supposed to Be a Star
+title: Did Lee Majors Play College Football? Yes, at Indiana and Eastern Kentucky
 slug: lee-majors
 date: 2026-12-13
-summary: Lee Majors has died at 87. He planned to be a football coach. One hit in his first college game changed everything, and it led to The Big Valley, The Six Million Dollar Man and The Fall Guy.
+summary: Yes, Lee Majors played college football at Indiana and Eastern Kentucky. A back injury on a kickoff return in a season opener ended his career and led to The Big Valley, The Six Million Dollar Man and The Fall Guy.
 tags: Television, Westerns, Action, Tributes
 memorial: Lee Majors, 1939 to 2026
 image: /blog/img/lee-majors-card.jpg
 xpost: https://x.com/TBifford
 ---
+
+Did Lee Majors play college football? Yes. He played at Indiana University in 1957 and 1958, then transferred to Eastern Kentucky University, where he started the season opener. Sources do not list his college position. In high school he was an East-West All-Star game selection at left end, and at Eastern Kentucky he was returning a second-half kickoff when a severe back injury left him paralyzed for two weeks and ended his playing career.
 
 Lee Majors, the star of *The Six Million Dollar Man* and *The Fall Guy*, has died at 87. His wife, Faith, said he passed away peacefully on Saturday, December 12, 2026, "surrounded by love." A cause of death has not been announced. He is survived by his children Lee II, Dane, Nikki and Trey, and six grandchildren, and his family says plans for a celebration of his life will be announced in the new year.
 
@@ -18,7 +20,8 @@ Did Lee Majors play pro football? No. He played college football, at Indiana Uni
 > Quick facts
 > Born: Harvey Lee Yeary, April 23, 1939, in Wyandotte, Michigan
 > Died: December 12, 2026, at age 87
-> College football: Indiana University on a scholarship, then Eastern Kentucky (1959)
+> College football: Indiana University on a scholarship (1957 to 1958), then Eastern Kentucky (transferred 1959)
+> Position: left end in high school; his college position is not listed in sources
 > Stage name: taken from Johnny Majors, the Tennessee football star he admired
 > Famous roles: Heath Barkley (*The Big Valley*), Steve Austin (*The Six Million Dollar Man*), Colt Seavers (*The Fall Guy*)
 
@@ -32,7 +35,7 @@ He was born Harvey Lee Yeary on April 23, 1939, in Wyandotte, Michigan, outside 
 
 Sports became his whole world. He played track and football at Middlesboro High School and graduated in 1957. He earned a football scholarship to Indiana University, then transferred to Eastern Kentucky University in 1959.
 
-In 1960, he played his first college football game. Afterward, a severe back injury left him paralyzed for two weeks, and it ended his college football career. He recovered, finished his degree in history and physical education in 1962, and planned to become a football coach.
+At Indiana he struggled to earn playing time, because coaches considered him too light for the Big Ten. At Eastern Kentucky he started the season opener, but while returning a second-half kickoff he suffered a severe back injury. It left him paralyzed for two weeks and ended his college football career. He recovered, finished his degree in history and physical education in 1962, and planned to become a football coach.
 
 ## A new name and a new idea
 

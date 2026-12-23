@@ -1,5 +1,5 @@
 ---
-title: William Conrad: The Radio Voice of Matt Dillon Before James Arness
+title: Who Played Matt Dillon on Gunsmoke Radio? William Conrad
 slug: william-conrad
 date: 2026-10-24
 summary: William Conrad was Matt Dillon on radio for nine years. Then Gunsmoke went to television, and CBS cast someone else. What happened next is better than the story you may know.

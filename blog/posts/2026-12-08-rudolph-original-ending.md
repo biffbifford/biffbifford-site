@@ -1,5 +1,5 @@
 ---
-title: Rudolph Left the Misfit Toys Behind. Kids Wrote Letters Until NBC Fixed It.
+title: Rudolph's Original Ending: Why Santa Rescued the Misfit Toys
 slug: rudolph-original-ending
 date: 2026-12-08
 summary: When Rudolph the Red-Nosed Reindeer first aired in 1964, Santa never came back for the Island of Misfit Toys. Viewers noticed, and a new ending was added the next year.
