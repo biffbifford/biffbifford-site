@@ -1,32 +1,43 @@
 {
-  "updated_at": "2026-12-24T05:23:07.782Z",
+  "updated_at": "2026-12-24T18:27:09.476Z",
   "account": {
-    "followers": 79162,
+    "followers": 79154,
     "following": 28284,
-    "posts": 73202,
+    "posts": 73205,
     "listed": 97
   },
   "tweets": [
     {
+      "id": "2136152450302145014",
+      "text": "🦌 America's singing cowboy didn't like the song. His wife did.\n\nIn 1949, songwriter Johnny Marks sent Gene Autry a demo about a reindeer the others laughed at. Autry wasn't impressed.\n\nBut his wife, Ina, loved the little underdog story and talked him into recording it.\n\nHe cut https://t.co/zDd6ode2Pd",
+      "created_at": "2026-12-24T17:30:06.000Z",
+      "likes": 3,
+      "retweets": 0,
+      "replies": 2,
+      "quotes": 0,
+      "impression_count": 169,
+      "url": "https://x.com/TBifford/status/2136152450302145014"
+    },
+    {
       "id": "2135957259838730564",
       "text": "😳 Remember the attic scene? Tippi Hedren was told the birds would be mechanical. Then she showed up that morning and found out they were real! Men threw live gulls and crows at her for five days, until a doctor ordered her to rest.\n\nWhat movie made you look at an animal https://t.co/8VFA4Ds9w3",
       "created_at": "2026-12-24T04:34:29.000Z",
-      "likes": 0,
+      "likes": 1,
       "retweets": 0,
       "replies": 0,
       "quotes": 0,
-      "impression_count": 113,
+      "impression_count": 265,
       "url": "https://x.com/TBifford/status/2135957259838730564"
     },
     {
       "id": "2135948679622135854",
       "text": "🐦 Before The Birds was a movie, it really happened.\n\n2:30 in the morning. Thousands of seabirds slam into a sleepy California beach town. A police officer is afraid to step out of his car.\n\nAlfred Hitchcock had a home just a few miles away.\n\nFor 30 years, nobody knew why the https://t.co/voQMLqIG0v",
       "created_at": "2026-12-24T04:00:23.000Z",
-      "likes": 2,
+      "likes": 4,
       "retweets": 1,
       "replies": 1,
       "quotes": 0,
-      "impression_count": 389,
+      "impression_count": 817,
       "url": "https://x.com/TBifford/status/2135948679622135854"
     },
     {
@@ -37,18 +48,18 @@
       "retweets": 0,
       "replies": 0,
       "quotes": 0,
-      "impression_count": 127,
+      "impression_count": 204,
       "url": "https://x.com/TBifford/status/2135939616754827626"
     },
     {
       "id": "2135933845019001319",
       "text": "🕙 It's 10 PM. Do you know where your children are?\n\nIf you had a TV back then, you heard that voice.\n\nChannel 9 in Los Angeles was asking it back in 1964. Later on, stars like Lynda Carter, Sammy Davis Jr., Cyndi Lauper and Andy Warhol asked it too.\n\nAnd where were we? Outside. https://t.co/YRpKDaxn3m",
       "created_at": "2026-12-24T03:01:27.000Z",
-      "likes": 8,
-      "retweets": 2,
+      "likes": 12,
+      "retweets": 4,
       "replies": 1,
       "quotes": 1,
-      "impression_count": 475,
+      "impression_count": 1191,
       "url": "https://x.com/TBifford/status/2135933845019001319"
     },
     {
@@ -59,7 +70,7 @@
       "retweets": 0,
       "replies": 0,
       "quotes": 0,
-      "impression_count": 171,
+      "impression_count": 230,
       "url": "https://x.com/TBifford/status/2135922191397171230"
     },
     {
@@ -70,18 +81,18 @@
       "retweets": 2,
       "replies": 4,
       "quotes": 0,
-      "impression_count": 487,
+      "impression_count": 671,
       "url": "https://x.com/TBifford/status/2135918413604114503"
     },
     {
       "id": "2135880650074837056",
       "text": "🎄 TV's most famous dad had a side job: Christmas tree farmer.\n\nIn the 1940s he played hoodlums and starred as private eye Michael Shayne in five B-movies. On Sundays he preached as a Methodist minister.\n\nThen he became Ward Cleaver.\n\nBut Hugh Beaumont's heart was in Grand https://t.co/HLzHNaNauD",
       "created_at": "2026-12-23T23:30:04.000Z",
-      "likes": 12,
+      "likes": 16,
       "retweets": 3,
       "replies": 4,
       "quotes": 0,
-      "impression_count": 1024,
+      "impression_count": 1982,
       "url": "https://x.com/TBifford/status/2135880650074837056"
     },
     {
@@ -92,7 +103,7 @@
       "retweets": 0,
       "replies": 0,
       "quotes": 0,
-      "impression_count": 216,
+      "impression_count": 238,
       "url": "https://x.com/TBifford/status/2135867691726717403"
     },
     {
@@ -103,19 +114,8 @@
       "retweets": 1,
       "replies": 2,
       "quotes": 0,
-      "impression_count": 1217,
+      "impression_count": 1437,
       "url": "https://x.com/TBifford/status/2135827858027098387"
-    },
-    {
-      "id": "2135816825187537119",
-      "text": "🎄 Remember those shiny aluminum Christmas trees? Charlie Brown gets a lot of the blame for killing them off! They were a huge hit in 1964. Then he picked that sad little real one, and a few years later they were just about gone.\n\nDid your family have an aluminum tree? And did",
-      "created_at": "2026-12-23T19:16:27.000Z",
-      "likes": 1,
-      "retweets": 0,
-      "replies": 0,
-      "quotes": 0,
-      "impression_count": 174,
-      "url": "https://x.com/TBifford/status/2135816825187537119"
     }
   ]
 }
