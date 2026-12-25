@@ -1,21 +1,65 @@
 {
-  "updated_at": "2026-12-24T18:27:09.476Z",
+  "updated_at": "2026-12-25T05:06:14.565Z",
   "account": {
-    "followers": 79154,
-    "following": 28284,
-    "posts": 73205,
+    "followers": 79144,
+    "following": 28281,
+    "posts": 73220,
     "listed": 97
   },
   "tweets": [
     {
+      "id": "2136287124014145948",
+      "text": "💚 Here's my favorite part: Dr. Seuss felt so bad about the missing credit that he apologized, then wrote to newspaper columnists all over the country so everybody would know who really sang it.\n\nWho did you think was singing it all those years? 👇",
+      "created_at": "2026-12-25T02:25:15.000Z",
+      "likes": 0,
+      "retweets": 0,
+      "replies": 0,
+      "quotes": 0,
+      "impression_count": 188,
+      "url": "https://x.com/TBifford/status/2136287124014145948"
+    },
+    {
+      "id": "2136280790400938268",
+      "text": "🎁 Christmas Eve question: did your family get to open ONE present tonight?\n\nOr did you have to wait until morning like the rest of us? 👇 https://t.co/6MBV1bhUkT",
+      "created_at": "2026-12-25T02:00:05.000Z",
+      "likes": 4,
+      "retweets": 0,
+      "replies": 3,
+      "quotes": 0,
+      "impression_count": 369,
+      "url": "https://x.com/TBifford/status/2136280790400938268"
+    },
+    {
+      "id": "2136243030642335929",
+      "text": "🎖️ The man who sang \"You're a Mean One, Mr. Grinch\" spent World War II flying across the Atlantic.\n\nThurl Ravenscroft was a civilian navigator with the Air Transport Command, flying courier missions for five years.\n\nThen he came home and became one of the most famous voices you https://t.co/OQGCs1DkcS",
+      "created_at": "2026-12-24T23:30:02.000Z",
+      "likes": 7,
+      "retweets": 1,
+      "replies": 2,
+      "quotes": 0,
+      "impression_count": 614,
+      "url": "https://x.com/TBifford/status/2136243030642335929"
+    },
+    {
+      "id": "2136190665142784309",
+      "text": "☃️ Jimmy Durante's last film role was telling you about a snowman.\n\nHe was the narrator of the 1969 Frosty the Snowman special, the gravel-voiced comedian with the famous nose.\n\nDid Frosty make the cut every year at your house? 👇 https://t.co/YvSrKa4D4r",
+      "created_at": "2026-12-24T20:01:57.000Z",
+      "likes": 11,
+      "retweets": 3,
+      "replies": 8,
+      "quotes": 0,
+      "impression_count": 826,
+      "url": "https://x.com/TBifford/status/2136190665142784309"
+    },
+    {
       "id": "2136152450302145014",
       "text": "🦌 America's singing cowboy didn't like the song. His wife did.\n\nIn 1949, songwriter Johnny Marks sent Gene Autry a demo about a reindeer the others laughed at. Autry wasn't impressed.\n\nBut his wife, Ina, loved the little underdog story and talked him into recording it.\n\nHe cut https://t.co/zDd6ode2Pd",
       "created_at": "2026-12-24T17:30:06.000Z",
-      "likes": 3,
-      "retweets": 0,
-      "replies": 2,
+      "likes": 11,
+      "retweets": 1,
+      "replies": 3,
       "quotes": 0,
-      "impression_count": 169,
+      "impression_count": 946,
       "url": "https://x.com/TBifford/status/2136152450302145014"
     },
     {
@@ -26,7 +70,7 @@
       "retweets": 0,
       "replies": 0,
       "quotes": 0,
-      "impression_count": 265,
+      "impression_count": 282,
       "url": "https://x.com/TBifford/status/2135957259838730564"
     },
     {
@@ -37,7 +81,7 @@
       "retweets": 1,
       "replies": 1,
       "quotes": 0,
-      "impression_count": 817,
+      "impression_count": 880,
       "url": "https://x.com/TBifford/status/2135948679622135854"
     },
     {
@@ -48,18 +92,18 @@
       "retweets": 0,
       "replies": 0,
       "quotes": 0,
-      "impression_count": 204,
+      "impression_count": 212,
       "url": "https://x.com/TBifford/status/2135939616754827626"
     },
     {
       "id": "2135933845019001319",
       "text": "🕙 It's 10 PM. Do you know where your children are?\n\nIf you had a TV back then, you heard that voice.\n\nChannel 9 in Los Angeles was asking it back in 1964. Later on, stars like Lynda Carter, Sammy Davis Jr., Cyndi Lauper and Andy Warhol asked it too.\n\nAnd where were we? Outside. https://t.co/YRpKDaxn3m",
       "created_at": "2026-12-24T03:01:27.000Z",
-      "likes": 12,
+      "likes": 15,
       "retweets": 4,
-      "replies": 1,
+      "replies": 2,
       "quotes": 1,
-      "impression_count": 1191,
+      "impression_count": 1923,
       "url": "https://x.com/TBifford/status/2135933845019001319"
     },
     {
@@ -70,52 +114,8 @@
       "retweets": 0,
       "replies": 0,
       "quotes": 0,
-      "impression_count": 230,
+      "impression_count": 248,
       "url": "https://x.com/TBifford/status/2135922191397171230"
-    },
-    {
-      "id": "2135918413604114503",
-      "text": "📺 Which Christmas special could your family NEVER miss?\n\nRudolph. Frosty. Charlie Brown. The Grinch.\n\nBack then, if you missed it, you waited a whole year. 👇 https://t.co/UuDAWGrzAn",
-      "created_at": "2026-12-24T02:00:07.000Z",
-      "likes": 8,
-      "retweets": 2,
-      "replies": 4,
-      "quotes": 0,
-      "impression_count": 671,
-      "url": "https://x.com/TBifford/status/2135918413604114503"
-    },
-    {
-      "id": "2135880650074837056",
-      "text": "🎄 TV's most famous dad had a side job: Christmas tree farmer.\n\nIn the 1940s he played hoodlums and starred as private eye Michael Shayne in five B-movies. On Sundays he preached as a Methodist minister.\n\nThen he became Ward Cleaver.\n\nBut Hugh Beaumont's heart was in Grand https://t.co/HLzHNaNauD",
-      "created_at": "2026-12-23T23:30:04.000Z",
-      "likes": 16,
-      "retweets": 3,
-      "replies": 4,
-      "quotes": 0,
-      "impression_count": 1982,
-      "url": "https://x.com/TBifford/status/2135880650074837056"
-    },
-    {
-      "id": "2135867691726717403",
-      "text": "⛄ Sam the Snowman almost wasn't Burl Ives! The voice of Yukon Cornelius had already recorded the part. Then NBC and the sponsor wanted a bigger name, so they brought in Burl at the last minute.\n\nCan you imagine anybody else singing \"A Holly Jolly Christmas\"? Which song from",
-      "created_at": "2026-12-23T22:38:34.000Z",
-      "likes": 1,
-      "retweets": 0,
-      "replies": 0,
-      "quotes": 0,
-      "impression_count": 238,
-      "url": "https://x.com/TBifford/status/2135867691726717403"
-    },
-    {
-      "id": "2135827858027098387",
-      "text": "⛄ Before he was Sam the Snowman, he was a wandering singer who got arrested for a song.\n\nIn the early 1930s, Burl Ives left college and traveled America with his banjo, doing odd jobs and playing for whoever would listen.\n\nIn Mona, Utah, police picked him up for singing \"Foggy, https://t.co/geFpnEYcJF",
-      "created_at": "2026-12-23T20:00:17.000Z",
-      "likes": 7,
-      "retweets": 1,
-      "replies": 2,
-      "quotes": 0,
-      "impression_count": 1437,
-      "url": "https://x.com/TBifford/status/2135827858027098387"
     }
   ]
 }
