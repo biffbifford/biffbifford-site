@@ -1,12 +1,23 @@
 {
-  "updated_at": "2026-12-25T05:06:14.565Z",
+  "updated_at": "2026-12-25T18:29:02.232Z",
   "account": {
-    "followers": 79144,
+    "followers": 79145,
     "following": 28281,
-    "posts": 73220,
+    "posts": 73222,
     "listed": 97
   },
   "tweets": [
+    {
+      "id": "2136514836011925881",
+      "text": "🎄 Merry Christmas from my house to yours.\n\nWhether you're up early with the grandkids or the Christmas Story marathon is already on, thank you for spending this year with me.\n\nWhat's on your TV today? 👇 https://t.co/nrSO0ns5x3",
+      "created_at": "2026-12-25T17:30:06.000Z",
+      "likes": 3,
+      "retweets": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impression_count": 183,
+      "url": "https://x.com/TBifford/status/2136514836011925881"
+    },
     {
       "id": "2136287124014145948",
       "text": "💚 Here's my favorite part: Dr. Seuss felt so bad about the missing credit that he apologized, then wrote to newspaper columnists all over the country so everybody would know who really sang it.\n\nWho did you think was singing it all those years? 👇",
@@ -15,18 +26,18 @@
       "retweets": 0,
       "replies": 0,
       "quotes": 0,
-      "impression_count": 188,
+      "impression_count": 275,
       "url": "https://x.com/TBifford/status/2136287124014145948"
     },
     {
       "id": "2136280790400938268",
       "text": "🎁 Christmas Eve question: did your family get to open ONE present tonight?\n\nOr did you have to wait until morning like the rest of us? 👇 https://t.co/6MBV1bhUkT",
       "created_at": "2026-12-25T02:00:05.000Z",
-      "likes": 4,
+      "likes": 5,
       "retweets": 0,
       "replies": 3,
       "quotes": 0,
-      "impression_count": 369,
+      "impression_count": 593,
       "url": "https://x.com/TBifford/status/2136280790400938268"
     },
     {
@@ -37,29 +48,29 @@
       "retweets": 1,
       "replies": 2,
       "quotes": 0,
-      "impression_count": 614,
+      "impression_count": 820,
       "url": "https://x.com/TBifford/status/2136243030642335929"
     },
     {
       "id": "2136190665142784309",
       "text": "☃️ Jimmy Durante's last film role was telling you about a snowman.\n\nHe was the narrator of the 1969 Frosty the Snowman special, the gravel-voiced comedian with the famous nose.\n\nDid Frosty make the cut every year at your house? 👇 https://t.co/YvSrKa4D4r",
       "created_at": "2026-12-24T20:01:57.000Z",
-      "likes": 11,
+      "likes": 12,
       "retweets": 3,
       "replies": 8,
       "quotes": 0,
-      "impression_count": 826,
+      "impression_count": 936,
       "url": "https://x.com/TBifford/status/2136190665142784309"
     },
     {
       "id": "2136152450302145014",
       "text": "🦌 America's singing cowboy didn't like the song. His wife did.\n\nIn 1949, songwriter Johnny Marks sent Gene Autry a demo about a reindeer the others laughed at. Autry wasn't impressed.\n\nBut his wife, Ina, loved the little underdog story and talked him into recording it.\n\nHe cut https://t.co/zDd6ode2Pd",
       "created_at": "2026-12-24T17:30:06.000Z",
-      "likes": 11,
+      "likes": 12,
       "retweets": 1,
-      "replies": 3,
+      "replies": 4,
       "quotes": 0,
-      "impression_count": 946,
+      "impression_count": 1133,
       "url": "https://x.com/TBifford/status/2136152450302145014"
     },
     {
@@ -70,7 +81,7 @@
       "retweets": 0,
       "replies": 0,
       "quotes": 0,
-      "impression_count": 282,
+      "impression_count": 290,
       "url": "https://x.com/TBifford/status/2135957259838730564"
     },
     {
@@ -81,7 +92,7 @@
       "retweets": 1,
       "replies": 1,
       "quotes": 0,
-      "impression_count": 880,
+      "impression_count": 896,
       "url": "https://x.com/TBifford/status/2135948679622135854"
     },
     {
@@ -92,7 +103,7 @@
       "retweets": 0,
       "replies": 0,
       "quotes": 0,
-      "impression_count": 212,
+      "impression_count": 217,
       "url": "https://x.com/TBifford/status/2135939616754827626"
     },
     {
@@ -103,19 +114,8 @@
       "retweets": 4,
       "replies": 2,
       "quotes": 1,
-      "impression_count": 1923,
+      "impression_count": 1940,
       "url": "https://x.com/TBifford/status/2135933845019001319"
-    },
-    {
-      "id": "2135922191397171230",
-      "text": "🥁 Remember the drums, and that big colorful word SPECIAL spinning on the screen? That was CBS telling every kid in the house to get in the living room, NOW! You didn't dare get up until a commercial.\n\nWhere was your spot: the couch, the floor, or right up against the TV? 👇",
-      "created_at": "2026-12-24T02:15:08.000Z",
-      "likes": 0,
-      "retweets": 0,
-      "replies": 0,
-      "quotes": 0,
-      "impression_count": 248,
-      "url": "https://x.com/TBifford/status/2135922191397171230"
     }
   ]
 }
