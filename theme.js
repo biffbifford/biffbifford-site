@@ -3,8 +3,8 @@
 (function () {
   var q = (location.search.match(/[?&]theme=([a-z]+)/) || [])[1];
   var now = new Date();
-  var xmas = q === "christmas" || (q !== "off" && q !== "thanksgiving" && now.getMonth() === 11 && now.getDate() <= 26);
-  var ny = q === "newyear" || (q !== "off" && q !== "christmas" && q !== "thanksgiving" && ((now.getMonth() === 11 && now.getDate() >= 27) || (now.getMonth() === 0 && now.getDate() <= 1)));
+  var xmas = q === "christmas" || (q !== "off" && q !== "thanksgiving" && now.getMonth() === 11 && now.getDate() <= 25);
+  var ny = q === "newyear" || (q !== "off" && q !== "christmas" && q !== "thanksgiving" && ((now.getMonth() === 11 && now.getDate() >= 26) || (now.getMonth() === 0 && now.getDate() <= 1)));
   var on = xmas || ny || q === "thanksgiving" || (q !== "off" && now.getMonth() === 10); // November
   if (!on) return;
   var l = document.createElement("link");
