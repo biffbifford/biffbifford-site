@@ -1,43 +1,54 @@
 {
-  "updated_at": "2026-12-26T05:04:37.385Z",
+  "updated_at": "2026-12-26T17:29:00.018Z",
   "account": {
     "followers": 79139,
-    "following": 28280,
-    "posts": 73239,
+    "following": 28279,
+    "posts": 73253,
     "listed": 97
   },
   "tweets": [
     {
+      "id": "2136854735831302561",
+      "text": "🚲 This was my bike growing up. The Schwinn Sting-Ray Krate.\n\nBanana seat. Sissy bar. Stick shift right on the frame. A fat slick tire in the back and a little 16-inch wheel up front, like a chopper.\n\nIn 1968 the 5-speed cost $94.95. That was a LOT of lawn mowing.\n\nToday a clean https://t.co/G2Cf0INSX5",
+      "created_at": "2026-12-26T16:00:44.000Z",
+      "likes": 10,
+      "retweets": 0,
+      "replies": 6,
+      "quotes": 0,
+      "impression_count": 338,
+      "url": "https://x.com/TBifford/status/2136854735831302561"
+    },
+    {
       "id": "2136673403759190225",
       "text": "🎅 Merry Christmas from Biff Bifford! Thank you for spending the year with me and the classics. What was the best present you ever found under the tree as a kid? 🎄🍿 https://t.co/VPuW12bkN1",
       "created_at": "2026-12-26T04:00:11.000Z",
-      "likes": 0,
+      "likes": 1,
       "retweets": 0,
       "replies": 0,
       "quotes": 0,
-      "impression_count": 191,
+      "impression_count": 515,
       "url": "https://x.com/TBifford/status/2136673403759190225"
     },
     {
       "id": "2136643188462858631",
       "text": "🥚 If your mom wore pantyhose in the '70s, you probably had a few of these rolling around the house.\n\nL'eggs came in a plastic egg. It hit stores in 1971, and within months it was the best-selling pantyhose in America.\n\nBut what we kids remember is what came AFTER. Those eggs https://t.co/tVygDRSCtx",
       "created_at": "2026-12-26T02:00:07.000Z",
-      "likes": 17,
-      "retweets": 1,
-      "replies": 6,
-      "quotes": 0,
-      "impression_count": 604,
+      "likes": 68,
+      "retweets": 7,
+      "replies": 12,
+      "quotes": 1,
+      "impression_count": 3799,
       "url": "https://x.com/TBifford/status/2136643188462858631"
     },
     {
       "id": "2136605412921053300",
       "text": "🎖️ The man who gave us Charlie Brown led a machine gun squad in World War II.\n\nCharles Schulz was drafted in 1942. As a staff sergeant in the 20th Armored Division, he led a .50-caliber machine gun team into Germany in 1945.\n\nHe liked to tell one story: the only time he had a https://t.co/Scki9cINgB",
       "created_at": "2026-12-25T23:30:01.000Z",
-      "likes": 37,
-      "retweets": 8,
-      "replies": 4,
-      "quotes": 0,
-      "impression_count": 1174,
+      "likes": 136,
+      "retweets": 26,
+      "replies": 8,
+      "quotes": 3,
+      "impression_count": 2571,
       "url": "https://x.com/TBifford/status/2136605412921053300"
     },
     {
@@ -48,7 +59,7 @@
       "retweets": 0,
       "replies": 3,
       "quotes": 0,
-      "impression_count": 526,
+      "impression_count": 584,
       "url": "https://x.com/TBifford/status/2136514836011925881"
     },
     {
@@ -59,7 +70,7 @@
       "retweets": 0,
       "replies": 0,
       "quotes": 0,
-      "impression_count": 295,
+      "impression_count": 313,
       "url": "https://x.com/TBifford/status/2136287124014145948"
     },
     {
@@ -70,7 +81,7 @@
       "retweets": 0,
       "replies": 3,
       "quotes": 0,
-      "impression_count": 658,
+      "impression_count": 679,
       "url": "https://x.com/TBifford/status/2136280790400938268"
     },
     {
@@ -81,7 +92,7 @@
       "retweets": 1,
       "replies": 2,
       "quotes": 0,
-      "impression_count": 870,
+      "impression_count": 896,
       "url": "https://x.com/TBifford/status/2136243030642335929"
     },
     {
@@ -92,7 +103,7 @@
       "retweets": 3,
       "replies": 8,
       "quotes": 0,
-      "impression_count": 970,
+      "impression_count": 990,
       "url": "https://x.com/TBifford/status/2136190665142784309"
     },
     {
@@ -103,19 +114,8 @@
       "retweets": 1,
       "replies": 4,
       "quotes": 0,
-      "impression_count": 1158,
+      "impression_count": 1173,
       "url": "https://x.com/TBifford/status/2136152450302145014"
-    },
-    {
-      "id": "2135957259838730564",
-      "text": "😳 Remember the attic scene? Tippi Hedren was told the birds would be mechanical. Then she showed up that morning and found out they were real! Men threw live gulls and crows at her for five days, until a doctor ordered her to rest.\n\nWhat movie made you look at an animal https://t.co/8VFA4Ds9w3",
-      "created_at": "2026-12-24T04:34:29.000Z",
-      "likes": 1,
-      "retweets": 0,
-      "replies": 0,
-      "quotes": 0,
-      "impression_count": 304,
-      "url": "https://x.com/TBifford/status/2135957259838730564"
     }
   ]
 }
