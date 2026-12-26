@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-25T20:04:47.199Z",
+  "updated_at": "2026-12-26T19:04:45.144Z",
   "boxoffice": [
+    {
+      "title": "Christmas Box Office: ‘Avengers: Doomsday’ Remains No. 1 as ‘Jumanji 3’ Powers to $25.8 Million Opening Day",
+      "url": "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-jumanji-3-1236984538/",
+      "source": "Variety",
+      "published": "2026-12-26T16:35:33.000Z"
+    },
+    {
+      "title": "‘Avengers: Doomsday’ Rules Over Xmas Box Office With $122 Million 2nd Weekend",
+      "url": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-saturday-christmas-box-office/",
+      "source": "TheWrap",
+      "published": "2026-12-26T16:31:33.000Z"
+    },
+    {
+      "title": "‘Doomsday’ At $120M+ Leading Near-Record Holiday Frame; ‘Jumanji’ Posts Record $25M+ Christmas Day Bow – Saturday AM Box Office",
+      "url": "https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/",
+      "source": "Deadline",
+      "published": "2026-12-26T16:16:27.000Z"
+    },
     {
       "title": "Christmas Eve Box Office: ‘Avengers: Doomsday’ Leads With Sizable $24 Million, ‘Jumanji 3’ Scores $5.6 Million in Previews",
       "url": "https://variety.com/2026/film/box-office/avengers-doomsday-christmas-eve-box-office-jumanji-3-previews-1236984418/",
@@ -18,24 +36,6 @@
       "url": "https://deadline.com/2026/12/box-office-doomsday-spider-man-brand-new-day-record-1237258127/",
       "source": "Deadline",
       "published": "2026-12-24T17:19:21.000Z"
-    },
-    {
-      "title": "‘Avengers: Doomsday’ and ‘Dune: Part Three’ Push India’s Record Box Office Year Even Higher as Multiplex Execs Bet on Hollywood Growth: ‘The Fandom for Franchises Has Gone to Another Level’",
-      "url": "https://variety.com/2026/film/box-office/avengers-doomsday-india-record-box-office-year-higher-1236984187/",
-      "source": "Variety",
-      "published": "2026-12-24T09:56:33.000Z"
-    },
-    {
-      "title": "Florence Pugh Officially Beats Her Own Box Office Record Thanks to ‘Avengers: Doomsday’",
-      "url": "https://collider.com/avengers-doomsday-box-office-overtakes-dune-part-two/",
-      "source": "Collider",
-      "published": "2026-12-23T18:00:12.000Z"
-    },
-    {
-      "title": "‘Avengers’ Will Rule the Xmas Box Office, But There’s Plenty of Room for New Releases",
-      "url": "https://www.thewrap.com/creative-content/movies/avengers-will-rule-the-xmas-box-office/",
-      "source": "TheWrap",
-      "published": "2026-12-23T18:00:00.000Z"
     }
   ],
   "now_playing": [],
