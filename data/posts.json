@@ -1,21 +1,76 @@
 {
-  "updated_at": "2026-12-26T17:29:00.018Z",
+  "updated_at": "2026-12-27T04:53:00.183Z",
   "account": {
-    "followers": 79139,
+    "followers": 79141,
     "following": 28279,
-    "posts": 73253,
+    "posts": 73279,
     "listed": 97
   },
   "tweets": [
     {
+      "id": "2137035808234148321",
+      "text": "😱 Wes Craven didn't dream up A Nightmare on Elm Street. He read about it in the newspaper.\n\nHealthy young men were going to bed... and never waking up.\n\nOne boy was so afraid of his dreams, he stayed awake for days. When he finally fell asleep, his family heard him screaming. https://t.co/aOCZ5au6U0",
+      "created_at": "2026-12-27T04:00:15.000Z",
+      "likes": 1,
+      "retweets": 0,
+      "replies": 0,
+      "quotes": 0,
+      "impression_count": 292,
+      "url": "https://x.com/TBifford/status/2137035808234148321"
+    },
+    {
+      "id": "2137005567860216288",
+      "text": "🎬 What Christmas movie did you watch this year?\n\nA classic, a cartoon, or are you a Die Hard household? 👇\n\n(Photo: Seattle Municipal Archives, CC BY 4.0) https://t.co/LHeKKHnvAR",
+      "created_at": "2026-12-27T02:00:05.000Z",
+      "likes": 2,
+      "retweets": 0,
+      "replies": 2,
+      "quotes": 0,
+      "impression_count": 403,
+      "url": "https://x.com/TBifford/status/2137005567860216288"
+    },
+    {
+      "id": "2136967808588095567",
+      "text": "🎖️ Before he left his heart in San Francisco, he was an 18-year-old rifleman in Germany.\n\nTony Bennett was drafted in 1944. By March 1945 he was in Europe with the 63rd Infantry Division, replacing troops lost in the Battle of the Bulge.\n\nHe later called the war \"a front-row seat https://t.co/pYzTUhdTQt",
+      "created_at": "2026-12-26T23:30:03.000Z",
+      "likes": 53,
+      "retweets": 7,
+      "replies": 7,
+      "quotes": 0,
+      "impression_count": 1608,
+      "url": "https://x.com/TBifford/status/2136967808588095567"
+    },
+    {
+      "id": "2136914984093229258",
+      "text": "🎻 Jack Benny died 52 years ago today, and he spent his whole career pretending he couldn't play the violin.\n\nBorn Benjamin Kubelsky, he started out in 1911 playing violin in vaudeville theaters for $7.50 a week.\n\nThe famous violinist Jan Kubelik didn't like a young fiddler with https://t.co/5TMSVDB1mO",
+      "created_at": "2026-12-26T20:00:08.000Z",
+      "likes": 17,
+      "retweets": 3,
+      "replies": 2,
+      "quotes": 0,
+      "impression_count": 1415,
+      "url": "https://x.com/TBifford/status/2136914984093229258"
+    },
+    {
+      "id": "2136877224422727687",
+      "text": "🎄 Clark Griswold's Christmas started as a magazine story.\n\nIn December 1980, a young writer named John Hughes published \"Christmas '59\" in National Lampoon, loosely based on his own childhood Christmas memories.\n\nYears later, the studio begged him for another Vacation movie. He https://t.co/Qvr8BXazKs",
+      "created_at": "2026-12-26T17:30:06.000Z",
+      "likes": 12,
+      "retweets": 3,
+      "replies": 3,
+      "quotes": 0,
+      "impression_count": 818,
+      "url": "https://x.com/TBifford/status/2136877224422727687"
+    },
+    {
       "id": "2136854735831302561",
       "text": "🚲 This was my bike growing up. The Schwinn Sting-Ray Krate.\n\nBanana seat. Sissy bar. Stick shift right on the frame. A fat slick tire in the back and a little 16-inch wheel up front, like a chopper.\n\nIn 1968 the 5-speed cost $94.95. That was a LOT of lawn mowing.\n\nToday a clean https://t.co/G2Cf0INSX5",
       "created_at": "2026-12-26T16:00:44.000Z",
-      "likes": 10,
-      "retweets": 0,
-      "replies": 6,
-      "quotes": 0,
-      "impression_count": 338,
+      "likes": 63,
+      "retweets": 3,
+      "replies": 24,
+      "quotes": 1,
+      "impression_count": 1839,
       "url": "https://x.com/TBifford/status/2136854735831302561"
     },
     {
@@ -26,29 +81,29 @@
       "retweets": 0,
       "replies": 0,
       "quotes": 0,
-      "impression_count": 515,
+      "impression_count": 618,
       "url": "https://x.com/TBifford/status/2136673403759190225"
     },
     {
       "id": "2136643188462858631",
       "text": "🥚 If your mom wore pantyhose in the '70s, you probably had a few of these rolling around the house.\n\nL'eggs came in a plastic egg. It hit stores in 1971, and within months it was the best-selling pantyhose in America.\n\nBut what we kids remember is what came AFTER. Those eggs https://t.co/tVygDRSCtx",
       "created_at": "2026-12-26T02:00:07.000Z",
-      "likes": 68,
-      "retweets": 7,
-      "replies": 12,
-      "quotes": 1,
-      "impression_count": 3799,
+      "likes": 96,
+      "retweets": 8,
+      "replies": 16,
+      "quotes": 3,
+      "impression_count": 6147,
       "url": "https://x.com/TBifford/status/2136643188462858631"
     },
     {
       "id": "2136605412921053300",
       "text": "🎖️ The man who gave us Charlie Brown led a machine gun squad in World War II.\n\nCharles Schulz was drafted in 1942. As a staff sergeant in the 20th Armored Division, he led a .50-caliber machine gun team into Germany in 1945.\n\nHe liked to tell one story: the only time he had a https://t.co/Scki9cINgB",
       "created_at": "2026-12-25T23:30:01.000Z",
-      "likes": 136,
-      "retweets": 26,
-      "replies": 8,
-      "quotes": 3,
-      "impression_count": 2571,
+      "likes": 214,
+      "retweets": 42,
+      "replies": 13,
+      "quotes": 5,
+      "impression_count": 3336,
       "url": "https://x.com/TBifford/status/2136605412921053300"
     },
     {
@@ -59,63 +114,8 @@
       "retweets": 0,
       "replies": 3,
       "quotes": 0,
-      "impression_count": 584,
+      "impression_count": 600,
       "url": "https://x.com/TBifford/status/2136514836011925881"
-    },
-    {
-      "id": "2136287124014145948",
-      "text": "💚 Here's my favorite part: Dr. Seuss felt so bad about the missing credit that he apologized, then wrote to newspaper columnists all over the country so everybody would know who really sang it.\n\nWho did you think was singing it all those years? 👇",
-      "created_at": "2026-12-25T02:25:15.000Z",
-      "likes": 0,
-      "retweets": 0,
-      "replies": 0,
-      "quotes": 0,
-      "impression_count": 313,
-      "url": "https://x.com/TBifford/status/2136287124014145948"
-    },
-    {
-      "id": "2136280790400938268",
-      "text": "🎁 Christmas Eve question: did your family get to open ONE present tonight?\n\nOr did you have to wait until morning like the rest of us? 👇 https://t.co/6MBV1bhUkT",
-      "created_at": "2026-12-25T02:00:05.000Z",
-      "likes": 5,
-      "retweets": 0,
-      "replies": 3,
-      "quotes": 0,
-      "impression_count": 679,
-      "url": "https://x.com/TBifford/status/2136280790400938268"
-    },
-    {
-      "id": "2136243030642335929",
-      "text": "🎖️ The man who sang \"You're a Mean One, Mr. Grinch\" spent World War II flying across the Atlantic.\n\nThurl Ravenscroft was a civilian navigator with the Air Transport Command, flying courier missions for five years.\n\nThen he came home and became one of the most famous voices you https://t.co/OQGCs1DkcS",
-      "created_at": "2026-12-24T23:30:02.000Z",
-      "likes": 7,
-      "retweets": 1,
-      "replies": 2,
-      "quotes": 0,
-      "impression_count": 896,
-      "url": "https://x.com/TBifford/status/2136243030642335929"
-    },
-    {
-      "id": "2136190665142784309",
-      "text": "☃️ Jimmy Durante's last film role was telling you about a snowman.\n\nHe was the narrator of the 1969 Frosty the Snowman special, the gravel-voiced comedian with the famous nose.\n\nDid Frosty make the cut every year at your house? 👇 https://t.co/YvSrKa4D4r",
-      "created_at": "2026-12-24T20:01:57.000Z",
-      "likes": 12,
-      "retweets": 3,
-      "replies": 8,
-      "quotes": 0,
-      "impression_count": 990,
-      "url": "https://x.com/TBifford/status/2136190665142784309"
-    },
-    {
-      "id": "2136152450302145014",
-      "text": "🦌 America's singing cowboy didn't like the song. His wife did.\n\nIn 1949, songwriter Johnny Marks sent Gene Autry a demo about a reindeer the others laughed at. Autry wasn't impressed.\n\nBut his wife, Ina, loved the little underdog story and talked him into recording it.\n\nHe cut https://t.co/zDd6ode2Pd",
-      "created_at": "2026-12-24T17:30:06.000Z",
-      "likes": 12,
-      "retweets": 1,
-      "replies": 4,
-      "quotes": 0,
-      "impression_count": 1173,
-      "url": "https://x.com/TBifford/status/2136152450302145014"
     }
   ]
 }
