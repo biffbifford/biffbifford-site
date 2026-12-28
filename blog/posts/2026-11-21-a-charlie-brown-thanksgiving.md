@@ -1,5 +1,5 @@
 ---
-title: What Charlie Brown Served for Thanksgiving: Toast, Popcorn, Pretzels and Jelly Beans
+title: What Did Charlie Brown Serve for Thanksgiving? The Real Menu
 slug: a-charlie-brown-thanksgiving
 date: 2026-11-21
 summary: What did Charlie Brown serve for Thanksgiving? Toast, popcorn, pretzel sticks and jelly beans. The story behind the 1973 CBS special and its famous dinner scene.
