@@ -26,7 +26,7 @@ Which classic movies and TV shows have big anniversaries in 2027? *Star Wars*, *
 - **March 15: Three's Company.** It began as a short spring tryout on ABC, adapted from the British comedy *Man About the House*.
 - **March 19: The last Mary Tyler Moore Show.** The new station owners fire nearly everyone in the newsroom. The finale won an Emmy for its writing.
 - **May 19: Smokey and the Bandit.** It opened at Radio City Music Hall in New York, of all places, before the rest of the country got it.
-- **May 25: Star Wars.** Lucasfilm says a newly restored version of the 1977 original returns to theaters for a limited time on February 19, 2027.
+- **May 25: Star Wars.** Lucasfilm says a newly restored version of the 1977 original returns to theaters for a limited time on February 19, 2027. [See what is different about it](/blog/star-wars-1977-original-version.html).
 - **August 16: Remembering Elvis Presley.** Fifty years since he died at Graceland, at age 42.
 - **September 15: CHiPs.** Larry Wilcox and Erik Estrada rode onto NBC as two California Highway Patrol officers.
 - **September 24: The Love Boat.** It set sail on ABC after three TV movies tested the idea.
