@@ -2,7 +2,7 @@
 title: The Man Who Sang "You're a Mean One, Mr. Grinch" Wasn't in the Credits
 slug: grinch-mean-one
 date: 2026-12-09
-summary: Boris Karloff voiced the Grinch, but he did not sing the famous song. Thurl Ravenscroft did, and he was left out of the 1966 credits. Dr. Seuss wrote to newspapers to fix it.
+summary: Boris Karloff voiced the Grinch, but Thurl Ravenscroft sang the famous song and was left out of the 1966 credits. Dr. Seuss wrote to fix it.
 tags: TV, Holidays, Animation, 60s
 image: /blog/img/grinch-card.jpg
 xpost: https://x.com/TBifford

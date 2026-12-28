@@ -3,7 +3,7 @@ title: The Christmas Special CBS Hated Before It Aired
 slug: a-charlie-brown-christmas
 date: 2026-12-06
 order: 2
-summary: A Charlie Brown Christmas had no laugh track, a jazz score, real kids for voices and a Bible reading. The network thought it would flop. Then about half the country watched.
+summary: A Charlie Brown Christmas had no laugh track, a jazz score and real kids for voices. The network expected a flop. Then half the country watched.
 tags: TV, Holidays, Animation, 60s
 image: /blog/img/charlie-brown-christmas-card.jpg
 xpost: https://x.com/TBifford

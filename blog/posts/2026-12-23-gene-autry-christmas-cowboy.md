@@ -2,7 +2,7 @@
 title: The Singing Cowboy Who Gave Us "Here Comes Santa Claus" and Rudolph
 slug: gene-autry-christmas-cowboy
 date: 2026-12-23
-summary: Gene Autry wrote "Here Comes Santa Claus" after kids cheering for Santa upstaged him in a 1946 Hollywood parade. Then he turned down Rudolph, until his wife changed his mind.
+summary: Gene Autry wrote "Here Comes Santa Claus" after kids cheering for Santa upstaged him in a 1946 parade, then turned down Rudolph until his wife intervened.
 tags: Holidays, Westerns, Music
 image: /blog/img/gene-autry-card.jpg
 xpost: https://x.com/TBifford

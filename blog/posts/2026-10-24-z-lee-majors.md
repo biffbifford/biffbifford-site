@@ -2,7 +2,7 @@
 title: Did Lee Majors Play College Football? Yes, at Indiana and Eastern Kentucky
 slug: lee-majors
 date: 2026-12-13
-summary: Yes, Lee Majors played college football at Indiana and Eastern Kentucky. A back injury on a kickoff return in a season opener ended his career and led to The Big Valley, The Six Million Dollar Man and The Fall Guy.
+summary: Yes, Lee Majors played college football at Indiana and Eastern Kentucky. A kickoff-return injury ended it and led to The Six Million Dollar Man.
 tags: Television, Westerns, Action, Tributes
 memorial: Lee Majors, 1939 to 2026
 image: /blog/img/lee-majors-card.jpg

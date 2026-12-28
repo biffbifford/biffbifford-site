@@ -2,7 +2,7 @@
 title: Amelia Earhart's Last Radio Calls: What We Know and What We Don't
 slug: amelia-earhart-last-flight
 date: 2026-11-30
-summary: On July 2, 1937, Amelia Earhart and navigator Fred Noonan took off from New Guinea to find a speck of land in the Pacific. They never arrived. Here is what the records show, and what nobody has proved.
+summary: On July 2, 1937, Amelia Earhart and Fred Noonan left New Guinea to find a speck of land in the Pacific. What the records show, and what nobody has proved.
 tags: History, Aviation, 30s
 image: /blog/img/earhart-card.jpg
 xpost: https://x.com/TBifford

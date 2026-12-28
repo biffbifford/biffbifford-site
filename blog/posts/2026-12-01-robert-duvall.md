@@ -2,7 +2,7 @@
 title: Robert Duvall, the Actor Who Could Be Anyone
 slug: robert-duvall
 date: 2026-12-01
-summary: Robert Duvall died on February 15, 2026, at 95. He went from Boo Radley to Tom Hagen to a singer named Mac Sledge, and he never played the same man twice. A look back at his career.
+summary: Robert Duvall died February 15, 2026, at 95. He went from Boo Radley to Tom Hagen to Mac Sledge, and never played the same man twice.
 tags: Tributes, Movies, Television
 memorial: Robert Duvall, 1931 to 2026
 image: /blog/img/robert-duvall-card.jpg

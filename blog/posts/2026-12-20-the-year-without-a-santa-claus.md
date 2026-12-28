@@ -2,7 +2,7 @@
 title: The Year Without a Santa Claus: How Heat Miser and Snow Miser Became Stars
 slug: the-year-without-a-santa-claus
 date: 2026-12-20
-summary: Who voiced Heat Miser and Snow Miser? George S. Irving and Dick Shawn, in the 1974 Rankin/Bass special that was Shirley Booth's last acting job. Here is the story behind it.
+summary: Who voiced Heat Miser and Snow Miser? George S. Irving and Dick Shawn, in the 1974 Rankin/Bass special and Shirley Booth's last role.
 tags: Holidays, Animation, Television, 70s
 image: /blog/img/year-without-santa-card.jpg
 xpost: https://x.com/TBifford

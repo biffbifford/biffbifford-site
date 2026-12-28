@@ -2,7 +2,7 @@
 title: Rudolph's Original Ending: Why Santa Rescued the Misfit Toys
 slug: rudolph-original-ending
 date: 2026-12-08
-summary: When Rudolph the Red-Nosed Reindeer first aired in 1964, Santa never came back for the Island of Misfit Toys. Viewers noticed, and a new ending was added the next year.
+summary: When Rudolph first aired in 1964, Santa never returned for the Island of Misfit Toys. Viewers noticed, and a new ending was added the next year.
 tags: TV, Holidays, Animation, 60s
 image: /blog/img/rudolph-card.jpg
 xpost: https://x.com/TBifford

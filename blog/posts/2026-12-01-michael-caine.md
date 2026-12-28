@@ -2,7 +2,7 @@
 title: Sir Michael Caine, 1933 to 2026
 slug: michael-caine
 date: 2026-12-01
-summary: Sir Michael Caine, the Oscar-winning actor from a poor London family who became one of the most recognizable voices in film, died on December 1, 2026, at 93. A look back at his life and his best-known roles.
+summary: Sir Michael Caine, the Oscar-winning actor from a poor London family, died December 1, 2026, at 93. A look back at his life and best-known roles.
 tags: Tributes, Movies
 memorial: Sir Michael Caine, 1933 to 2026
 order: 2

@@ -2,7 +2,7 @@
 title: The Christmas Movie That Lost Money, Then Became a Tradition
 slug: its-a-wonderful-life
 date: 2026-11-27
-summary: It's a Wonderful Life was a disappointment in 1946. Then a paperwork mistake in 1974 put it on television every December, and it became the Christmas movie almost everyone knows. Here is how it happened.
+summary: It's a Wonderful Life disappointed in 1946. A 1974 paperwork mistake put it on TV every December and made it a Christmas classic.
 tags: Movies, Holidays, Classic Film, 40s
 image: /blog/img/wonderful-life-card.jpg
 xpost: https://x.com/TBifford

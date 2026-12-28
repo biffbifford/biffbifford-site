@@ -96,10 +96,10 @@ body{font-size:18px;line-height:1.6}
 <div class="wrap">
   <div class="top"><a href="index.html">BiffBifford</a><span>@TBifford</span></div>
   <div id="banner"></div>
-  <div id="app"><p class="lead">Loading…</p></div>
+  <div id="app"><h1>The Arcade</h1><p class="lead">Two quick classic movie and TV trivia games from the same question deck as the quiz: a 60-second Speed Round and a Sudden Death streak. Loading the games…</p></div>
   <p class="fine">Points are for bragging rights only. Nothing is saved or tracked on this page. · <a href="/photo-credits/">Photo Credits</a></p>
 </div>
-<noscript><p style="max-width:640px;margin:24px auto;padding:0 20px">The arcade needs JavaScript. Turn it on and reload to play.</p></noscript>
+<noscript><p style="max-width:640px;margin:24px auto;padding:0 20px">The Arcade has two classic movie and TV trivia games, a 60-second Speed Round and a Sudden Death streak. It needs JavaScript. Turn it on and reload to play.</p></noscript>
 
 <script>
 (function(){
@@ -118,7 +118,7 @@ fetch("data/questions.json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw 
   });
   if(PREVIEW)document.getElementById("banner").innerHTML='<div class="banner">Preview mode: unverified questions are included. Visitors will not see these.</div>';
   if(pool.length<4)notReady();else menu();
-}).catch(function(){app.innerHTML='<h1>No signal</h1><p class="lead">The questions did not load. Reload the page to try again.</p>'});
+}).catch(function(){app.innerHTML='<h1>The Arcade</h1><p class="lead">The questions did not load. Reload the page to try again.</p>'});
 
 function notReady(){app.innerHTML='<h1>The Arcade</h1><p class="lead">The questions are still being checked. Come back soon.</p><a class="btn" href="index.html">Back to the home page</a>'}
 

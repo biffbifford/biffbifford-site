@@ -2,7 +2,7 @@
 title: Miracle on 34th Street: Filmed in the Real 1946 Macy's Parade
 slug: miracle-on-34th-street
 date: 2026-11-24
-summary: When Thanksgiving 1946 came to New York, the crew of Miracle on 34th Street was in the crowd with a camera, and Edmund Gwenn was riding the real Santa float. Here is how the movie was made, and why it came out in June.
+summary: Miracle on 34th Street was filmed in the real 1946 Macy's parade, with Edmund Gwenn on the Santa float. How it was made, and why it opened in June.
 tags: Movies, Holidays, Classic Film, 40s
 image: /blog/img/miracle-card.jpg
 xpost: https://x.com/TBifford

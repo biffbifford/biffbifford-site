@@ -2,7 +2,7 @@
 title: "As Time Goes By": The 1931 Song Casablanca Made Famous
 slug: as-time-goes-by-casablanca
 date: 2026-12-23
-summary: "As Time Goes By" was written in 1931 for a Broadway show. Casablanca made it the most famous love song in movies, and Dooley Wilson, who sang it, was a drummer who could not play the piano.
+summary: "As Time Goes By" was written in 1931. Casablanca made it famous, and Dooley Wilson, who sang it on screen, could not play the piano.
 tags: Movies, Music, Classic Film, 40s
 image: /blog/img/as-time-goes-by-card.jpg
 xpost: https://x.com/TBifford

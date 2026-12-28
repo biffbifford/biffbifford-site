@@ -1,10 +1,26 @@
 {
  "posts": [
   {
+   "title": "The M*A*S*H Theme Song Was Meant to Be a Joke",
+   "slug": "mash-theme-joke",
+   "date": "2026-12-27",
+   "summary": "Robert Altman wanted \"the stupidest song ever written\" for his 1970 movie M*A*S*H. His teenage son wrote the lyrics in minutes, and they became a TV classic.",
+   "tags": "Television, Movies, Music, 70s",
+   "memorial": ""
+  },
+  {
+   "title": "Why Lucy Couldn't Say \"Pregnant\" on I Love Lucy",
+   "slug": "lucy-pregnant-word",
+   "date": "2026-12-27",
+   "summary": "CBS would not let anyone say \"pregnant\" on I Love Lucy, so Lucy was \"expecting.\" Little Ricky's birth episode aired the same day Lucille Ball had her real baby.",
+   "tags": "Television, TV, 50s, Comedy",
+   "memorial": ""
+  },
+  {
    "title": "The Stars We Lost in 2026: Classic Film, TV and Music Remembered",
    "slug": "stars-we-lost-2026",
    "date": "2026-12-26",
-   "summary": "A month-by-month look back at the classic movie, television and music stars who died in 2026, from Catherine O'Hara and Robert Duvall to Eva Marie Saint, Michael Caine and Clint Eastwood.",
+   "summary": "A month-by-month look back at the classic movie, TV and music stars who died in 2026, from Catherine O'Hara to Eva Marie Saint and Clint Eastwood.",
    "tags": "Tributes, Movies, Television, Music",
    "memorial": ""
   },
@@ -20,7 +36,7 @@
    "title": "Lee Marvin Kept the Beatles Off No. 1 With \"Wand'rin' Star\"",
    "slug": "lee-marvin-wandrin-star",
    "date": "2026-12-23",
-   "summary": "In March 1970, Oscar-winning tough guy Lee Marvin's growl on \"Wand'rin' Star\" went to No. 1 in Britain and kept The Beatles' \"Let It Be\" at No. 2. Clint Eastwood sang the B-side.",
+   "summary": "In 1970, Lee Marvin's growl on \"Wand'rin' Star\" went to No. 1 in Britain and kept The Beatles' \"Let It Be\" at No. 2. Clint Eastwood sang the B-side.",
    "tags": "Movies, Music",
    "memorial": ""
   },
@@ -52,7 +68,7 @@
    "title": "The Singing Cowboy Who Gave Us \"Here Comes Santa Claus\" and Rudolph",
    "slug": "gene-autry-christmas-cowboy",
    "date": "2026-12-23",
-   "summary": "Gene Autry wrote \"Here Comes Santa Claus\" after kids cheering for Santa upstaged him in a 1946 Hollywood parade. Then he turned down Rudolph, until his wife changed his mind.",
+   "summary": "Gene Autry wrote \"Here Comes Santa Claus\" after kids cheering for Santa upstaged him in a 1946 parade, then turned down Rudolph until his wife intervened.",
    "tags": "Holidays, Westerns, Music",
    "memorial": ""
   },
@@ -60,7 +76,7 @@
    "title": "Don Adams Was a Marine Who Nearly Died on Guadalcanal. Then He Became Maxwell Smart.",
    "slug": "don-adams-get-smart",
    "date": "2026-12-23",
-   "summary": "Don Adams, TV's bumbling Agent 86, left high school at 16 to join the Marines and nearly died of blackwater fever on Guadalcanal. His drill instructor delivery became Maxwell Smart's voice.",
+   "summary": "Don Adams left school at 16 to join the Marines and nearly died of blackwater fever on Guadalcanal. His drill instructor delivery became Maxwell Smart.",
    "tags": "Television, 60s",
    "memorial": ""
   },
@@ -68,7 +84,7 @@
    "title": "The Dating Game: The 1965 Show That Made Future Stars Pick a Date",
    "slug": "dating-game-1965",
    "date": "2026-12-23",
-   "summary": "The Dating Game started on ABC in 1965 with host Jim Lange and a wall between the contestants. Farrah Fawcett, Steve Martin, Tom Selleck and Lee Majors all appeared before they were famous.",
+   "summary": "The Dating Game began on ABC in 1965 with a wall between the contestants. Farrah Fawcett, Steve Martin and Lee Majors all appeared before fame.",
    "tags": "Television, TV, 60s",
    "memorial": ""
   },
@@ -84,7 +100,7 @@
    "title": "\"As Time Goes By\": The 1931 Song Casablanca Made Famous",
    "slug": "as-time-goes-by-casablanca",
    "date": "2026-12-23",
-   "summary": "\"As Time Goes By\" was written in 1931 for a Broadway show. Casablanca made it the most famous love song in movies, and Dooley Wilson, who sang it, was a drummer who could not play the piano.",
+   "summary": "\"As Time Goes By\" was written in 1931. Casablanca made it famous, and Dooley Wilson, who sang it on screen, could not play the piano.",
    "tags": "Movies, Music, Classic Film, 40s",
    "memorial": ""
   },
@@ -92,7 +108,7 @@
    "title": "An Affair to Remember: The Movie Behind the Empire State Building Date",
    "slug": "affair-to-remember-empire-state",
    "date": "2026-12-23",
-   "summary": "In An Affair to Remember (1957), Cary Grant and Deborah Kerr promise to meet atop the Empire State Building. It was a remake of Leo McCarey's own 1939 film, and Sleepless in Seattle brought it back to life.",
+   "summary": "In An Affair to Remember (1957), Cary Grant and Deborah Kerr promise to meet atop the Empire State Building. Sleepless in Seattle revived it.",
    "tags": "Movies, Classic Film, 50s",
    "memorial": ""
   },
@@ -108,7 +124,7 @@
    "title": "The Year Without a Santa Claus: How Heat Miser and Snow Miser Became Stars",
    "slug": "the-year-without-a-santa-claus",
    "date": "2026-12-20",
-   "summary": "Who voiced Heat Miser and Snow Miser? George S. Irving and Dick Shawn, in the 1974 Rankin/Bass special that was Shirley Booth's last acting job. Here is the story behind it.",
+   "summary": "Who voiced Heat Miser and Snow Miser? George S. Irving and Dick Shawn, in the 1974 Rankin/Bass special and Shirley Booth's last role.",
    "tags": "Holidays, Animation, Television, 70s",
    "memorial": ""
   },
@@ -124,7 +140,7 @@
    "title": "Why Did Depression Cooks Save the Water From Boiling Potatoes? To Make Bread",
    "slug": "potato-water-bread",
    "date": "2026-12-15",
-   "summary": "A Depression-era trick: the starchy water from boiled potatoes makes bread rise higher and stay fresh longer. The full recipe, plus the movie where Chaplin's voice was first heard.",
+   "summary": "A Depression-era baking trick: starchy potato water makes bread rise higher and stay fresh longer. The full recipe, plus a Chaplin movie pairing.",
    "tags": "Recipes, Cookbook, 30s",
    "memorial": ""
   },
@@ -148,7 +164,7 @@
    "title": "Did Lee Majors Play College Football? Yes, at Indiana and Eastern Kentucky",
    "slug": "lee-majors",
    "date": "2026-12-13",
-   "summary": "Yes, Lee Majors played college football at Indiana and Eastern Kentucky. A back injury on a kickoff return in a season opener ended his career and led to The Big Valley, The Six Million Dollar Man and The Fall Guy.",
+   "summary": "Yes, Lee Majors played college football at Indiana and Eastern Kentucky. A kickoff-return injury ended it and led to The Six Million Dollar Man.",
    "tags": "Television, Westerns, Action, Tributes",
    "memorial": "Lee Majors, 1939 to 2026"
   },
@@ -156,7 +172,7 @@
    "title": "A Christmas Story Left Theaters Before Christmas. Now It Plays for 24 Hours Straight.",
    "slug": "a-christmas-story",
    "date": "2026-12-11",
-   "summary": "A Christmas Story earned $20.8 million in 1983 and was gone from most theaters by Christmas. Cable TV turned it into a holiday tradition, with a 24-hour marathon every year.",
+   "summary": "A Christmas Story earned $20.8 million in 1983 and left most theaters by Christmas. Cable TV and a 24-hour marathon made it a tradition.",
    "tags": "Movies, Holidays, 80s",
    "memorial": ""
   },
@@ -164,7 +180,7 @@
    "title": "The Man Who Sang \"You're a Mean One, Mr. Grinch\" Wasn't in the Credits",
    "slug": "grinch-mean-one",
    "date": "2026-12-09",
-   "summary": "Boris Karloff voiced the Grinch, but he did not sing the famous song. Thurl Ravenscroft did, and he was left out of the 1966 credits. Dr. Seuss wrote to newspapers to fix it.",
+   "summary": "Boris Karloff voiced the Grinch, but Thurl Ravenscroft sang the famous song and was left out of the 1966 credits. Dr. Seuss wrote to fix it.",
    "tags": "TV, Holidays, Animation, 60s",
    "memorial": ""
   },
@@ -172,7 +188,7 @@
    "title": "Rudolph's Original Ending: Why Santa Rescued the Misfit Toys",
    "slug": "rudolph-original-ending",
    "date": "2026-12-08",
-   "summary": "When Rudolph the Red-Nosed Reindeer first aired in 1964, Santa never came back for the Island of Misfit Toys. Viewers noticed, and a new ending was added the next year.",
+   "summary": "When Rudolph first aired in 1964, Santa never returned for the Island of Misfit Toys. Viewers noticed, and a new ending was added the next year.",
    "tags": "TV, Holidays, Animation, 60s",
    "memorial": ""
   },
@@ -180,7 +196,7 @@
    "title": "Frosty the Snowman Was Drawn to Look Like a Christmas Card",
    "slug": "frosty-the-snowman",
    "date": "2026-12-08",
-   "summary": "Frosty the Snowman premiered on CBS in 1969 with a deadpan stand-up comic as Frosty, Jimmy Durante as narrator and a greeting card artist's drawings. Here is how it was made.",
+   "summary": "Frosty the Snowman premiered on CBS in 1969 with a deadpan comic as Frosty and Jimmy Durante as narrator. Here is how it was made.",
    "tags": "TV, Holidays, Animation, 60s",
    "memorial": ""
   },
@@ -188,7 +204,7 @@
    "title": "The Christmas Special CBS Hated Before It Aired",
    "slug": "a-charlie-brown-christmas",
    "date": "2026-12-06",
-   "summary": "A Charlie Brown Christmas had no laugh track, a jazz score, real kids for voices and a Bible reading. The network thought it would flop. Then about half the country watched.",
+   "summary": "A Charlie Brown Christmas had no laugh track, a jazz score and real kids for voices. The network expected a flop. Then half the country watched.",
    "tags": "TV, Holidays, Animation, 60s",
    "memorial": ""
   },
@@ -196,7 +212,7 @@
    "title": "The Squirrel in Christmas Vacation Wasn't Supposed to Be That Squirrel",
    "slug": "christmas-vacation",
    "date": "2026-12-06",
-   "summary": "National Lampoon's Christmas Vacation got mixed reviews in 1989 and became one of the most quoted Christmas movies ever. Here is how it was made, from a magazine story to a squirrel that was a last-minute replacement.",
+   "summary": "Christmas Vacation got mixed reviews in 1989 and became one of the most quoted Christmas movies. How it was made, down to the last-minute squirrel.",
    "tags": "Movies, Holidays, Comedy, 80s",
    "memorial": ""
   },
@@ -204,7 +220,7 @@
    "title": "Sir Michael Caine, 1933 to 2026",
    "slug": "michael-caine",
    "date": "2026-12-01",
-   "summary": "Sir Michael Caine, the Oscar-winning actor from a poor London family who became one of the most recognizable voices in film, died on December 1, 2026, at 93. A look back at his life and his best-known roles.",
+   "summary": "Sir Michael Caine, the Oscar-winning actor from a poor London family, died December 1, 2026, at 93. A look back at his life and best-known roles.",
    "tags": "Tributes, Movies",
    "memorial": "Sir Michael Caine, 1933 to 2026"
   },
@@ -212,7 +228,7 @@
    "title": "Robert Duvall, the Actor Who Could Be Anyone",
    "slug": "robert-duvall",
    "date": "2026-12-01",
-   "summary": "Robert Duvall died on February 15, 2026, at 95. He went from Boo Radley to Tom Hagen to a singer named Mac Sledge, and he never played the same man twice. A look back at his career.",
+   "summary": "Robert Duvall died February 15, 2026, at 95. He went from Boo Radley to Tom Hagen to Mac Sledge, and never played the same man twice.",
    "tags": "Tributes, Movies, Television",
    "memorial": "Robert Duvall, 1931 to 2026"
   },
@@ -220,7 +236,7 @@
    "title": "Amelia Earhart's Last Radio Calls: What We Know and What We Don't",
    "slug": "amelia-earhart-last-flight",
    "date": "2026-11-30",
-   "summary": "On July 2, 1937, Amelia Earhart and navigator Fred Noonan took off from New Guinea to find a speck of land in the Pacific. They never arrived. Here is what the records show, and what nobody has proved.",
+   "summary": "On July 2, 1937, Amelia Earhart and Fred Noonan left New Guinea to find a speck of land in the Pacific. What the records show, and what nobody has proved.",
    "tags": "History, Aviation, 30s",
    "memorial": ""
   },
@@ -228,7 +244,7 @@
    "title": "The Christmas Movie That Lost Money, Then Became a Tradition",
    "slug": "its-a-wonderful-life",
    "date": "2026-11-27",
-   "summary": "It's a Wonderful Life was a disappointment in 1946. Then a paperwork mistake in 1974 put it on television every December, and it became the Christmas movie almost everyone knows. Here is how it happened.",
+   "summary": "It's a Wonderful Life disappointed in 1946. A 1974 paperwork mistake put it on TV every December and made it a Christmas classic.",
    "tags": "Movies, Holidays, Classic Film, 40s",
    "memorial": ""
   },
@@ -236,7 +252,7 @@
    "title": "Dorothy Kilgallen: The Panelist Who Interviewed Jack Ruby",
    "slug": "dorothy-kilgallen",
    "date": "2026-11-25",
-   "summary": "Dorothy Kilgallen was a Broadway columnist and a star panelist on What's My Line? In 1964 she got a private interview with Jack Ruby. In 1965 she died at 52, and people are still arguing about why. Here is what is documented, and what is only claimed.",
+   "summary": "Dorothy Kilgallen, a star panelist on What's My Line?, interviewed Jack Ruby in 1964 and died in 1965. What is documented, and what is only claimed.",
    "tags": "Television, Hollywood, 50s, 60s",
    "memorial": ""
   },
@@ -244,7 +260,7 @@
    "title": "Miracle on 34th Street: Filmed in the Real 1946 Macy's Parade",
    "slug": "miracle-on-34th-street",
    "date": "2026-11-24",
-   "summary": "When Thanksgiving 1946 came to New York, the crew of Miracle on 34th Street was in the crowd with a camera, and Edmund Gwenn was riding the real Santa float. Here is how the movie was made, and why it came out in June.",
+   "summary": "Miracle on 34th Street was filmed in the real 1946 Macy's parade, with Edmund Gwenn on the Santa float. How it was made, and why it opened in June.",
    "tags": "Movies, Holidays, Classic Film, 40s",
    "memorial": ""
   },
@@ -252,7 +268,7 @@
    "title": "The King Goes to War: Clark Gable After Carole Lombard",
    "slug": "clark-gable-goes-to-war",
    "date": "2026-11-23",
-   "summary": "At 41, with a Hollywood career and a broken heart, Clark Gable joined the Army Air Forces and flew five combat missions over Europe in B-17s. Here is what is documented, and what has been exaggerated over the years.",
+   "summary": "At 41, Clark Gable joined the Army Air Forces and flew five combat missions in B-17s. What is documented, and what has been exaggerated.",
    "tags": "Movies, War, Hollywood, 40s",
    "memorial": ""
   },
@@ -260,7 +276,7 @@
    "title": "What Charlie Brown Served for Thanksgiving: Toast, Popcorn, Pretzels and Jelly Beans",
    "slug": "a-charlie-brown-thanksgiving",
    "date": "2026-11-21",
-   "summary": "What did Charlie Brown serve for Thanksgiving? Toast, popcorn, pretzel sticks, jelly beans and sundaes. A Charlie Brown Thanksgiving aired on CBS in 1973, two days before the holiday, and the dinner on the table was toast, popcorn, pretzel sticks and jelly beans. Here is how a 25-minute cartoon became part of the holiday, and the one scene people still talk about.",
+   "summary": "What did Charlie Brown serve for Thanksgiving? Toast, popcorn, pretzel sticks and jelly beans. The story behind the 1973 CBS special and its famous dinner scene.",
    "tags": "Television, Holidays, Animation, 70s",
    "memorial": ""
   },
@@ -268,7 +284,7 @@
    "title": "The Thanksgiving Movie That Almost Ran Four Hours",
    "slug": "planes-trains-and-automobiles",
    "date": "2026-11-06",
-   "summary": "John Hughes wrote Planes, Trains and Automobiles in three days, shot far more than anyone could use, and then rewrote the ending because he didn't like his own hero. Here is how the holiday favorite came together.",
+   "summary": "John Hughes wrote Planes, Trains and Automobiles in three days, then rewrote the ending. Here is how the holiday favorite came together.",
    "tags": "Movies, Comedy, Holidays, 80s",
    "memorial": ""
   },
@@ -276,7 +292,7 @@
    "title": "The Captain Who Never Got Home, and the Instructor Who Taught Maverick",
    "slug": "tom-skerritt",
    "date": "2026-11-05",
-   "summary": "Tom Skerritt, who has died at 93, was the doomed captain in Alien, the flight instructor in Top Gun and an Emmy-winning sheriff. He once called himself a character actor locked in a leading man's body.",
+   "summary": "Tom Skerritt, who has died at 93, was the captain in Alien, the instructor in Top Gun and an Emmy-winning sheriff. A look back at his career.",
    "tags": "Actors, Sci-Fi, Tributes",
    "memorial": "Tom Skerritt, 1933 to 2026"
   },
@@ -284,7 +300,7 @@
    "title": "The Critic Who Wrote Like a Friend Who Knew More Than You",
    "slug": "ann-hornaday",
    "date": "2026-11-04",
-   "summary": "Ann Hornaday, the longtime Washington Post film critic and Pulitzer finalist, has died at 66. She spent her career helping ordinary moviegoers see more in the films they loved.",
+   "summary": "Ann Hornaday, the longtime Washington Post film critic and Pulitzer finalist, has died at 66. She helped ordinary moviegoers see more in the films they loved.",
    "tags": "Critics, Tributes",
    "memorial": "Ann Hornaday, 1960 to 2026"
   },
@@ -292,7 +308,7 @@
    "title": "The Actor Who Thought Star Trek Would Fail",
    "slug": "patrick-stewart",
    "date": "2026-10-29",
-   "summary": "Sir Patrick Stewart, who has died at 86, left school at 15, spent 16 years on the Shakespeare stage, and almost didn't sign on to the show that made him Captain Picard.",
+   "summary": "Sir Patrick Stewart, who has died at 86, left school at 15, spent 16 years on the Shakespeare stage, and almost passed on Captain Picard.",
    "tags": "Tributes, Television, Star Trek",
    "memorial": "Sir Patrick Stewart, 1940 to 2026"
   },
@@ -308,7 +324,7 @@
    "title": "Who Played Matt Dillon on Gunsmoke Radio? William Conrad",
    "slug": "william-conrad",
    "date": "2026-10-24",
-   "summary": "William Conrad was Matt Dillon on radio for nine years. Then Gunsmoke went to television, and CBS cast someone else. What happened next is better than the story you may know.",
+   "summary": "William Conrad was radio's Matt Dillon for nine years until Gunsmoke moved to TV and CBS cast someone else. What happened next is better than the legend.",
    "tags": "Television, Westerns, Radio",
    "memorial": ""
   }

@@ -2,7 +2,7 @@
 title: Lee Marvin Kept the Beatles Off No. 1 With "Wand'rin' Star"
 slug: lee-marvin-wandrin-star
 date: 2026-12-23
-summary: In March 1970, Oscar-winning tough guy Lee Marvin's growl on "Wand'rin' Star" went to No. 1 in Britain and kept The Beatles' "Let It Be" at No. 2. Clint Eastwood sang the B-side.
+summary: In 1970, Lee Marvin's growl on "Wand'rin' Star" went to No. 1 in Britain and kept The Beatles' "Let It Be" at No. 2. Clint Eastwood sang the B-side.
 tags: Movies, Music
 image: /blog/img/lee-marvin-card.jpg
 xpost: https://x.com/TBifford

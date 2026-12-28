@@ -2,7 +2,7 @@
 title: A Christmas Story Left Theaters Before Christmas. Now It Plays for 24 Hours Straight.
 slug: a-christmas-story
 date: 2026-12-11
-summary: A Christmas Story earned $20.8 million in 1983 and was gone from most theaters by Christmas. Cable TV turned it into a holiday tradition, with a 24-hour marathon every year.
+summary: A Christmas Story earned $20.8 million in 1983 and left most theaters by Christmas. Cable TV and a 24-hour marathon made it a tradition.
 tags: Movies, Holidays, 80s
 image: /blog/img/christmas-story-card.jpg
 xpost: https://x.com/TBifford

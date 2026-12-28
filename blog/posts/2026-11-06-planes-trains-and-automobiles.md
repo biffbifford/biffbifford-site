@@ -2,7 +2,7 @@
 title: The Thanksgiving Movie That Almost Ran Four Hours
 slug: planes-trains-and-automobiles
 date: 2026-11-06
-summary: John Hughes wrote Planes, Trains and Automobiles in three days, shot far more than anyone could use, and then rewrote the ending because he didn't like his own hero. Here is how the holiday favorite came together.
+summary: John Hughes wrote Planes, Trains and Automobiles in three days, then rewrote the ending. Here is how the holiday favorite came together.
 tags: Movies, Comedy, Holidays, 80s
 xpost: https://x.com/TBifford
 ---

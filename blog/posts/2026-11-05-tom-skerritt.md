@@ -2,7 +2,7 @@
 title: The Captain Who Never Got Home, and the Instructor Who Taught Maverick
 slug: tom-skerritt
 date: 2026-11-05
-summary: Tom Skerritt, who has died at 93, was the doomed captain in Alien, the flight instructor in Top Gun and an Emmy-winning sheriff. He once called himself a character actor locked in a leading man's body.
+summary: Tom Skerritt, who has died at 93, was the captain in Alien, the instructor in Top Gun and an Emmy-winning sheriff. A look back at his career.
 tags: Actors, Sci-Fi, Tributes
 memorial: Tom Skerritt, 1933 to 2026
 image: /blog/img/tom-skerritt-card.jpg

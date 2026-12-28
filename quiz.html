@@ -210,7 +210,7 @@ input[type=range]{width:100%;accent-color:var(--gold);height:34px}
       <div class="screen-wrap">
         <div class="screen">
           <canvas id="static" width="160" height="120" aria-hidden="true"></canvas>
-          <div id="view" aria-live="polite"></div>
+          <div id="view" aria-live="polite"><div class="titleplate"><h1>The Gen-X Hollywood &amp; TV Quiz</h1><p>Ten questions on the movies, shows and songs we grew up with. Get one right and the next one gets harder. Loading the questions…</p></div></div>
           <div class="glass"></div>
         </div>
       </div>
@@ -236,7 +236,7 @@ input[type=range]{width:100%;accent-color:var(--gold);height:34px}
 </section>
 </main>
 
-<noscript><p style="max-width:640px;margin:24px auto;line-height:1.6">The quiz needs JavaScript. Turn it on and reload to play.</p></noscript>
+<noscript><p style="max-width:640px;margin:24px auto;line-height:1.6">The Gen-X Hollywood &amp; TV Quiz is ten questions on the movies, shows and songs we grew up with. It needs JavaScript. Turn it on and reload to play.</p></noscript>
 
 <script>
 (function(){
@@ -309,10 +309,10 @@ var G0=null;
 function set(html,cls){view.className=cls||"";view.innerHTML=html;var f=view.querySelector("[data-focus]");if(f)f.focus({preventScroll:true})}
 
 function renderNotReady(){
-  set('<div class="bars"></div><div class="titleplate"><h1>Stand by</h1><p>The questions are still being checked. Come back soon.</p></div>',"idle");
+  set('<div class="bars"></div><div class="titleplate"><h1>The Gen-X Hollywood &amp; TV Quiz</h1><p>The questions are still being checked. Come back soon.</p></div>',"idle");
 }
 function renderError(){
-  set('<div class="titleplate"><h1>No signal</h1><p>The questions did not load. Reload the page to try again.</p></div>',"idle");
+  set('<div class="titleplate"><h1>The Gen-X Hollywood &amp; TV Quiz</h1><p>The questions did not load. Reload the page to try again.</p></div>',"idle");
 }
 function renderIdle(){
   awaiting=null;

@@ -2,7 +2,7 @@
 title: The Critic Who Wrote Like a Friend Who Knew More Than You
 slug: ann-hornaday
 date: 2026-11-04
-summary: Ann Hornaday, the longtime Washington Post film critic and Pulitzer finalist, has died at 66. She spent her career helping ordinary moviegoers see more in the films they loved.
+summary: Ann Hornaday, the longtime Washington Post film critic and Pulitzer finalist, has died at 66. She helped ordinary moviegoers see more in the films they loved.
 tags: Critics, Tributes
 memorial: Ann Hornaday, 1960 to 2026
 xpost: https://x.com/TBifford

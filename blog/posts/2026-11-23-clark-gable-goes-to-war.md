@@ -2,7 +2,7 @@
 title: The King Goes to War: Clark Gable After Carole Lombard
 slug: clark-gable-goes-to-war
 date: 2026-11-23
-summary: At 41, with a Hollywood career and a broken heart, Clark Gable joined the Army Air Forces and flew five combat missions over Europe in B-17s. Here is what is documented, and what has been exaggerated over the years.
+summary: At 41, Clark Gable joined the Army Air Forces and flew five combat missions in B-17s. What is documented, and what has been exaggerated.
 tags: Movies, War, Hollywood, 40s
 xpost: https://x.com/TBifford
 ---

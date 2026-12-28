@@ -2,7 +2,7 @@
 title: An Affair to Remember: The Movie Behind the Empire State Building Date
 slug: affair-to-remember-empire-state
 date: 2026-12-23
-summary: In An Affair to Remember (1957), Cary Grant and Deborah Kerr promise to meet atop the Empire State Building. It was a remake of Leo McCarey's own 1939 film, and Sleepless in Seattle brought it back to life.
+summary: In An Affair to Remember (1957), Cary Grant and Deborah Kerr promise to meet atop the Empire State Building. Sleepless in Seattle revived it.
 tags: Movies, Classic Film, 50s
 image: /blog/img/affair-to-remember-card.jpg
 xpost: https://x.com/TBifford

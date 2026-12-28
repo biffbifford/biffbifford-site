@@ -2,7 +2,7 @@
 title: The Squirrel in Christmas Vacation Wasn't Supposed to Be That Squirrel
 slug: christmas-vacation
 date: 2026-12-06
-summary: National Lampoon's Christmas Vacation got mixed reviews in 1989 and became one of the most quoted Christmas movies ever. Here is how it was made, from a magazine story to a squirrel that was a last-minute replacement.
+summary: Christmas Vacation got mixed reviews in 1989 and became one of the most quoted Christmas movies. How it was made, down to the last-minute squirrel.
 tags: Movies, Holidays, Comedy, 80s
 xpost: https://x.com/TBifford
 ---

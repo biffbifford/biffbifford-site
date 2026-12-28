@@ -2,7 +2,7 @@
 title: Don Adams Was a Marine Who Nearly Died on Guadalcanal. Then He Became Maxwell Smart.
 slug: don-adams-get-smart
 date: 2026-12-23
-summary: Don Adams, TV's bumbling Agent 86, left high school at 16 to join the Marines and nearly died of blackwater fever on Guadalcanal. His drill instructor delivery became Maxwell Smart's voice.
+summary: Don Adams left school at 16 to join the Marines and nearly died of blackwater fever on Guadalcanal. His drill instructor delivery became Maxwell Smart.
 tags: Television, 60s
 image: /blog/img/don-adams-card.jpg
 xpost: https://x.com/TBifford

@@ -11,7 +11,7 @@ const SITE = "https://biffbifford.com";
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
 function inline(t) {
-  t = esc(t);
+  t = esc(t).replace(/M\*A\*S\*H/g, "M&#42;A&#42;S&#42;H");
   t = t.replace(/\[([^\]]+)\]\(((?:[^()\s]|\([^()\s]*\))+)\)/g, (m, a, u) => `<a href="${u}" target="_blank" rel="noopener">${a}</a>`);
   t = t.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
   t = t.replace(/(^|[^*])\*([^*]+)\*(?!\*)/g, "$1<em>$2</em>");
@@ -153,10 +153,12 @@ const TOPIC_DEFS = {
   animation: { name: "Animated specials and cartoons", intro: "How the classic cartoon specials were drawn, voiced and scored, from stop-motion puppets to hand-painted backgrounds." },
   westerns: { name: "Westerns", intro: "Gunsmoke, The Big Valley and the actors who rode through the golden age of the television Western." },
   recipes: { name: "Depression-era recipes", intro: "Recipes from Grandmother's Thrift Kitchen, a cookbook of 23 Depression-era dishes, each paired with a movie to watch with the meal." },
-  "30s": { name: "Stories from the 1930s", intro: "Hollywood and the world in the 1930s: the films, the flights and the stars of the Depression years." },
-  "40s": { name: "Stories from the 1940s", intro: "Wartime and postwar Hollywood: the movies, songs and stars of the 1940s." },
-  "60s": { name: "Stories from the 1960s", intro: "The shows, specials and stars of the 1960s, when television became the family's main entertainment." },
-  "80s": { name: "Stories from the 1980s", intro: "Movies and television from the 1980s, from holiday comedies to action stars." }
+  "30s": { name: "1930s Hollywood Stories", intro: "Hollywood and the world in the 1930s: the films, the flights and the stars of the Depression years." },
+  "40s": { name: "1940s Wartime and Postwar Hollywood Stories", intro: "Wartime and postwar Hollywood: the movies, songs and stars of the 1940s." },
+  "60s": { name: "1960s Television and Movie Stories", intro: "The shows, specials and stars of the 1960s, when television became the family's main entertainment." },
+  "50s": { name: "1950s Television and Movie Stories", intro: "The golden age of early television and the last great studio-era films: Lucy, Westerns, romances and the stars of the 1950s." },
+  "70s": { name: "1970s Television and Movie Stories", intro: "From M*A*S*H to Sanford and Son: the shows, songs and stars of the 1970s." },
+  "80s": { name: "1980s Movie and TV Stories", intro: "Movies and television from the 1980s, from holiday comedies to action stars." }
 };
 const TOPIC_ALIAS = { tv: "television", cookbook: "recipes" };
 const tagKey = (t) => { const k = t.trim().toLowerCase(); return TOPIC_ALIAS[k] || k; };
@@ -193,7 +195,7 @@ ${share(p, url, tweet)}${more}` + FOOT;
   await writeFile(`blog/${p.slug}.html`, html);
 }
 
-const idx = HEAD("The Blog | BiffBifford", "Longer stories behind the classic TV, movies and music on @TBifford.", `${SITE}/blog/`) +
+const idx = HEAD("Classic Movie and TV Stories | BiffBifford", "Longer stories behind the classic TV, movies and music on @TBifford.", `${SITE}/blog/`) +
   `<p class="kicker">The Blog</p><h1>The longer story</h1><p class="lede">The posts on X are short. These are the full stories behind them.</p>` +
   (posts.length ? posts.map((p) => `<a class="card" href="/blog/${p.slug}.html"><p class="meta">${p.memorial ? "In memoriam · " : ""}${prettyDate(p.date)}${p.tags ? " · " + esc(p.tags) : ""}</p><h2>${esc(p.title)}</h2><p>${esc(p.summary)}</p></a>`).join("") : `<p>The first story is on its way.</p>`) + FOOT;
 await writeFile("blog/index.html", idx);
@@ -214,7 +216,7 @@ const topicCard = (p) => `<a class="card" href="/blog/${p.slug}.html"><p class="
 const chips = (cur) => `<div class="chips" aria-label="Topics">${topicKeys.map((k) => `<a href="/topics/${k}.html"${k === cur ? ' aria-current="page"' : ""}>${esc(TOPIC_DEFS[k].name)}</a>`).join("")}</div>`;
 for (const k of topicKeys) {
   const d = TOPIC_DEFS[k], list = topicPosts(k);
-  const html = HEAD(`${d.name}: stories | BiffBifford`, `${d.intro} ${list.length} stories.`, `${SITE}/topics/${k}.html`) +
+  const html = HEAD(`${d.name} | BiffBifford`, `${d.intro} ${list.length} stories.`, `${SITE}/topics/${k}.html`) +
     `<p class="kicker"><a href="/topics/">Topics</a></p><h1>${esc(d.name)}</h1><p class="lede">${esc(d.intro)}</p><p class="meta">${list.length} stories</p>` +
     list.map(topicCard).join("") + `<h2 style="font-family:Fraunces,Georgia,serif;font-size:1.5rem;margin-top:2em">More topics</h2>` + chips(k) +
     `<div class="row"><a class="btn alt" href="/quizzes/">Take a quiz</a><a class="btn alt" href="/blog/">All stories</a></div>` + FOOT;

@@ -2,7 +2,7 @@
 title: Dorothy Kilgallen: The Panelist Who Interviewed Jack Ruby
 slug: dorothy-kilgallen
 date: 2026-11-25
-summary: Dorothy Kilgallen was a Broadway columnist and a star panelist on What's My Line? In 1964 she got a private interview with Jack Ruby. In 1965 she died at 52, and people are still arguing about why. Here is what is documented, and what is only claimed.
+summary: Dorothy Kilgallen, a star panelist on What's My Line?, interviewed Jack Ruby in 1964 and died in 1965. What is documented, and what is only claimed.
 tags: Television, Hollywood, 50s, 60s
 xpost: https://x.com/TBifford
 ---

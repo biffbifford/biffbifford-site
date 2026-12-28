@@ -3,7 +3,7 @@ title: Frosty the Snowman Was Drawn to Look Like a Christmas Card
 slug: frosty-the-snowman
 date: 2026-12-08
 order: -1
-summary: Frosty the Snowman premiered on CBS in 1969 with a deadpan stand-up comic as Frosty, Jimmy Durante as narrator and a greeting card artist's drawings. Here is how it was made.
+summary: Frosty the Snowman premiered on CBS in 1969 with a deadpan comic as Frosty and Jimmy Durante as narrator. Here is how it was made.
 tags: TV, Holidays, Animation, 60s
 image: /blog/img/frosty-card.jpg
 xpost: https://x.com/TBifford

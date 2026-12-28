@@ -75,7 +75,7 @@ article li{margin-bottom:.8em}
     b.disabled=true; m.className=""; m.textContent="Sending...";
     var d=new FormData(f); d.append("access_key",KEY); d.append("subject","New message from biffbifford.com"); d.append("from_name","BiffBifford website");
     fetch("https://api.web3forms.com/submit",{method:"POST",body:d}).then(function(r){return r.json()}).then(function(j){
-      if(j.success){f.reset();m.textContent="Thank you. Your message was sent."}
+      if(j.success){if(window.gtag)gtag("event","generate_lead");f.reset();m.textContent="Thank you. Your message was sent."}
       else{m.className="err";m.textContent="Sorry, that did not send. Please message me on X instead."}
       b.disabled=false;
     }).catch(function(){m.className="err";m.textContent="Sorry, that did not send. Please message me on X instead.";b.disabled=false});

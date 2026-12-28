@@ -2,7 +2,7 @@
 title: Why Did Depression Cooks Save the Water From Boiling Potatoes? To Make Bread
 slug: potato-water-bread
 date: 2026-12-15
-summary: A Depression-era trick: the starchy water from boiled potatoes makes bread rise higher and stay fresh longer. The full recipe, plus the movie where Chaplin's voice was first heard.
+summary: A Depression-era baking trick: starchy potato water makes bread rise higher and stay fresh longer. The full recipe, plus a Chaplin movie pairing.
 tags: Recipes, Cookbook, 30s
 image: /blog/img/potato-water-bread.jpg
 xpost: https://x.com/TBifford
