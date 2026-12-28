@@ -66,14 +66,44 @@ async function viaFeed() {
   return out;
 }
 
+async function viaShortsTab() {
+  // Plan C: the channel's own Shorts tab lists only Shorts. Titles come from YouTube's public oEmbed.
+  const page = await fetch(`https://www.youtube.com/@${HANDLE}/shorts`, { headers: UA });
+  if (!page.ok) throw new Error("Shorts tab failed: " + page.status);
+  const html = await page.text();
+  const ids = [...new Set([...html.matchAll(/"videoId":"([\w-]{11})"/g)].map((m) => m[1]))].slice(0, KEEP);
+  const out = [];
+  for (const id of ids) {
+    let title = "";
+    try {
+      const r = await fetch(`https://www.youtube.com/oembed?url=https://www.youtube.com/shorts/${id}&format=json`, { headers: UA });
+      if (r.ok) title = decode((await r.json()).title);
+    } catch {}
+    if (title) out.push({ id, title, published: "" });
+  }
+  return out;
+}
+
+const retry = async (fn, tries = 3) => {
+  for (let i = 1; ; i++) {
+    try { return await fn(); } catch (e) { if (i >= tries) throw e; await new Promise((r) => setTimeout(r, 4000 * i)); }
+  }
+};
+
 let shorts;
 try {
   shorts = await viaApi();
   console.log("Used the YouTube API.");
 } catch (err) {
-  console.warn("API route failed, trying the public feed instead:", String(err.message || err).slice(0, 300));
-  shorts = await viaFeed();
-  console.log("Used the public feed.");
+  console.warn("API route failed:", String(err.message || err).slice(0, 200));
+  try {
+    shorts = await retry(viaFeed);
+    console.log("Used the public feed.");
+  } catch (err2) {
+    console.warn("Public feed failed:", String(err2.message || err2).slice(0, 200));
+    shorts = await retry(viaShortsTab);
+    console.log("Used the Shorts tab.");
+  }
 }
 if (!shorts.length) { console.log("No Shorts found; leaving the file as it was."); process.exit(0); }
 await mkdir("data", { recursive: true });
