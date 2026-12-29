@@ -1,32 +1,65 @@
 {
-  "updated_at": "2026-12-28T22:07:40.221Z",
+  "updated_at": "2026-12-29T06:25:11.692Z",
   "account": {
-    "followers": 79132,
+    "followers": 79125,
     "following": 28277,
-    "posts": 73315,
+    "posts": 73328,
     "listed": 97
   },
   "tweets": [
     {
+      "id": "2137760550855569848",
+      "text": "📺 There was a time when the TV went to bed before you did.\n\nI remember it going off around 1 in the morning. A man's voice said good night, the flag waved, and they played the anthem.\n\nAnd then... nothing. No shows. No news. You had to wait three or four hours for it to come https://t.co/fJtSwjsgrS",
+      "created_at": "2026-12-29T04:00:07.000Z",
+      "likes": 2,
+      "retweets": 0,
+      "replies": 1,
+      "quotes": 0,
+      "impression_count": 259,
+      "url": "https://x.com/TBifford/status/2137760550855569848"
+    },
+    {
+      "id": "2137730347521429661",
+      "text": "🕵️ NAME THIS FACE\n\nYou've seen him a hundred times. Can you name him?\n\n🚗 He sold cars for a living for years\n🎬 He didn't make his first movie until he was 67\n🚒 He was the fireman in one famous TV town, and sat around the barbershop in another\n💒 He got married on a hit sitcom https://t.co/S4MeFGWaWW",
+      "created_at": "2026-12-29T02:00:06.000Z",
+      "likes": 6,
+      "retweets": 1,
+      "replies": 9,
+      "quotes": 1,
+      "impression_count": 1134,
+      "url": "https://x.com/TBifford/status/2137730347521429661"
+    },
+    {
+      "id": "2137692583581081668",
+      "text": "🎖️ Before Spider-Man, the U.S. Army gave Stan Lee a job title only nine men held: \"playwright.\"\n\nLee enlisted in 1942 at 19 and was assigned to the Signal Corps. At first, they had him stringing telephone wire.\n\nThen the Army found out he could write.\n\nHe was moved to the https://t.co/xVnWTcyxwd",
+      "created_at": "2026-12-28T23:30:02.000Z",
+      "likes": 13,
+      "retweets": 4,
+      "replies": 0,
+      "quotes": 0,
+      "impression_count": 1179,
+      "url": "https://x.com/TBifford/status/2137692583581081668"
+    },
+    {
       "id": "2137639758452961696",
       "text": "🎬 He planned to be a doctor. Then a lawyer. Then a journalist.\n\nAt Fordham University, Denzel Washington started out pre-med, but he later joked he couldn't even pronounce one of his classes, \"Cardiac Morphogenesis,\" let alone pass it.\n\nHis grades slipped so far that he took a https://t.co/Fe2jWMEBwC",
       "created_at": "2026-12-28T20:00:08.000Z",
-      "likes": 16,
-      "retweets": 3,
-      "replies": 2,
+      "likes": 28,
+      "retweets": 5,
+      "replies": 3,
       "quotes": 0,
-      "impression_count": 451,
+      "impression_count": 1470,
       "url": "https://x.com/TBifford/status/2137639758452961696"
     },
     {
       "id": "2137601989366165915",
       "text": "🎞️ The movies turned 131 years old today.\n\nOn December 28, 1895, brothers Louis and Auguste Lumière set up in the Salon Indien, a basement billiard room under the Grand Café in Paris, and charged admission to watch moving pictures.\n\nOnly a few dozen people showed up, paying one https://t.co/yW89TnFjkB",
       "created_at": "2026-12-28T17:30:03.000Z",
-      "likes": 0,
+      "likes": 2,
       "retweets": 0,
       "replies": 0,
       "quotes": 0,
-      "impression_count": 284,
+      "impression_count": 401,
       "url": "https://x.com/TBifford/status/2137601989366165915"
     },
     {
@@ -37,7 +70,7 @@
       "retweets": 0,
       "replies": 0,
       "quotes": 0,
-      "impression_count": 155,
+      "impression_count": 162,
       "url": "https://x.com/TBifford/status/2137435328021737790"
     },
     {
@@ -48,7 +81,7 @@
       "retweets": 0,
       "replies": 1,
       "quotes": 0,
-      "impression_count": 1258,
+      "impression_count": 1307,
       "url": "https://x.com/TBifford/status/2137398208120643884"
     },
     {
@@ -59,18 +92,18 @@
       "retweets": 0,
       "replies": 1,
       "quotes": 0,
-      "impression_count": 546,
+      "impression_count": 561,
       "url": "https://x.com/TBifford/status/2137367949371470312"
     },
     {
       "id": "2137330194897678823",
       "text": "🪂 Before he was a two-time Oscar nominee, he served in the Navy, the Merchant Marine AND the Army.\n\nJack Warden joined the Navy in 1938 and spent three years in China with the Yangtze River Patrol. Then came the Merchant Marine, working in the engine room on convoy runs.\n\nIn https://t.co/YbQUVclTuP",
       "created_at": "2026-12-27T23:30:02.000Z",
-      "likes": 82,
+      "likes": 83,
       "retweets": 11,
       "replies": 5,
       "quotes": 4,
-      "impression_count": 2678,
+      "impression_count": 2783,
       "url": "https://x.com/TBifford/status/2137330194897678823"
     },
     {
@@ -81,41 +114,8 @@
       "retweets": 10,
       "replies": 3,
       "quotes": 2,
-      "impression_count": 2950,
+      "impression_count": 2974,
       "url": "https://x.com/TBifford/status/2137277363557687555"
-    },
-    {
-      "id": "2137239611315261828",
-      "text": "🚔 \"Just the facts, ma'am.\" Joe Friday never said it.\n\nOn Dragnet, Jack Webb's Sgt. Friday usually said, \"All we want are the facts, ma'am.\"\n\nThe famous version came from a 1953 parody record by comedian Stan Freberg, \"St. George and the Dragonet,\" where the line was \"I just want https://t.co/ypIkyVIkhf",
-      "created_at": "2026-12-27T17:30:05.000Z",
-      "likes": 12,
-      "retweets": 1,
-      "replies": 7,
-      "quotes": 0,
-      "impression_count": 971,
-      "url": "https://x.com/TBifford/status/2137239611315261828"
-    },
-    {
-      "id": "2137035808234148321",
-      "text": "😱 Wes Craven didn't dream up A Nightmare on Elm Street. He read about it in the newspaper.\n\nHealthy young men were going to bed... and never waking up.\n\nOne boy was so afraid of his dreams, he stayed awake for days. When he finally fell asleep, his family heard him screaming. https://t.co/aOCZ5au6U0",
-      "created_at": "2026-12-27T04:00:15.000Z",
-      "likes": 9,
-      "retweets": 0,
-      "replies": 4,
-      "quotes": 0,
-      "impression_count": 1194,
-      "url": "https://x.com/TBifford/status/2137035808234148321"
-    },
-    {
-      "id": "2137005567860216288",
-      "text": "🎬 What Christmas movie did you watch this year?\n\nA classic, a cartoon, or are you a Die Hard household? 👇\n\n(Photo: Seattle Municipal Archives, CC BY 4.0) https://t.co/LHeKKHnvAR",
-      "created_at": "2026-12-27T02:00:05.000Z",
-      "likes": 2,
-      "retweets": 0,
-      "replies": 2,
-      "quotes": 0,
-      "impression_count": 686,
-      "url": "https://x.com/TBifford/status/2137005567860216288"
     }
   ]
 }
