@@ -1,21 +1,32 @@
 {
-  "updated_at": "2026-12-31T05:32:42.454Z",
+  "updated_at": "2026-12-31T19:38:36.825Z",
   "account": {
-    "followers": 79100,
-    "following": 28272,
-    "posts": 73365,
+    "followers": 79084,
+    "following": 28271,
+    "posts": 73366,
     "listed": 97
   },
   "tweets": [
     {
+      "id": "2138689148399534237",
+      "text": "👀 Next time you watch Gilligan's Island, look past the Minnow.\n\nIn the first season's opening, there's an American flag in the harbor, flying at half-staff.\n\nPresident Kennedy had just been killed. They filmed that scene only days later.\n\nDid you ever notice it? 👇",
+      "created_at": "2026-12-31T17:30:02.000Z",
+      "likes": 4,
+      "retweets": 0,
+      "replies": 0,
+      "quotes": 0,
+      "impression_count": 373,
+      "url": "https://x.com/TBifford/status/2138689148399534237"
+    },
+    {
       "id": "2138455298767474861",
       "text": "🥣 REMEMBER THIS?\n\nThe good dishes came out, the neighbor ladies came over, and the kids got sent to the other room.\n\nThen somebody showed how to burp the lid.\n\nDid your mom have Tupperware parties? And is there still a piece in YOUR kitchen? 👇 https://t.co/5EhxPDYDpi",
       "created_at": "2026-12-31T02:00:48.000Z",
-      "likes": 6,
+      "likes": 8,
       "retweets": 1,
       "replies": 1,
       "quotes": 0,
-      "impression_count": 414,
+      "impression_count": 576,
       "url": "https://x.com/TBifford/status/2138455298767474861"
     },
     {
@@ -26,18 +37,18 @@
       "retweets": 1,
       "replies": 0,
       "quotes": 0,
-      "impression_count": 393,
+      "impression_count": 486,
       "url": "https://x.com/TBifford/status/2138417352123228362"
     },
     {
       "id": "2138364504169693383",
       "text": "🎭 The night the Beatles first played The Ed Sullivan Show, a future Monkee was on the very same episode.\n\nFebruary 9, 1964. An 18-year-old Davy Jones performed with the Broadway cast of Oliver!, playing the Artful Dodger, a role that earned him a Tony nomination.\n\nHe later said https://t.co/bPsxedqjLE",
       "created_at": "2026-12-30T20:00:01.000Z",
-      "likes": 13,
+      "likes": 15,
       "retweets": 3,
       "replies": 1,
       "quotes": 0,
-      "impression_count": 1112,
+      "impression_count": 1247,
       "url": "https://x.com/TBifford/status/2138364504169693383"
     },
     {
@@ -48,7 +59,7 @@
       "retweets": 1,
       "replies": 3,
       "quotes": 0,
-      "impression_count": 1592,
+      "impression_count": 1880,
       "url": "https://x.com/TBifford/status/2138326891073339785"
     },
     {
@@ -59,7 +70,7 @@
       "retweets": 1,
       "replies": 3,
       "quotes": 0,
-      "impression_count": 741,
+      "impression_count": 748,
       "url": "https://x.com/TBifford/status/2138093076102910066"
     },
     {
@@ -70,7 +81,7 @@
       "retweets": 6,
       "replies": 2,
       "quotes": 0,
-      "impression_count": 912,
+      "impression_count": 934,
       "url": "https://x.com/TBifford/status/2138054968565260388"
     },
     {
@@ -81,7 +92,7 @@
       "retweets": 1,
       "replies": 5,
       "quotes": 0,
-      "impression_count": 1033,
+      "impression_count": 1049,
       "url": "https://x.com/TBifford/status/2138002127268008273"
     },
     {
@@ -92,7 +103,7 @@
       "retweets": 0,
       "replies": 0,
       "quotes": 0,
-      "impression_count": 209,
+      "impression_count": 210,
       "url": "https://x.com/TBifford/status/2137964517502160945"
     },
     {
@@ -103,19 +114,8 @@
       "retweets": 1,
       "replies": 5,
       "quotes": 0,
-      "impression_count": 673,
+      "impression_count": 683,
       "url": "https://x.com/TBifford/status/2137964379542819017"
-    },
-    {
-      "id": "2137760550855569848",
-      "text": "📺 There was a time when the TV went to bed before you did.\n\nI remember it going off around 1 in the morning. A man's voice said good night, the flag waved, and they played the anthem.\n\nAnd then... nothing. No shows. No news. You had to wait three or four hours for it to come https://t.co/fJtSwjsgrS",
-      "created_at": "2026-12-29T04:00:07.000Z",
-      "likes": 3,
-      "retweets": 0,
-      "replies": 1,
-      "quotes": 0,
-      "impression_count": 502,
-      "url": "https://x.com/TBifford/status/2137760550855569848"
     }
   ]
 }
