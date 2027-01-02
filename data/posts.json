@@ -1,32 +1,65 @@
 {
-  "updated_at": "2027-01-01T19:34:55.402Z",
+  "updated_at": "2027-01-02T05:22:05.547Z",
   "account": {
-    "followers": 79067,
-    "following": 28264,
-    "posts": 73375,
+    "followers": 79062,
+    "following": 28262,
+    "posts": 73383,
     "listed": 97
   },
   "tweets": [
     {
-      "id": "2139051540933496868",
-      "text": "🧛 At midnight, Dracula and Frankenstein got their freedom.\n\nThe 1931 movies with Bela Lugosi and Boris Karloff are now in the public domain in America. After 95 years, they belong to all of us.\n\nHere's the twist: Lugosi was offered the Monster first. He turned it down, partly https://t.co/ekyfXAoykd",
-      "created_at": "2027-01-01T17:30:03.000Z",
-      "likes": 3,
+      "id": "2139179886971355612",
+      "text": "🏈 New Year's Day back then: the parade in the morning, football all day, and somebody's grandma making sure you ate your black-eyed peas.\n\nWhat did your family do every New Year's Day? 👇 https://t.co/joSJeOSKto",
+      "created_at": "2027-01-02T02:00:03.000Z",
+      "likes": 1,
+      "retweets": 0,
+      "replies": 0,
+      "quotes": 0,
+      "impression_count": 312,
+      "url": "https://x.com/TBifford/status/2139179886971355612"
+    },
+    {
+      "id": "2139142131713237297",
+      "text": "⚾ Before he caught for the Yankees, Yogi Berra was on a rocket boat at D-Day.\n\nHe was 19, in a six-man Navy crew, firing at the beach from about 300 yards out. He said it looked like the Fourth of July.\n\nHe was later grazed by enemy fire but turned down the Purple Heart. He https://t.co/uoKxAgRpub",
+      "created_at": "2027-01-01T23:30:02.000Z",
+      "likes": 12,
+      "retweets": 2,
+      "replies": 3,
+      "quotes": 1,
+      "impression_count": 698,
+      "url": "https://x.com/TBifford/status/2139142131713237297"
+    },
+    {
+      "id": "2139089279728893970",
+      "text": "🌹 On New Year's Day 1954, the Rose Parade went out across America in living color. Almost nobody could see it.\n\nIt was the first coast-to-coast color broadcast, on 21 stations. But color sets weren't in stores yet, so only a few thousand people saw the roses in red.\n\nWhen RCA's https://t.co/9jaaDxKOTT",
+      "created_at": "2027-01-01T20:00:01.000Z",
+      "likes": 4,
       "retweets": 1,
       "replies": 0,
       "quotes": 0,
-      "impression_count": 320,
+      "impression_count": 536,
+      "url": "https://x.com/TBifford/status/2139089279728893970"
+    },
+    {
+      "id": "2139051540933496868",
+      "text": "🧛 At midnight, Dracula and Frankenstein got their freedom.\n\nThe 1931 movies with Bela Lugosi and Boris Karloff are now in the public domain in America. After 95 years, they belong to all of us.\n\nHere's the twist: Lugosi was offered the Monster first. He turned it down, partly https://t.co/ekyfXAoykd",
+      "created_at": "2027-01-01T17:30:03.000Z",
+      "likes": 8,
+      "retweets": 3,
+      "replies": 1,
+      "quotes": 0,
+      "impression_count": 607,
       "url": "https://x.com/TBifford/status/2139051540933496868"
     },
     {
       "id": "2138859888424128882",
       "text": "My New Year's resolution. I will try to stop eating candy. SO, NO CANDY EMOJIS EITHER! I am a sucker for chocolate candy with peanut butter inside it. I can do it!🤞",
       "created_at": "2027-01-01T04:48:30.000Z",
-      "likes": 3,
+      "likes": 4,
       "retweets": 0,
-      "replies": 0,
+      "replies": 2,
       "quotes": 0,
-      "impression_count": 543,
+      "impression_count": 701,
       "url": "https://x.com/TBifford/status/2138859888424128882"
     },
     {
@@ -34,10 +67,10 @@
       "text": "🍿 Jiffy Pop on the stove, and every kid in the kitchen watching that foil grow.\n\nYou shook it, you waited, and it got bigger and bigger.\n\nStaying up for midnight on New Year's Eve, this was the show before the show.\n\nDid yours puff up perfect, or did somebody burn it? 👇 https://t.co/FuNKoF23h2",
       "created_at": "2027-01-01T02:00:01.000Z",
       "likes": 7,
-      "retweets": 0,
-      "replies": 2,
+      "retweets": 1,
+      "replies": 3,
       "quotes": 0,
-      "impression_count": 519,
+      "impression_count": 560,
       "url": "https://x.com/TBifford/status/2138817490335477993"
     },
     {
@@ -48,7 +81,7 @@
       "retweets": 0,
       "replies": 4,
       "quotes": 0,
-      "impression_count": 2191,
+      "impression_count": 2408,
       "url": "https://x.com/TBifford/status/2138779743264571657"
     },
     {
@@ -59,7 +92,7 @@
       "retweets": 2,
       "replies": 3,
       "quotes": 0,
-      "impression_count": 2378,
+      "impression_count": 2424,
       "url": "https://x.com/TBifford/status/2138727552202027109"
     },
     {
@@ -70,7 +103,7 @@
       "retweets": 0,
       "replies": 1,
       "quotes": 0,
-      "impression_count": 883,
+      "impression_count": 896,
       "url": "https://x.com/TBifford/status/2138689148399534237"
     },
     {
@@ -81,41 +114,8 @@
       "retweets": 1,
       "replies": 1,
       "quotes": 0,
-      "impression_count": 636,
+      "impression_count": 643,
       "url": "https://x.com/TBifford/status/2138455298767474861"
-    },
-    {
-      "id": "2138417352123228362",
-      "text": "🎖️ Before he parted the Red Sea, Charlton Heston flew over the frozen Aleutian Islands.\n\nIn 1944 he joined the Army Air Forces and trained as a radio operator and aerial gunner. He flew in B-25 Mitchell bombers with the 77th Bombardment Squadron, out of the Aleutians off Alaska. https://t.co/oFSqB9ZyrK",
-      "created_at": "2026-12-30T23:30:01.000Z",
-      "likes": 5,
-      "retweets": 1,
-      "replies": 0,
-      "quotes": 0,
-      "impression_count": 519,
-      "url": "https://x.com/TBifford/status/2138417352123228362"
-    },
-    {
-      "id": "2138364504169693383",
-      "text": "🎭 The night the Beatles first played The Ed Sullivan Show, a future Monkee was on the very same episode.\n\nFebruary 9, 1964. An 18-year-old Davy Jones performed with the Broadway cast of Oliver!, playing the Artful Dodger, a role that earned him a Tony nomination.\n\nHe later said https://t.co/bPsxedqjLE",
-      "created_at": "2026-12-30T20:00:01.000Z",
-      "likes": 16,
-      "retweets": 4,
-      "replies": 1,
-      "quotes": 0,
-      "impression_count": 1280,
-      "url": "https://x.com/TBifford/status/2138364504169693383"
-    },
-    {
-      "id": "2138326891073339785",
-      "text": "🎸 Ed Sullivan asked Bo Diddley to sing \"Sixteen Tons.\" He played \"Bo Diddley\" instead.\n\nIt was November 20, 1955, his national TV debut. Sullivan had heard him play Tennessee Ernie Ford's hit backstage and asked him to do it on the show.\n\nBut the cue card said \"Bo Diddley\" and https://t.co/axWdkAN78y",
-      "created_at": "2026-12-30T17:30:33.000Z",
-      "likes": 7,
-      "retweets": 1,
-      "replies": 3,
-      "quotes": 0,
-      "impression_count": 1910,
-      "url": "https://x.com/TBifford/status/2138326891073339785"
     }
   ]
 }
