@@ -1,43 +1,54 @@
 {
-  "updated_at": "2027-01-02T05:22:05.547Z",
+  "updated_at": "2027-01-02T17:59:40.287Z",
   "account": {
-    "followers": 79062,
-    "following": 28262,
-    "posts": 73383,
+    "followers": 79053,
+    "following": 28260,
+    "posts": 73385,
     "listed": 97
   },
   "tweets": [
     {
+      "id": "2139413923283570701",
+      "text": "🕵️ Before he was Columbo, Peter Falk was an efficiency expert who couldn't find the office on his first day.\n\nHe lost his right eye to cancer at 3. The military wouldn't take him, so he went to sea as a Merchant Marine cook.\n\nLater, an agent told him the glass eye would keep him https://t.co/GG6dNHCce9",
+      "created_at": "2027-01-02T17:30:02.000Z",
+      "likes": 5,
+      "retweets": 1,
+      "replies": 1,
+      "quotes": 0,
+      "impression_count": 207,
+      "url": "https://x.com/TBifford/status/2139413923283570701"
+    },
+    {
       "id": "2139179886971355612",
       "text": "🏈 New Year's Day back then: the parade in the morning, football all day, and somebody's grandma making sure you ate your black-eyed peas.\n\nWhat did your family do every New Year's Day? 👇 https://t.co/joSJeOSKto",
       "created_at": "2027-01-02T02:00:03.000Z",
-      "likes": 1,
+      "likes": 3,
       "retweets": 0,
-      "replies": 0,
+      "replies": 1,
       "quotes": 0,
-      "impression_count": 312,
+      "impression_count": 456,
       "url": "https://x.com/TBifford/status/2139179886971355612"
     },
     {
       "id": "2139142131713237297",
       "text": "⚾ Before he caught for the Yankees, Yogi Berra was on a rocket boat at D-Day.\n\nHe was 19, in a six-man Navy crew, firing at the beach from about 300 yards out. He said it looked like the Fourth of July.\n\nHe was later grazed by enemy fire but turned down the Purple Heart. He https://t.co/uoKxAgRpub",
       "created_at": "2027-01-01T23:30:02.000Z",
-      "likes": 12,
-      "retweets": 2,
-      "replies": 3,
+      "likes": 16,
+      "retweets": 4,
+      "replies": 5,
       "quotes": 1,
-      "impression_count": 698,
+      "impression_count": 920,
       "url": "https://x.com/TBifford/status/2139142131713237297"
     },
     {
       "id": "2139089279728893970",
       "text": "🌹 On New Year's Day 1954, the Rose Parade went out across America in living color. Almost nobody could see it.\n\nIt was the first coast-to-coast color broadcast, on 21 stations. But color sets weren't in stores yet, so only a few thousand people saw the roses in red.\n\nWhen RCA's https://t.co/9jaaDxKOTT",
       "created_at": "2027-01-01T20:00:01.000Z",
-      "likes": 4,
+      "likes": 5,
       "retweets": 1,
       "replies": 0,
       "quotes": 0,
-      "impression_count": 536,
+      "impression_count": 599,
       "url": "https://x.com/TBifford/status/2139089279728893970"
     },
     {
@@ -48,7 +59,7 @@
       "retweets": 3,
       "replies": 1,
       "quotes": 0,
-      "impression_count": 607,
+      "impression_count": 668,
       "url": "https://x.com/TBifford/status/2139051540933496868"
     },
     {
@@ -59,7 +70,7 @@
       "retweets": 0,
       "replies": 2,
       "quotes": 0,
-      "impression_count": 701,
+      "impression_count": 719,
       "url": "https://x.com/TBifford/status/2138859888424128882"
     },
     {
@@ -70,7 +81,7 @@
       "retweets": 1,
       "replies": 3,
       "quotes": 0,
-      "impression_count": 560,
+      "impression_count": 580,
       "url": "https://x.com/TBifford/status/2138817490335477993"
     },
     {
@@ -81,7 +92,7 @@
       "retweets": 0,
       "replies": 4,
       "quotes": 0,
-      "impression_count": 2408,
+      "impression_count": 2470,
       "url": "https://x.com/TBifford/status/2138779743264571657"
     },
     {
@@ -92,7 +103,7 @@
       "retweets": 2,
       "replies": 3,
       "quotes": 0,
-      "impression_count": 2424,
+      "impression_count": 2433,
       "url": "https://x.com/TBifford/status/2138727552202027109"
     },
     {
@@ -103,19 +114,8 @@
       "retweets": 0,
       "replies": 1,
       "quotes": 0,
-      "impression_count": 896,
+      "impression_count": 903,
       "url": "https://x.com/TBifford/status/2138689148399534237"
-    },
-    {
-      "id": "2138455298767474861",
-      "text": "🥣 REMEMBER THIS?\n\nThe good dishes came out, the neighbor ladies came over, and the kids got sent to the other room.\n\nThen somebody showed how to burp the lid.\n\nDid your mom have Tupperware parties? And is there still a piece in YOUR kitchen? 👇 https://t.co/5EhxPDYDpi",
-      "created_at": "2026-12-31T02:00:48.000Z",
-      "likes": 8,
-      "retweets": 1,
-      "replies": 1,
-      "quotes": 0,
-      "impression_count": 643,
-      "url": "https://x.com/TBifford/status/2138455298767474861"
     }
   ]
 }
